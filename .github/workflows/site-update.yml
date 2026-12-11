@@ -96,7 +96,7 @@ jobs:
           restore-keys: |
             zs-replays-
 
-      - name: Restore Cache Tier 3 (SQLite DB, Builder Caches & State)
+      - name: Restore Cache Tier 3 (SQLite DB, Builder Caches, Dynamic Data & State)
         id: cache_state
         uses: actions/cache/restore@v4
         with:
@@ -111,6 +111,34 @@ jobs:
             site/next/public/d/prof
             site/next/public/d/advice
             site/next/public/d/unit
+            site/next/public/d/meta.json
+            site/next/public/d/races.json
+            site/next/public/d/race_kit.json
+            site/next/public/d/maps.json
+            site/next/public/d/units.json
+            site/next/public/d/patch.json
+            site/next/public/d/players.json
+            site/next/public/d/movers.json
+            site/next/public/d/economy.json
+            site/next/public/d/objects.json
+            site/next/public/d/profiles.json
+            site/next/public/d/h2h.json
+            site/next/public/d/tournaments.json
+            site/next/public/d/mercs.json
+            site/next/public/d/replay_facets.json
+            site/next/public/d/trends.json
+            site/next/public/d/updates.json
+            site/next/public/d/coop.json
+            site/next/public/d/coop_boards.json
+            site/next/public/d/coop_boards_s0.json
+            site/next/public/d/galactic_map.json
+            site/next/public/d/twovtwo.json
+            site/next/public/d/mode_boards.json
+            site/next/public/d/patch_impact.json
+            site/next/public/d/casts.json
+            site/next/public/d/dl.json
+            site/next/public/static/og
+            site/next/public/static/casts
             site/live/state.json
             site/live/scan-cache.json
             analysis/cache/counters_fights.json.gz
@@ -238,7 +266,7 @@ jobs:
             site/public/e
           key: ${{ format('{0}-{1}', steps.update.outputs.replays_key || 'zs-replays', github.run_id) }}
 
-      - name: Save Cache Tier 3 (SQLite DB, Builder Caches & State)
+      - name: Save Cache Tier 3 (SQLite DB, Builder Caches, Dynamic Data & State)
         if: ${{ success() && (steps.update.outputs.state_changed == 'true' || steps.cache_state.outputs.cache-matched-key == '') }}
         uses: actions/cache/save@v4
         with:
@@ -253,6 +281,34 @@ jobs:
             site/next/public/d/prof
             site/next/public/d/advice
             site/next/public/d/unit
+            site/next/public/d/meta.json
+            site/next/public/d/races.json
+            site/next/public/d/race_kit.json
+            site/next/public/d/maps.json
+            site/next/public/d/units.json
+            site/next/public/d/patch.json
+            site/next/public/d/players.json
+            site/next/public/d/movers.json
+            site/next/public/d/economy.json
+            site/next/public/d/objects.json
+            site/next/public/d/profiles.json
+            site/next/public/d/h2h.json
+            site/next/public/d/tournaments.json
+            site/next/public/d/mercs.json
+            site/next/public/d/replay_facets.json
+            site/next/public/d/trends.json
+            site/next/public/d/updates.json
+            site/next/public/d/coop.json
+            site/next/public/d/coop_boards.json
+            site/next/public/d/coop_boards_s0.json
+            site/next/public/d/galactic_map.json
+            site/next/public/d/twovtwo.json
+            site/next/public/d/mode_boards.json
+            site/next/public/d/patch_impact.json
+            site/next/public/d/casts.json
+            site/next/public/d/dl.json
+            site/next/public/static/og
+            site/next/public/static/casts
             site/live/state.json
             site/live/scan-cache.json
             analysis/cache/counters_fights.json.gz
@@ -300,8 +356,18 @@ jobs:
           for p in matches.db stats_api/parquet stats_api/sync_state.json replays/events replays/cams site/public/e \
                    site/next/cache site/next/public/d/eco site/next/public/d/cam site/next/public/d/tw \
                    site/next/public/d/build site/next/public/d/map site/next/public/d/prof \
-                   site/next/public/d/advice site/next/public/d/unit site/live/state.json \
-                   analysis/cache/counters_fights.json.gz; do
+                   site/next/public/d/advice site/next/public/d/unit \
+                   site/next/public/d/meta.json site/next/public/d/races.json site/next/public/d/race_kit.json \
+                   site/next/public/d/maps.json site/next/public/d/units.json site/next/public/d/patch.json \
+                   site/next/public/d/players.json site/next/public/d/movers.json site/next/public/d/economy.json \
+                   site/next/public/d/objects.json site/next/public/d/profiles.json site/next/public/d/h2h.json \
+                   site/next/public/d/tournaments.json site/next/public/d/mercs.json site/next/public/d/replay_facets.json \
+                   site/next/public/d/trends.json site/next/public/d/updates.json site/next/public/d/coop.json \
+                   site/next/public/d/coop_boards.json site/next/public/d/coop_boards_s0.json \
+                   site/next/public/d/galactic_map.json site/next/public/d/twovtwo.json site/next/public/d/mode_boards.json \
+                   site/next/public/d/patch_impact.json site/next/public/d/casts.json site/next/public/d/dl.json \
+                   site/next/public/static/og site/next/public/static/casts \
+                   site/live/state.json analysis/cache/counters_fights.json.gz; do
             if [ -e "$p" ]; then
               ITEMS+=("$p")
             fi
