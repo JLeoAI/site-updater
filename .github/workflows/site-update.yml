@@ -1,0 +1,318 @@
+name: Site Update (Replays + Hourly Stats)
+
+on:
+  schedule:
+    # Fast replay check every 15 minutes; run_cloud_update.py automatically runs the
+    # full 18+1 hourly stats rebuild once >= 60 minutes have elapsed since data_at.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Update mode"
+        type: choice
+        default: auto
+        options:
+          - auto
+          - fast
+          - hourly
+          - deploy-only
+          - refresh-seed
+      force_deploy:
+        description: "Force Cloudflare Pages deploy even if outputs are unchanged"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Run all builders and security scans without deploying"
+        type: boolean
+        default: false
+      sync_stats_api:
+        description: "Sync Stats API parquet tables if ZEROSPACE_STATS_TOKEN_JSON is set"
+        type: boolean
+        default: true
+
+concurrency:
+  group: site-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout clean public repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python, Node, and system tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          npm install -g wrangler esbuild
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core fonts-liberation zstd
+
+      # ------------------------------------------------------------------
+      # 3-Tier Actions Cache Restore (~2.5 GB total vs 10 GB free ceiling)
+      #   Tier 1: stats_api/parquet (~961 MB, changes ~1x/day)
+      #   Tier 2: replays/events + replays/cams + site/public/e (~1.5 GB)
+      #   Tier 3: matches.db + incremental d/* + state.json (~485 MB)
+      # ------------------------------------------------------------------
+      - name: Restore Cache Tier 1 (Stats API Parquet)
+        id: cache_parquet
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            stats_api/parquet
+            stats_api/sync_state.json
+          key: zs-parquet-${{ github.run_id }}
+          restore-keys: |
+            zs-parquet-
+
+      - name: Restore Cache Tier 2 (Replay Events & Public Replays)
+        id: cache_replays
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            replays/events
+            replays/cams
+            site/public/e
+          key: zs-replays-${{ github.run_id }}
+          restore-keys: |
+            zs-replays-
+
+      - name: Restore Cache Tier 3 (SQLite DB, Builder Caches & State)
+        id: cache_state
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            matches.db
+            site/next/cache
+            site/next/public/d/eco
+            site/next/public/d/cam
+            site/next/public/d/tw
+            site/next/public/d/build
+            site/next/public/d/map
+            site/next/public/d/prof
+            site/next/public/d/advice
+            site/next/public/d/unit
+            site/live/state.json
+            site/live/scan-cache.json
+            analysis/cache/counters_fights.json.gz
+          key: zs-state-${{ github.run_id }}
+          restore-keys: |
+            zs-state-
+
+      # ------------------------------------------------------------------
+      # Cold-Start / Eviction Recovery from Encrypted GitHub Release Seed
+      # ------------------------------------------------------------------
+      - name: Recover data from encrypted data-seed Release on cache miss
+        if: ${{ hashFiles('matches.db') == '' || hashFiles('site/public/e/*.bin') == '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEED_PASSPHRASE: ${{ secrets.SEED_PASSPHRASE }}
+        run: |
+          set -euo pipefail
+          if [ -z "${SEED_PASSPHRASE:-}" ]; then
+            echo "Cache miss detected and SEED_PASSPHRASE is not set; skipping Release recovery."
+            exit 0
+          fi
+          if ! gh release view data-seed >/dev/null 2>&1; then
+            echo "No data-seed release found yet; continuing from current workspace."
+            exit 0
+          fi
+          mkdir -p /tmp/zs_seed
+          gh release download data-seed --dir /tmp/zs_seed --pattern "seed.tar.zst.enc.*" --clobber
+          cat /tmp/zs_seed/seed.tar.zst.enc.* \
+            | openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:SEED_PASSPHRASE \
+            | tar --zstd -xf -
+          rm -rf /tmp/zs_seed
+          echo "Encrypted data-seed restored cleanly."
+
+      # ------------------------------------------------------------------
+      # Optional Stats API Rotating Token Setup (never stored in cache!)
+      # ------------------------------------------------------------------
+      - name: Prepare ephemeral Stats API token file (optional)
+        id: stats_tok
+        env:
+          ZEROSPACE_STATS_TOKEN_JSON: ${{ secrets.ZEROSPACE_STATS_TOKEN_JSON }}
+        run: |
+          set -euo pipefail
+          if [ -n "${ZEROSPACE_STATS_TOKEN_JSON:-}" ]; then
+            umask 077
+            printf '%s' "$ZEROSPACE_STATS_TOKEN_JSON" > /tmp/zs_stats_token.json
+            sha256sum /tmp/zs_stats_token.json | awk '{print "before_sha=" $1}' >> "$GITHUB_OUTPUT"
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # ------------------------------------------------------------------
+      # Core Update, Mandatory Privacy/Secret Gates & Cloudflare Deploy
+      # ------------------------------------------------------------------
+      - name: Run cloud update, security gates, and Cloudflare Pages deploy
+        id: update
+        if: ${{ inputs.mode != 'refresh-seed' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PAGES_PROJECT: ${{ secrets.CLOUDFLARE_PAGES_PROJECT || 'arrivalofthereplays' }}
+          CLOUDFLARE_PAGES_BRANCH: ${{ vars.CLOUDFLARE_PAGES_BRANCH || 'main' }}
+          NEVER_LINK_IDS: ${{ secrets.NEVER_LINK_IDS }}
+          SCAN_EXTRA_WORDS: ${{ secrets.SCAN_EXTRA_WORDS }}
+          ZEROSPACE_STATS_TOKEN_FILE: ${{ steps.stats_tok.outputs.enabled == 'true' && '/tmp/zs_stats_token.json' || '' }}
+        run: |
+          set -euo pipefail
+          MODE="${{ inputs.mode || 'auto' }}"
+          ARGS=(--mode "$MODE")
+          if [ "${{ inputs.force_deploy }}" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS+=(--dry)
+          fi
+          if [ "${{ inputs.sync_stats_api }}" = "false" ]; then
+            ARGS+=(--skip-stats-api)
+          fi
+          python -I site/cloud_updater/run_cloud_update.py "${ARGS[@]}"
+
+      # ------------------------------------------------------------------
+      # Rotate Stats API Token Secret (if refreshed) & Wipe Ephemeral File
+      # ------------------------------------------------------------------
+      - name: Persist rotated Stats API token back to GitHub Secret
+        if: ${{ always() && steps.stats_tok.outputs.enabled == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -f /tmp/zs_stats_token.json ]; then
+            AFTER_SHA="$(sha256sum /tmp/zs_stats_token.json | awk '{print $1}')"
+            if [ "$AFTER_SHA" != "${{ steps.stats_tok.outputs.before_sha }}" ]; then
+              if [ -n "${GH_TOKEN:-}" ]; then
+                gh secret set ZEROSPACE_STATS_TOKEN_JSON < /tmp/zs_stats_token.json
+                echo "Rotated ZEROSPACE_STATS_TOKEN_JSON updated in repository secrets."
+              else
+                echo "::warning::Stats API token rotated, but GH_SECRETS_TOKEN is not set; refresh secret manually if next run returns 401."
+              fi
+            fi
+          fi
+
+      - name: Wipe ephemeral token file
+        if: always()
+        run: rm -f /tmp/zs_stats_token.json /tmp/zs_stats_token.json.lock
+
+      # ------------------------------------------------------------------
+      # Conditional Cache Saves (only tiers that actually changed or missed!)
+      # ------------------------------------------------------------------
+      - name: Save Cache Tier 1 (Stats API Parquet)
+        if: ${{ success() && (steps.update.outputs.parquet_changed == 'true' || steps.cache_parquet.outputs.cache-matched-key == '') }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            stats_api/parquet
+            stats_api/sync_state.json
+          key: ${{ format('{0}-{1}', steps.update.outputs.parquet_key || 'zs-parquet', github.run_id) }}
+
+      - name: Save Cache Tier 2 (Replay Events & Public Replays)
+        if: ${{ success() && (steps.update.outputs.replays_changed == 'true' || steps.cache_replays.outputs.cache-matched-key == '') }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            replays/events
+            replays/cams
+            site/public/e
+          key: ${{ format('{0}-{1}', steps.update.outputs.replays_key || 'zs-replays', github.run_id) }}
+
+      - name: Save Cache Tier 3 (SQLite DB, Builder Caches & State)
+        if: ${{ success() && (steps.update.outputs.state_changed == 'true' || steps.cache_state.outputs.cache-matched-key == '') }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            matches.db
+            site/next/cache
+            site/next/public/d/eco
+            site/next/public/d/cam
+            site/next/public/d/tw
+            site/next/public/d/build
+            site/next/public/d/map
+            site/next/public/d/prof
+            site/next/public/d/advice
+            site/next/public/d/unit
+            site/live/state.json
+            site/live/scan-cache.json
+            analysis/cache/counters_fights.json.gz
+          key: ${{ format('{0}-{1}', steps.update.outputs.state_key || 'zs-state', github.run_id) }}
+
+      - name: Prune old cache generations (stay well below 10 GB cap)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for prefix in zs-parquet- zs-replays- zs-state-; do
+            IDS=$(gh cache list --key "$prefix" --sort created_at --order desc --limit 50 --json id -q '.[2:][].id' || true)
+            for id in $IDS; do
+              gh cache delete "$id" >/dev/null 2>&1 || true
+            done
+          done
+
+      # ------------------------------------------------------------------
+      # Daily Encrypted Backup to GitHub Release (eviction-proof recovery)
+      # ------------------------------------------------------------------
+      - name: Refresh daily encrypted data-seed Release (04:00 UTC or manual)
+        if: ${{ success() && (inputs.mode == 'refresh-seed' || (github.event_name == 'schedule' && startsWith(github.event.schedule, '*/15'))) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEED_PASSPHRASE: ${{ secrets.SEED_PASSPHRASE }}
+        run: |
+          set -euo pipefail
+          if [ -z "${SEED_PASSPHRASE:-}" ]; then
+            exit 0
+          fi
+          if [ "${{ inputs.mode }}" != "refresh-seed" ]; then
+            HOUR=$(date -u +%H)
+            MIN=$(date -u +%M)
+            if [ "$HOUR" != "04" ] || [ "$((10#$MIN))" -ge 15 ]; then
+              exit 0
+            fi
+          fi
+          if [ ! -f matches.db ]; then
+            echo "matches.db missing; refusing to overwrite data-seed."
+            exit 0
+          fi
+          mkdir -p /tmp/zs_seed_out
+          ITEMS=()
+          for p in matches.db stats_api/parquet stats_api/sync_state.json replays/events replays/cams site/public/e \
+                   site/next/cache site/next/public/d/eco site/next/public/d/cam site/next/public/d/tw \
+                   site/next/public/d/build site/next/public/d/map site/next/public/d/prof \
+                   site/next/public/d/advice site/next/public/d/unit site/live/state.json \
+                   analysis/cache/counters_fights.json.gz; do
+            if [ -e "$p" ]; then
+              ITEMS+=("$p")
+            fi
+          done
+          tar --zstd -cf - "${ITEMS[@]}" \
+            | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -pass env:SEED_PASSPHRASE \
+            | split -b 1800M - /tmp/zs_seed_out/seed.tar.zst.enc.
+          if gh release view data-seed >/dev/null 2>&1; then
+            gh release delete data-seed --yes --cleanup-tag || true
+          fi
+          gh release create data-seed /tmp/zs_seed_out/seed.tar.zst.enc.* \
+            --title "Encrypted Data Seed (auto)" \
+            --notes "Encrypted persistent state backup for cache-eviction recovery."
+          rm -rf /tmp/zs_seed_out

@@ -1,0 +1,7443 @@
+{
+ "Archetypes_Heroes/CorpHero": {
+  "name": "Handsome Jack",
+  "asset": "Archetypes_Heroes/CorpHero",
+  "research": "Archetypes_Heroes/RI_CorpHero",
+  "desc": null,
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 12.0,
+  "speed": 200.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "Shields": 150.0,
+   "MaxShields": 150.0,
+   "StunResist": 40.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 12.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Builder",
+   "BeamDamageTickRate": 0.5,
+   "BeamDamageIncreasePerTick": 0.25,
+   "DamagePerShot": 5.0,
+   "ShotCooldown": 20.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1100.0,
+   "ProjectileSpeed": 100.0,
+   "dps": 5.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Aster": {
+  "name": "Prefect Aster",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Aster",
+  "research": "Archetypes_Heroes/RI_Hero_Aster",
+  "desc": "Can stun enemy units, use Jetpack, and deploy a turret on the battlefield.",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Attackable.Unit.Hero.Aster"
+  ],
+  "hp": 130.0,
+  "shields": 130.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 130.0,
+   "MaxHealth": 130.0,
+   "Shields": 130.0,
+   "MaxShields": 130.0,
+   "StunResist": 40.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 6.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_MP_Aster",
+   "WeaponName": "VX-9 Ion Carbine",
+   "DamagePerShot": 21.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 21.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Dread": {
+  "name": "Yearl",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Dread",
+  "research": "Archetypes_Heroes/RI_Hero_Dread",
+  "desc": "Hero that can cliffwalk, fire a disrupting projectile, throw sticky bombs, and become drop a mine while becoming invisible. ",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "Shields": 150.0,
+   "MaxShields": 150.0,
+   "StunResist": 40.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 6.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_MP_DreadHero",
+   "WeaponName": "\"Dolly\"",
+   "DamagePerShot": 21.0,
+   "ShotCooldown": 1.35,
+   "BurstLength": 1,
+   "BurstCooldown": 1.35,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 5000.0,
+   "dps": 15.56
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Endari": {
+  "name": "Umbra",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Endari",
+  "research": "Archetypes_Heroes/RI_Hero_Endari",
+  "desc": "Mobile hero who can cloak and jump to ambush enemies. Can temporarily transform into an Twisted Visage, which deals devastating melee damage.",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Local.Endari"
+  ],
+  "hp": 250.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 12.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 250.0,
+   "MaxHealth": 250.0,
+   "StunResist": 60.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 12.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_EndariHero_Ranged",
+   "WeaponName": "Shattered One's Grasp",
+   "DamagePerShot": 23.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.5,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 3000.0,
+   "HomingAcceleration": 100000000.0,
+   "dps": 15.33
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/KeeperHero": {
+  "name": "Lilutra (Hero)",
+  "asset": "Archetypes_Heroes/KeeperHero",
+  "research": "Archetypes_Heroes/RI_Hero_Grell_Keeper",
+  "desc": null,
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": null,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "RegenRateHealth": 6.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_HeroSpawnlingAttack1",
+   "DamagePerShot": 36.0,
+   "ShotCooldown": 0.1,
+   "BurstLength": 3,
+   "BurstCooldown": 1.7,
+   "AreaEffectRange": 150.0,
+   "EffectiveRange": 1000.0,
+   "ArmorPenetration": 5.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 850.0,
+   "HomingAcceleration": 3000.0,
+   "dps": 56.84
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Hel": {
+  "name": "Hel",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Hel",
+  "research": "Archetypes_Heroes/RI_Hero_Hel",
+  "desc": "A long range hero, Hel can launch units away with his Shockwave Grenade, enter stealth, and Snipe enemies. ",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 130.0,
+  "shields": 130.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 2000.0,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 130.0,
+   "MaxHealth": 130.0,
+   "Shields": 130.0,
+   "MaxShields": 130.0,
+   "StunResist": 40.0,
+   "SightRange": 2000.0,
+   "RegenRateHealth": 6.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Hel",
+   "WeaponName": "Pulse Rifle",
+   "DamagePerShot": 28.0,
+   "ShotCooldown": 1.8,
+   "BurstLength": 1,
+   "BurstCooldown": 1.8,
+   "EffectiveRange": 1600.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 1500.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 15.56
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Iolin": {
+  "name": "Triarch I'olin",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Iolin",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Iolin",
+  "desc": "Triarch I'olin",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 130.0,
+  "shields": 130.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 130.0,
+   "MaxHealth": 130.0,
+   "Shields": 130.0,
+   "MaxShields": 130.0,
+   "StunResist": 40.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 6.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/IolinWeapon",
+   "WeaponName": "Ghost Tether",
+   "DamagePerShot": 23.0,
+   "ShotCooldown": 1.63,
+   "BurstLength": 1,
+   "BurstCooldown": 1.63,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2000.0,
+   "HomingAcceleration": 100000000.0,
+   "dps": 14.11
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/MarranTroop_Hero": {
+  "name": "Hel (Hero)",
+  "asset": "Archetypes_Heroes/MarranTroop_Hero",
+  "research": "Archetypes_Heroes/RI_Hero_Marran",
+  "desc": null,
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 350.0,
+  "shields": 400.0,
+  "armor": 300.0,
+  "armor_rating": 40.0,
+  "sight": null,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "Armor": 300.0,
+   "MaxArmor": 300.0,
+   "ArmorRating": 40.0,
+   "Shields": 400.0,
+   "MaxShields": 400.0,
+   "RegenRateShields": 5.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/MarranHeroRifle",
+   "DamagePerShot": 45.0,
+   "ShotCooldown": 0.6,
+   "BurstLength": 1,
+   "BurstCooldown": 0.6,
+   "EffectiveRange": 950.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 75.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Mera": {
+  "name": "Mera",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Mera",
+  "research": "Archetypes_Heroes/RI_Hero_Mera",
+  "desc": "Hero that can switch between a sword and a sidearm. Attacking units with her sword grants her temporary attack speed. Can dash through enemies and create an armor field around her.",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "Shields": 150.0,
+   "MaxShields": 150.0,
+   "StunResist": 60.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 6.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Mera_Sword",
+   "WeaponName": "Valora",
+   "DamagePerShot": 24.0,
+   "ShotCooldown": 1.2,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3,
+   "AreaEffectRange": 150.0,
+   "EffectiveRange": 150.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 18.46
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Mondar": {
+  "name": "Mondar and Torq",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Mondar",
+  "research": "Archetypes_Heroes/RI_Hero_Mondar",
+  "desc": "Dual heroes. One melee, one ranged. Each has a unique ranged weapon. Mondar and Torq can pass each other their hammer and become enraged when the other dies.  ",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 5.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Local.Valkaru"
+  ],
+  "hp": 280.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 280.0,
+   "MaxHealth": 280.0,
+   "StunResist": 60.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_MondarTorq_Melee",
+   "WeaponName": "Brother's Fury",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 1.2,
+   "BurstLength": 1,
+   "BurstCooldown": 1.2,
+   "MaxChainTargets": 3,
+   "EffectiveRange": 150.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 10.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/ProtHero_Camp1": {
+  "name": "Dread Hero",
+  "asset": "Archetypes_Heroes/ProtHero_Camp1",
+  "research": "Archetypes_Heroes/RI_Hero_ProtCamp1",
+  "desc": null,
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Unit.Light",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Research.Campaign.Player.Ability.Jump"
+  ],
+  "hp": 900.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 2100.0,
+  "energy": null,
+  "regen": 10.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 900.0,
+   "MaxHealth": 900.0,
+   "RegenRateHealth": 10.0,
+   "StunResist": 50.0,
+   "SightRange": 2100.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Campaign_Aster",
+   "WeaponName": "Pulse Rifle",
+   "DamagePerShot": 24.0,
+   "ShotCooldown": 0.7,
+   "BurstLength": 1,
+   "BurstCooldown": 0.7,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_INVISIBLE",
+   "ProjectileSpeed": 1500.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 34.29
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_Empire_Sabretooth": {
+  "name": "Sabretooth",
+  "asset": "Archetypes_Heroes/Troop_Empire_Sabretooth",
+  "research": "Archetypes_Heroes/RI_Hero_Sabretooth",
+  "desc": null,
+  "qty": 1,
+  "hexite": 250.0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 525.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1800.0,
+   "StunResist": 60.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Legion_Sabretooth",
+   "WeaponName": "Venomfang",
+   "DamagePerShot": 30.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 170.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 15.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Tech": {
+  "name": "Marv",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Tech",
+  "research": "Archetypes_Heroes/RI_Hero_Tech",
+  "desc": "Can slow and damage enemies in line, teleport or swap with other units, and grant a shield to friendly units.",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 130.0,
+  "shields": 130.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 12.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 130.0,
+   "MaxHealth": 130.0,
+   "Shields": 130.0,
+   "MaxShields": 130.0,
+   "StunResist": 40.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 12.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/TechHeroRifle",
+   "WeaponName": "T-228 \"Star Lance\" Fluxball Rifle",
+   "DamagePerShot": 14.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 14.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Torq": {
+  "name": "Torq",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Torq",
+  "research": "Archetypes_Heroes/RI_Hero_Torq",
+  "desc": null,
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 5.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Local.Valkaru"
+  ],
+  "hp": 280.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 280.0,
+   "MaxHealth": 280.0,
+   "StunResist": 60.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_MondarTorq_Ranged",
+   "WeaponName": "Brother's Judgement",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 1.2,
+   "BurstLength": 1,
+   "BurstCooldown": 1.2,
+   "AreaEffectRange": 300.0,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_ARC_LATERAL_PROJECTILE",
+   "ProjectileSpeed": 1600.0,
+   "bFireOnlyAtTargetable": false,
+   "dps": 10.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Valeria": {
+  "name": "Valeria",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Valeria",
+  "research": "Archetypes_Heroes/RI_Hero_Valeria",
+  "desc": null,
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 12.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "Shields": 150.0,
+   "MaxShields": 150.0,
+   "StunResist": 40.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 12.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/MarranDischargeRifle",
+   "WeaponName": "Seeker Lance",
+   "DamagePerShot": 14.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 1.5
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 14.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_MPHero_Vynthra": {
+  "name": "Vynthra",
+  "asset": "Archetypes_Heroes/Troop_MPHero_Vynthra",
+  "research": "Archetypes_Heroes/RI_Hero_Vynthra",
+  "desc": "Hero that can slow and damage enemy units, burrow to biomass, and consume self or allies to heal and gain movespeed.",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 280.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 525.0,
+  "vitals": {
+   "Health": 280.0,
+   "MaxHealth": 280.0,
+   "RegenRateHealth": 6.0,
+   "StunResist": 40.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_GrellHero",
+   "WeaponName": "Nebula Toxin",
+   "DamagePerShot": 30.0,
+   "ShotCooldown": 1.8,
+   "BurstLength": 1,
+   "BurstCooldown": 1.8,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2000.0,
+   "HomingAcceleration": 100000000.0,
+   "dps": 16.67
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Corporation/Troop_Harvester_Corp": {
+  "name": "Corporate Harvester",
+  "asset": "Archetypes_Troops/Corporation/Troop_Harvester_Corp",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Harvester_Limited_Corp",
+  "desc": "Can harvest Flux Deposits. Automatically respawns when killed.",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 0,
+  "time": 25.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Nova.HQ"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Scavenger",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 525.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 525.0,
+   "MaxHealth": 525.0,
+   "SightRange": 1800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Grell_Harvester": {
+  "name": "Gatherer",
+  "asset": "Archetypes_Troops/Troop_Grell_Harvester",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Harvester_Limited1",
+  "desc": null,
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 0,
+  "time": 18.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Production.Harvester"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Scavenger",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.Biological",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 250.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 250.0,
+   "MaxHealth": 250.0,
+   "SightRange": 1600.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Prot_Harvester": {
+  "name": "Prospector",
+  "asset": "Archetypes_Troops/Troop_Prot_Harvester",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Harvester_Limited",
+  "desc": "Harvests flux. Can release a healing wave.\r\nHarvesters respawn {Time} seconds after being destroyed.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 0,
+  "time": 18.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Production.Harvester"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Scavenger",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 275.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 275.0,
+   "MaxHealth": 275.0,
+   "SightRange": 1600.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Multiplayer/Valkaru/Cannoneer/Troop_Valkaru_MP_Cannoneer": {
+  "name": "Valkaru Mortar Brute",
+  "asset": "Archetypes_Troops/Multiplayer/Valkaru/Cannoneer/Troop_Valkaru_MP_Cannoneer",
+  "research": "Archetypes_Troops/Multiplayer/Valkaru/Cannoneer/RI_Troop_Valkaru_MP_Cannoneer",
+  "desc": "Walker with an area of effect attack.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Biological",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Beast"
+  ],
+  "hp": 500.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 500.0,
+   "MaxHealth": 500.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0,
+   "StunResist": 0.0
+  },
+  "weapon": {
+   "asset": "Archetypes_Troops/Multiplayer/Valkaru/Cannoneer/Weapon_Valkaru_MP_Cannoneer",
+   "WeaponName": "Archeotech Mortar",
+   "DamagePerShot": 75.0,
+   "ShotCooldown": 15.0,
+   "BurstLength": 1,
+   "BurstCooldown": 3.0,
+   "AreaEffectRange": 400.0,
+   "MinRange": 200.0,
+   "EffectiveRange": 2000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_ARC_LATERAL_PROJECTILE",
+   "ProjectileSpeed": 1200.0,
+   "bFireOnlyAtTargetable": false,
+   "dps": 25.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Endari_Assasin": {
+  "name": "Endari Assassin",
+  "asset": "Archetypes_Troops/Troop_Endari_Assasin",
+  "research": "Archetypes_ResearchItems/Endari/RI_Troop_Endari_Assassin",
+  "desc": "Deadly stealth melee attacker with the ability to jump on targets",
+  "qty": 3,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 700.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endari_Assassin",
+   "WeaponName": "Rend Reality",
+   "DamagePerShot": 30.0,
+   "ShotCooldown": 1.3,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3,
+   "AreaEffectRange": 150.0,
+   "EffectiveRange": 160.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 23.08
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Empire_Rhino": {
+  "name": "Exalted",
+  "asset": "Archetypes_Troops/Troop_Empire_Rhino",
+  "research": "Archetypes_ResearchItems/Legion/RI_Troop_Legion_Rhino",
+  "desc": "Fast moving short range raider. \r\nCan jump down cliffs, stunning nearby enemies. Deals bonus damage to Medium. ",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 0,
+  "time": 28.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Prot.Factory"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Rhino",
+   "Attackable.Beast"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 4.5,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 4.5
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Empire_Rhino_Ranged",
+   "WeaponName": "Spear of the Chosen",
+   "DamagePerShot": 24.0,
+   "ShotCooldown": 1.9,
+   "BurstLength": 1,
+   "BurstCooldown": 1.9,
+   "EffectiveRange": 500.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 5000.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.5,
+    "{'TagName': 'Attackable.FlyingUnit'}": 1.5
+   },
+   "dps": 12.63
+  },
+  "upgrades": [
+   "RI_Empire_Rhino_Maul_C",
+   "RI_Rhino_HallowedStrike_C"
+  ]
+ },
+ "Archetypes_Buildings/GrellVineAttacker": {
+  "name": "Static Defense",
+  "asset": "Archetypes_Buildings/GrellVineAttacker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Defense_GrellRootColony",
+  "desc": "Static Defense",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": null,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Logic.BuildingTurret.Cultivator"
+  ],
+  "hp": null,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": null,
+  "energy": null,
+  "regen": null,
+  "speed": null,
+  "vitals": {},
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_CultivatorSpawnlingAttack",
+   "WeaponName": "Decomposer Spray",
+   "DamagePerShot": 15.0,
+   "ShotCooldown": 0.1,
+   "BurstLength": 1,
+   "BurstCooldown": 1.1,
+   "EffectiveRange": 1500.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2000.0,
+   "HomingAcceleration": 1000000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.FlyingUnit'}": 1.5
+   },
+   "dps": 13.64
+  },
+  "upgrades": []
+ },
+ "Archetypes_Buildings/OperatingTowerTurret": {
+  "name": "Static Defense",
+  "asset": "Archetypes_Buildings/OperatingTowerTurret",
+  "research": "Archetypes_ResearchItems/Troops/RI_Defense_OperatingTower",
+  "desc": "Static Defense",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": null,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Logic.BuildingTurret"
+  ],
+  "hp": null,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": null,
+  "energy": null,
+  "regen": null,
+  "speed": null,
+  "vitals": {},
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_OperatingTowerDroneLaser",
+   "WeaponName": "Minerva Laser Turret",
+   "DamagePerShot": 16.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.45,
+   "EffectiveRange": 1950.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "dps": 35.56
+  },
+  "upgrades": []
+ },
+ "Archetypes_Buildings/PlatformTurret": {
+  "name": "Static Defense",
+  "asset": "Archetypes_Buildings/PlatformTurret",
+  "research": "Archetypes_ResearchItems/Troops/RI_Defense_PlatformTurret",
+  "desc": "Add a turret that heals all friendly units around",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": null,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Logic.BuildingTurret"
+  ],
+  "hp": null,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": null,
+  "energy": null,
+  "regen": null,
+  "speed": null,
+  "vitals": {},
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_SupplyTurretPlatform",
+   "WeaponName": "ST Multiple Rocket Platform",
+   "ShotCooldown": 0.1,
+   "BurstLength": 3,
+   "BurstCooldown": 1.5,
+   "EffectiveRange": 1500.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 1500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.FlyingUnit'}": 1.5
+   }
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Marran_Sharpshooter": {
+  "name": "Marran Sharpshooter",
+  "asset": "Archetypes_Troops/Troop_Marran_Sharpshooter",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Marran_Trooper",
+  "desc": "Long ranged infantry which can deploy to attack with extra range and attack speed in a limited arc",
+  "qty": 3,
+  "hexite": 100.0,
+  "flux": 33.0,
+  "time": 30.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Marran.Trooper"
+  ],
+  "hp": 80.0,
+  "shields": 80.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 80.0,
+   "MaxHealth": 80.0,
+   "Shields": 80.0,
+   "MaxShields": 80.0,
+   "SightRange": 1800.0,
+   "RegenRateShields": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/MarranDischargeRifle",
+   "WeaponName": "Seeker Lance",
+   "DamagePerShot": 14.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 1.5
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 14.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Amplifier": {
+  "name": "Arandi Ethermancer",
+  "asset": "Archetypes_Troops/Troop_Arandi_Amplifier",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Amplifier",
+  "desc": "Can mind-control enemy units. ",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 5.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Arandi.Nullseer"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1600.0,
+   "MaxEnergy": 100.0,
+   "Energy": 75.0,
+   "RegenRateEnergy": 2.5
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Arandi_Amplifier2",
+   "WeaponName": "Chronobind",
+   "DamagePerShot": 20.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "bHitscanTrackTarget": true,
+   "dps": 10.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Collector": {
+  "name": "Arandi Collector",
+  "asset": "Archetypes_Troops/Troop_Arandi_Collector",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Collector",
+  "desc": "Arandi Collector",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 125.0,
+  "time": 60.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Local.Arandi"
+  ],
+  "hp": 450.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 450.0,
+   "MaxHealth": 450.0,
+   "ArmorRating": 0.0,
+   "MaxEnergy": 100.0,
+   "Energy": 50.0,
+   "RegenRateEnergy": 1.5,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_AirCaster",
+   "WeaponName": "Magellan Light Pulse Cannon",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 1.1,
+   "BurstLength": 1,
+   "BurstCooldown": 1.1,
+   "EffectiveRange": 1400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "dps": 10.91
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Cruiser": {
+  "name": "Arandi Cruiser",
+  "asset": "Archetypes_Troops/Troop_Arandi_Cruiser",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Cruiser",
+  "desc": "Arandi Cruiser",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 125.0,
+  "time": 60.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Local.Arandi"
+  ],
+  "hp": 450.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 450.0,
+   "MaxHealth": 450.0,
+   "ArmorRating": 0.0,
+   "MaxEnergy": 100.0,
+   "Energy": 50.0,
+   "RegenRateEnergy": 1.5,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_AirCaster",
+   "WeaponName": "Magellan Light Pulse Cannon",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 1.1,
+   "BurstLength": 1,
+   "BurstCooldown": 1.1,
+   "EffectiveRange": 1400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "dps": 10.91
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Interceptor": {
+  "name": "Arandi Interceptor",
+  "asset": "Archetypes_Troops/Troop_Arandi_Interceptor",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Interceptor",
+  "desc": null,
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.Temporary",
+   "Logic.NoVeterancy",
+   "Unit.ExcludeFromStats",
+   "Local.Arandi"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Arandi_Guard",
+   "WeaponName": "Void Blaster",
+   "DamagePerShot": 63.0,
+   "ShotCooldown": 1.8,
+   "BurstLength": 1,
+   "BurstCooldown": 1.8,
+   "EffectiveRange": 600.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 1500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.FlyingUnit'}": 2.0
+   },
+   "dps": 35.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Interceptor_Healing": {
+  "name": "Arandi Interceptor",
+  "asset": "Archetypes_Troops/Troop_Arandi_Interceptor_Healing",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Interceptor_Healing",
+  "desc": null,
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.Temporary",
+   "Logic.NoVeterancy",
+   "Unit.ExcludeFromStats",
+   "Local.Arandi"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Arandi_SupportGuard",
+   "DamageApplicationTickTime": 0.25,
+   "BeamDamageTickRate": 0.25,
+   "BeamDamageIncreasePerTick": 0.0,
+   "WeaponName": "Biorecovery Energy",
+   "FastDamageSettings": {
+    "bIsHeal": true
+   },
+   "BurstLength": 1,
+   "BurstCooldown": 0.5,
+   "EffectiveRange": 1300.0,
+   "ProjectileSpeed": 100.0,
+   "ScanTargetType": "ENovaFriendlyFire::TARGET_ONLYTEAM"
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Judgement": {
+  "name": "Arandi Judgement",
+  "asset": "Archetypes_Troops/Troop_Arandi_Judgement",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Judgement",
+  "desc": "Killed friendly units nearby spawn hallucination on death.",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 0,
+  "time": 15.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Local.Arandi"
+  ],
+  "hp": 1200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 430.0,
+  "vitals": {
+   "Health": 1200.0,
+   "MaxHealth": 1200.0,
+   "ArmorRating": 2.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/ArandiJudgementTestWeapon",
+   "WeaponName": "S-10 Combat Rifle",
+   "DamagePerShot": 23.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 800.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 11.5
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_PhoenixGuard": {
+  "name": "Arandi Phoenix Guard",
+  "asset": "Archetypes_Troops/Troop_Arandi_PhoenixGuard",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_PhoenixGuard",
+  "desc": "Mobile ranged infantry whose attacks slows targets.",
+  "qty": 2,
+  "hexite": 100.0,
+  "flux": 0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Arandi",
+   "Attackable.Unit.Light"
+  ],
+  "hp": 160.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 160.0,
+   "MaxHealth": 160.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Arandi_PhoenixGuard",
+   "DamageApplicationTickTime": 0.4,
+   "BeamDamageTickRate": 0.25,
+   "BeamDamageIncreasePerTick": 0.0,
+   "BeamLeewayAfterTargeting": 0.5,
+   "WeaponName": "Void Blaster",
+   "DamagePerShot": 7.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1000.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.5
+   },
+   "bFastDamageApplication": false,
+   "dps": 7.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Prison": {
+  "name": "Arandi Asterion",
+  "asset": "Archetypes_Troops/Troop_Arandi_Prison",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Prison",
+  "desc": "Weapon projectiles are slow but pass through enemies damaging all on its way.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Arandi"
+  ],
+  "hp": 300.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 300.0,
+   "MaxHealth": 300.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Arandi_Prison",
+   "WeaponName": "Phantom Sphere",
+   "DamagePerShot": 60.0,
+   "ShotCooldown": 3.0,
+   "BurstLength": 1,
+   "BurstCooldown": 3.5,
+   "EffectiveRange": 1300.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_PROJECTILE",
+   "ProjectileSpeed": 600.0,
+   "dps": 17.14
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Seeker": {
+  "name": "Arandi Seeker",
+  "asset": "Archetypes_Troops/Troop_Arandi_Seeker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Seeker",
+  "desc": "Arandi Seeker",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 0,
+  "time": 15.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Local.Arandi"
+  ],
+  "hp": 400.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 430.0,
+  "vitals": {
+   "Health": 400.0,
+   "MaxHealth": 400.0,
+   "ArmorRating": 2.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Arandi/Weapon_Arandi_MP_Seeker",
+   "WeaponName": "S-10 Combat Rifle",
+   "DamagePerShot": 7.0,
+   "ShotCooldown": 0.84,
+   "BurstLength": 1,
+   "BurstCooldown": 0.78,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 8.97
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_ArandiShade": {
+  "name": "Arandi Shade",
+  "asset": "Archetypes_Troops/Troop_ArandiShade",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Shade",
+  "desc": "Deadly melee entity.\r\nCan path through other units.",
+  "qty": 3,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 175.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 700.0,
+  "vitals": {
+   "Health": 175.0,
+   "MaxHealth": 175.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Arandi_Shade",
+   "WeaponName": "Shadow Cleaver",
+   "DamagePerShot": 18.0,
+   "ShotCooldown": 0.9,
+   "BurstLength": 1,
+   "BurstCooldown": 0.9,
+   "EffectiveRange": 160.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Harvester'}": 2.0
+   },
+   "dps": 20.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Arandi_Ball": {
+  "name": "Arandi Chronowarper",
+  "asset": "Archetypes_Troops/Troop_Arandi_Ball",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Arandi_Sphere",
+  "desc": "Flying unit that can teleport friendly units to its location.\r\nCan enter phase mode, slowing enemy units in an area.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 6.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Local.Arandi"
+  ],
+  "hp": 350.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Arandi_Phaser",
+   "WeaponName": "Temporal Beam",
+   "DamagePerShot": 15.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.7,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 21.43
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_BatteryBot": {
+  "name": "Battery Bot",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_BatteryBot",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_BatteryBot",
+  "desc": "Can become a power source. Augments units around it",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 100.0,
+  "time": 40.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light"
+  ],
+  "hp": 375.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 420.0,
+  "vitals": {
+   "Health": 375.0,
+   "MaxHealth": 375.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1800.0,
+   "MaxEnergy": 100.0,
+   "Energy": 25.0,
+   "RegenRateEnergy": 1.5
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_BatteryBot",
+   "DamagePerShot": 5.0,
+   "BurstLength": 10,
+   "BurstCooldown": 3.0,
+   "MinRange": 650.0,
+   "EffectiveRange": 1000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 2000.0,
+   "dps": 16.67
+  },
+  "upgrades": [
+   "RI_Corp_Batterybot_PowerRange_C",
+   "RI_Corp_Batterybot_FactoryCharging_C",
+   "RI_Corp_Batterybot_DoubleOvercharge_C",
+   "RI_Corp_Batterybot_TurretCharging_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_Dino": {
+  "name": "Ravager",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_Dino",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_Dinobot",
+  "desc": "Melee Combatant. Used to clean out groves of organic Koru forests and process them",
+  "qty": 1,
+  "hexite": 85.0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 325.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 540.0,
+  "vitals": {
+   "Health": 325.0,
+   "MaxHealth": 325.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Corp_RavagerMelee",
+   "DamagePerShot": 12.5,
+   "BurstLength": 1,
+   "BurstCooldown": 0.5,
+   "EffectiveRange": 55.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 25.0
+  },
+  "upgrades": [
+   "RI_Corp_Ravager_Stealth_C",
+   "RI_Corp_Ravager_Charge_C",
+   "RI_Corp_Ravager_Cost_C",
+   "RI_Corp_Ravager_Heal_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_AirPatrol": {
+  "name": "Missile Boat",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_AirPatrol",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_MIssileBoat",
+  "desc": "Missile Boat",
+  "qty": 1,
+  "hexite": 70.0,
+  "flux": 120.0,
+  "time": 50.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Production.Air"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 425.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 425.0,
+   "MaxHealth": 425.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Corp_MissileShip",
+   "DamagePerShot": 5.0,
+   "ShotCooldown": 0.15,
+   "BurstLength": 10,
+   "BurstCooldown": 2.0,
+   "AreaEffectRange": 140.0,
+   "EffectiveRange": 1500.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 14.93
+  },
+  "upgrades": [
+   "RI_Corp_MissileBoat_PointDefenseDrone_C",
+   "RI_Corp_MissileBoat_ResourceSteal_C",
+   "RI_Corp_MissileBoat_Radar_C",
+   "RI_Corp_MissileBoat_ResourceRefund_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_Police": {
+  "name": "Guard Bot",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_Police",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_PoliceBot",
+  "desc": "Secures bases with its long range rifle. The rifle can penetrate the first target and hit a second target.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light"
+  ],
+  "hp": 250.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 475.0,
+  "vitals": {
+   "Health": 250.0,
+   "MaxHealth": 250.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Corp_GuardBot",
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "HitscanLinearAOEMaxTargets": 1,
+   "EffectiveRange": 800.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 5000.0
+  },
+  "upgrades": [
+   "RI_Corp_Guardbot_ScrapCollector_C",
+   "RI_Corp_Guardbot_PiercingShot_C",
+   "RI_Corp_Guardbot_MadeOutOfScrap_C",
+   "RI_Corp_Guardbot_SniperRifle_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_MicrowaveBot": {
+  "name": "Ray Bot",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_MicrowaveBot",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_RayBot",
+  "desc": "Does area-of-effect damage to ground targets",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 100.0,
+  "time": 55.0,
+  "supply": 5.0,
+  "producer": [
+   "Building.Production.Tank"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 700.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 700.0,
+   "MaxHealth": 700.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Corp_Microwave",
+   "DamageApplicationTickTime": 0.09,
+   "DamagePerShot": 1.5,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "AreaEffectRange": 200.0,
+   "EffectiveRange": 1100.0,
+   "ProjectileSpeed": 100.0,
+   "dps": 1.5
+  },
+  "upgrades": [
+   "RI_Corp_Raybot_MovementSpeed_C",
+   "RI_Corp_Raybot_WeaponRange_C",
+   "RI_Corp_Raybot_Slow_C",
+   "RI_Corp_Raybot_ShieldGain_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_SiegeFlyer": {
+  "name": "Siege Flyer",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_SiegeFlyer",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_SiegeFlyer",
+  "desc": "Flying Artillery can go into siege mode",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 120.0,
+  "time": 45.0,
+  "supply": 5.0,
+  "producer": [
+   "Building.Production.Air"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 350.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 350.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Corp_SiegeTankMissiles",
+   "DamagePerShot": 8.75,
+   "ShotCooldown": 0.2,
+   "BurstLength": 2,
+   "BurstCooldown": 0.71,
+   "EffectiveRange": 750.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 19.23
+  },
+  "upgrades": [
+   "RI_Corp_SiegeFlyer_ImprovedSiegeRange_C",
+   "RI_Corp_SiegeFlyer_ImprovedAARange_C",
+   "RI_Corp_SiegeFlyer_FasterSiegeMode_C",
+   "RI_Corp_SiegeFlyer_ArmorShred_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_Terminator": {
+  "name": "Terminator",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_Terminator",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_Terminator",
+  "desc": "Advanced Security Bot",
+  "qty": 1,
+  "hexite": 230.0,
+  "flux": 70.0,
+  "time": 60.0,
+  "supply": 8.0,
+  "producer": [
+   "Building.Production.Advanced",
+   "Building.Production.Mech"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 1250.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 1250.0,
+   "MaxHealth": 1250.0,
+   "ArmorRating": 2.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Corp_TerminatorWeapon3",
+   "DamagePerShot": 3.25,
+   "ShotCooldown": 0.1,
+   "BurstLength": 20,
+   "BurstCooldown": 5.0,
+   "EffectiveRange": 650.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 9.42
+  },
+  "upgrades": [
+   "RI_Corp_Terminator_KnockbackRounds_C",
+   "RI_Corp_Terminator_OverchargeDR_C",
+   "RI_Corp_Terminator_ExterminationMissile_C",
+   "RI_Corp_Terminator_Flamethrowers_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_Airlift": {
+  "name": "Air Lift Bot",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_Airlift",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_Transport",
+  "desc": "Can move Turrets, walls and large troops",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 100.0,
+  "time": 40.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Production.Air"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 500.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 350.0,
+  "vitals": {
+   "Health": 500.0,
+   "MaxHealth": 500.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1800.0
+  },
+  "weapon": null,
+  "upgrades": [
+   "RI_Corp_AirliftBot_SafeDrop_C",
+   "RI_Corp_AirliftBot_MovmentSpeed_C",
+   "RI_Corp_AirliftBot_ShieldedDrop_C",
+   "RI_Corp_AirliftBot_InsideShooting_C"
+  ]
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_Worker": {
+  "name": "Builder Bot",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_Worker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Corp_Worker",
+  "desc": "Builder Bots can build buildings and harvest resources from resource structures.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Building.Nova.HQ"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Attackable.ArmorType.Light",
+   "Attackable.Unit.Worker",
+   "Unit.Builder",
+   "Unit.IgnoreAllArmySelect"
+  ],
+  "hp": 88.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 360.0,
+  "vitals": {
+   "ArmorRating": 0.0,
+   "Health": 88.0,
+   "MaxHealth": 88.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Prot_WorkerRifle1",
+   "DamagePerShot": 5.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 800.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 5.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_DreadHover": {
+  "name": "Corsair Hovercraft",
+  "asset": "Archetypes_Troops/Troop_DreadHover",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Dread_Craft",
+  "desc": "Medium hovercraft which can lay mines which explode upon contact with enemies.",
+  "qty": 2,
+  "hexite": 83.0,
+  "flux": 25.0,
+  "time": 20.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Local.Dread.Craft"
+  ],
+  "hp": 375.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 375.0,
+   "MaxHealth": 375.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_DreadCraftLauncher",
+   "WeaponName": "Improvised Krakatoa Rockets",
+   "ShotCooldown": 0.04,
+   "BurstLength": 3,
+   "BurstCooldown": 3.0,
+   "LeadTargetLocation": 0.9,
+   "EffectiveRange": 900.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 1500.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Dread_Demo": {
+  "name": "Corsair Raider",
+  "asset": "Archetypes_Troops/Troop_Dread_Demo",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Dread_Demolition",
+  "desc": "Light infantry which can steal Hexite from enemy harvesters and extractors.\r\nCan jump up and down cliffs. Deals bonus damage to Harvesters. ",
+  "qty": 3,
+  "hexite": 58.0,
+  "flux": 0.0,
+  "time": 30.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Dread.Raider"
+  ],
+  "hp": 150.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Dread_Raider_Rifle",
+   "WeaponName": "S-2 Marksman",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 0.62,
+   "BurstLength": 1,
+   "BurstCooldown": 1.5,
+   "EffectiveRange": 1000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.5
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 8.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_DreadSniper": {
+  "name": "Corsair Deadeye",
+  "asset": "Archetypes_Troops/Troop_DreadSniper",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Dread_Sniper",
+  "desc": "Long range infantry that deals bonus damage against light units.",
+  "qty": 2,
+  "hexite": 0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Dread.Sniper"
+  ],
+  "hp": 100.0,
+  "shields": 100.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 2000.0,
+  "energy": null,
+  "regen": null,
+  "speed": 425.0,
+  "vitals": {
+   "Health": 100.0,
+   "MaxHealth": 100.0,
+   "Shields": 100.0,
+   "MaxShields": 100.0,
+   "SightRange": 2000.0,
+   "RegenRateShields": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Dread_Sniper_Rifle",
+   "WeaponName": "H-52 Eagleshot",
+   "DamagePerShot": 25.0,
+   "ShotCooldown": 0.1,
+   "BurstLength": 1,
+   "BurstCooldown": 2.2,
+   "EffectiveRange": 2000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 2.0
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 11.36
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Dread_Flamer": {
+  "name": "Corsair Flamer",
+  "asset": "Archetypes_Troops/Troop_Dread_Flamer",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_D_Flame",
+  "desc": "Heavy tank with short range area damage.\r\nDeals bonus damage against light units.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": 35.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Dread.Flamer"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 2.0,
+   "StunResist": 40.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_DreadFlamer",
+   "BeamLeewayAfterTargeting": 0.25,
+   "WeaponName": "Rigged G17 Flamespitter",
+   "DamagePerShot": 8.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 350.0,
+   "ProjectileSpeed": 100.0,
+   "DamageTypeTags": [
+    "Weapon.Damage.Burning_Death"
+   ],
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 1.5
+   },
+   "dps": 8.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Dread_Drone": {
+  "name": "Drone",
+  "asset": "Archetypes_Troops/Troop_Dread_Drone",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_D_Hover_Drone",
+  "desc": "Drone",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Local.General.Drone"
+  ],
+  "hp": 10000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "MaxHealth": 10000.0,
+   "Health": 10000.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Dread_DreadDrone",
+   "DamagePerShot": 30.0,
+   "ShotCooldown": 0.6,
+   "BurstLength": 1,
+   "BurstCooldown": 0.6,
+   "EffectiveRange": 800.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 50.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Dread_Rover": {
+  "name": "Corsair Rover",
+  "asset": "Archetypes_Troops/Troop_Dread_Rover",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_D_Rover",
+  "desc": "Light vehicle which can shoot while moving.\r\nGains bonus attack speed against nearby units.",
+  "qty": 2,
+  "hexite": 100.0,
+  "flux": 0,
+  "time": 35.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Local.Dread.Rover"
+  ],
+  "hp": 320.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 700.0,
+  "vitals": {
+   "Health": 320.0,
+   "MaxHealth": 320.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Dread_Rover_Gatling",
+   "WeaponName": "M12 Gatling Gun",
+   "DamagePerShot": 4.0,
+   "ShotCooldown": 0.43,
+   "BurstLength": 50,
+   "BurstCooldown": 0.1,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 9.45
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Empire_Worker": {
+  "name": "Laborer",
+  "asset": "Archetypes_Troops/Troop_Empire_Worker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Empire_Worker",
+  "desc": "Can build buildings and repair mechanical units and structures",
+  "qty": 1,
+  "hexite": 5.0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Building.Nova.HQ",
+   "Unit.None"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Attackable.ArmorType.Light",
+   "Attackable.Unit.Worker",
+   "Unit.Builder",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.Biological"
+  ],
+  "hp": 50.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 50.0,
+   "MaxHealth": 50.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Legion/Weapon_Legion_MP_Harvester_Repair",
+   "WeaponName": "Tools of Labour",
+   "FastDamageSettings": {
+    "bIsHeal": true
+   },
+   "DamagePerShot": 26.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.33,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ScanTargetType": "ENovaFriendlyFire::TARGET_ONLYTEAM",
+   "dps": 19.55
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_GrellAirCaster": {
+  "name": "Grell Air Caster",
+  "asset": "Archetypes_Troops/Troop_GrellAirCaster",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_GrellAirCaster",
+  "desc": "Flyer and caster",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 150.0,
+  "time": 50.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Production.Tank"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 400.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 400.0,
+   "MaxHealth": 400.0,
+   "MaxEnergy": 100.0,
+   "Energy": 50.0,
+   "RegenRateEnergy": 1.5,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_AirCaster",
+   "WeaponName": "Magellan Light Pulse Cannon",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 1.1,
+   "BurstLength": 1,
+   "BurstCooldown": 1.1,
+   "EffectiveRange": 1400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "dps": 10.91
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_GrellBehemoth": {
+  "name": "Behemoth",
+  "asset": "Archetypes_Troops/Troop_GrellBehemoth",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_GrellBehemoth",
+  "desc": "Heavy flying brawler, periodically launches a fireball dealing area damage. Spawns Skrell on death. Deals bonus damage to Heavy.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 200.0,
+  "time": 70.0,
+  "supply": 8.0,
+  "producer": [
+   "Building.Production.Advanced",
+   "Building.Production.Air"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABES",
+   "Attackable.Biological",
+   "Attackable.FlyingUnit"
+  ],
+  "hp": 700.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": 5.0,
+  "regen": null,
+  "speed": 475.0,
+  "vitals": {
+   "Health": 700.0,
+   "MaxHealth": 700.0,
+   "SightRange": 1800.0,
+   "StunResist": 40.0,
+   "ArmorRating": 1.0,
+   "Energy": 5.0,
+   "MaxEnergy": 5.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_GrellBehemoth",
+   "WeaponName": "Plasma Torrent",
+   "DamagePerShot": 35.0,
+   "ShotCooldown": 0.05,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 1100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2000.0,
+   "HomingAcceleration": 100000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 2.0
+   },
+   "dps": 17.5
+  },
+  "upgrades": [
+   "RI_Grell_Behemoth_WeaponRange_C",
+   "RI_Grell_Behemoth_Sacrifice_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_GrellHarbinger": {
+  "name": "Harbinger",
+  "asset": "Archetypes_Troops/Troop_GrellHarbinger",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_GrellHarbinger",
+  "desc": "Durable short ranged unit that can spend health to create damaging eruptions. Deals bonus damage to Heavy.",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 50.0,
+  "time": 35.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Grell.Production2"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological"
+  ],
+  "hp": 400.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": 9.0,
+  "speed": 525.0,
+  "vitals": {
+   "Health": 400.0,
+   "MaxHealth": 400.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0,
+   "RegenRateHealth": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_HarbingerWeapon",
+   "WeaponName": "Corrosive Spit",
+   "DamagePerShot": 24.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.7,
+   "EffectiveRange": 600.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 1500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 2.0
+   },
+   "dps": 14.12
+  },
+  "upgrades": [
+   "RI_Ability_EruptionRadius2_C",
+   "RI_Harbinger_Speed_and_Armor_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Grell_BroodGuard": {
+  "name": "Keeper",
+  "asset": "Archetypes_Troops/Troop_Grell_BroodGuard",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_GrellingBig",
+  "desc": "Tanky melee unit which spawns temporary Arkanids upon taking damage.",
+  "qty": 2,
+  "hexite": 150.0,
+  "flux": 50.0,
+  "time": 40.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Grell.Production2"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Biological",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_GrellingBig",
+   "WeaponName": "Keeper Talons",
+   "DamagePerShot": 20.0,
+   "ShotCooldown": 1.3,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3,
+   "EffectiveRange": 140.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 15.38
+  },
+  "upgrades": [
+   "RI_Grell_BroodGuard_HPUpgrade_C",
+   "RI_Grell_BroodGuard_RegenUpgrade_C",
+   "RI_Grell_BroodGuard_MoreSpiderlings_C",
+   "RI_Grell_BroodGuard_MoreSpiderlings_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_GrellLasher": {
+  "name": "Lasher",
+  "asset": "Archetypes_Troops/Troop_GrellLasher",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_GrellLasher",
+  "desc": "Light ranged combat unit. Deals bonus damage to Medium.",
+  "qty": 2,
+  "hexite": 100.0,
+  "flux": 25.0,
+  "time": 32.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Grell.Production1"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 110.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 625.0,
+  "vitals": {
+   "Health": 110.0,
+   "MaxHealth": 110.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_LasherWeapon_Toxin",
+   "WeaponName": "Acidic Spines",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 1.4,
+   "BurstLength": 1,
+   "BurstCooldown": 1.4,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2500.0,
+   "HomingAcceleration": 100000000.0,
+   "bFastDamageApplication": false,
+   "dps": 8.57
+  },
+  "upgrades": [
+   "RI_Lasher_Attack_Range_C",
+   "RI_Lasher_MovementSpeed_C",
+   "RI_Grell_MP_Lasher_TakeFlight_C",
+   "RI_Grell_Lasher_Camo_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_GrellReaver": {
+  "name": "Reaver",
+  "asset": "Archetypes_Troops/Troop_GrellReaver",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_GrellReaver",
+  "desc": "Heavy armored melee unit that can charge, knocking back enemies and dealing damage.",
+  "qty": 1,
+  "hexite": 200.0,
+  "flux": 100.0,
+  "time": 80.0,
+  "supply": 8.0,
+  "producer": [
+   "Building.Production.Advanced",
+   "Building.Production.Mech"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABES",
+   "Attackable.Biological"
+  ],
+  "hp": 900.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 3.0,
+  "sight": 1600.0,
+  "energy": 15.0,
+  "regen": null,
+  "speed": 525.0,
+  "vitals": {
+   "Health": 900.0,
+   "MaxHealth": 900.0,
+   "SightRange": 1600.0,
+   "Energy": 15.0,
+   "MaxEnergy": 15.0,
+   "ArmorRating": 3.0,
+   "StunResist": 50.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/GrellReaverWeapon",
+   "WeaponName": "Colossal Scythes",
+   "DamagePerShot": 51.0,
+   "BurstLength": 2,
+   "BurstCooldown": 2.0,
+   "AreaEffectRange": 60.0,
+   "EffectiveRange": 175.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 51.0
+  },
+  "upgrades": [
+   "RI_Grell_Reaver_ImprovedCharge_C",
+   "RI_Grell_Reaver_ArmorRating_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_GrellSkrelling": {
+  "name": "Grell Raptor",
+  "asset": "Archetypes_Troops/Troop_GrellSkrelling",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Raptor",
+  "desc": "Flying Caster",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 50.0,
+  "time": 30.0,
+  "supply": 1.0,
+  "producer": [
+   "Building.Production.Advanced"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Light",
+   "Attackable.Unit.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 70.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1400.0,
+  "energy": null,
+  "regen": null,
+  "speed": 800.0,
+  "vitals": {
+   "Health": 70.0,
+   "MaxHealth": 70.0,
+   "SightRange": 1400.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/GrellSkrellWeapon",
+   "WeaponName": "Astral Blight",
+   "DamagePerShot": 6.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.FlyingUnit'}": 2.5,
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 2.0
+   },
+   "bFastDamageApplication": false,
+   "dps": 6.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_GrellWeaver": {
+  "name": "Weaver",
+  "asset": "Archetypes_Troops/Troop_GrellWeaver",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_GrellWeaver",
+  "desc": "Ranged spellcaster. Deals bonus damage to Air.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 150.0,
+  "time": 40.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Grell.Production2"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Logic.ConstantMaxEnergy",
+   "Attackable.Biological"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "Energy": 80.0,
+   "MaxEnergy": 100.0,
+   "SightRange": 1600.0,
+   "RegenRateEnergy": 2.5
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_WeaverAtack",
+   "WeaponName": "Mephitic Spit",
+   "DamagePerShot": 20.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.FlyingUnit'}": 2.0
+   },
+   "bFastDamageApplication": false,
+   "dps": 10.0
+  },
+  "upgrades": [
+   "RI_Grell_Weaver_CastRange_C",
+   "RI_Grell_Weaver_CastRange_C"
+  ]
+ },
+ "Archetypes_Troops/Multiplayer/Grell/Troop_Grell_MP_Mandragora": {
+  "name": "Mandragora",
+  "asset": "Archetypes_Troops/Multiplayer/Grell/Troop_Grell_MP_Mandragora",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Beetle",
+  "desc": "Melee unit with long reach that deals area damage. ",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 25.0,
+  "time": 35.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Grell.Production1"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological"
+  ],
+  "hp": 350.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Grell_Beetle",
+   "WeaponName": "Savage Maw",
+   "DamagePerShot": 32.0,
+   "ShotCooldown": 1.78,
+   "BurstLength": 1,
+   "BurstCooldown": 1.78,
+   "AreaEffectRange": 125.0,
+   "EffectiveRange": 275.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 17.98
+  },
+  "upgrades": [
+   "RI_Grell_Beetle_SplashWeapon_C",
+   "RI_Grell_Beetle_Burrow_C",
+   "RI_Grell_Beetle_KillStim_C",
+   "RI_Grell_Beetle_KillStim_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Grell_Extractor": {
+  "name": "Feeder Vine",
+  "asset": "Archetypes_Troops/Troop_Grell_Extractor",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Extractor",
+  "desc": "Extracts Hexite.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.Biological",
+   "Logic.DontRally",
+   "Attackable.Building",
+   "Building.Extractor",
+   "Logic.NoVeterancy",
+   "Logic.BlockingForConstruction",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Grell_Lurker": {
+  "name": "Grell Infester",
+  "asset": "Archetypes_Troops/Troop_Grell_Lurker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Lurker",
+  "desc": "Grell Infester",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 350.0,
+  "time": 25.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Production.Tank"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 400.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 350.0,
+  "vitals": {
+   "Health": 400.0,
+   "MaxHealth": 400.0,
+   "SightRange": 1800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Grell_Seedling": {
+  "name": "Seedling",
+  "asset": "Archetypes_Troops/Troop_Grell_Seedling",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Seedling",
+  "desc": "Can build structures on biomass.\r\nWhen infused, becomes a fast flying scout unit, still capable of building structures.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Temporary",
+   "Attackable.ArmorType.Light",
+   "Unit.Builder",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.Biological"
+  ],
+  "hp": 20.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1400.0,
+  "energy": null,
+  "regen": null,
+  "speed": 225.0,
+  "vitals": {
+   "Health": 20.0,
+   "MaxHealth": 20.0,
+   "SightRange": 1400.0,
+   "Detection": 0.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_GrellThresher": {
+  "name": "Thresher",
+  "asset": "Archetypes_Troops/Troop_GrellThresher",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Thresher",
+  "desc": "Heavy long range siege unit with splash damage. Deals bonus damage to Buildings.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 175.0,
+  "time": 50.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Production.Advanced"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Local.Grell.Thresher"
+  ],
+  "hp": 350.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_ThresherVoidBomb",
+   "WeaponName": "Void Bomb",
+   "DamagePerShot": 120.0,
+   "BurstLength": 1,
+   "BurstCooldown": 3.3,
+   "AreaEffectRange": 250.0,
+   "MinRange": 800.0,
+   "EffectiveRange": 2700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_ARC_LATERAL_PROJECTILE",
+   "ProjectileSpeed": 1250.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.Building'}": 2.0
+   },
+   "bFireOnlyAtTargetable": false,
+   "dps": 36.36
+  },
+  "upgrades": [
+   "RI_Grell_Thresher_DoT_C",
+   "RI_Grell_Thresher_FastSiege_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Grell_Worker": {
+  "name": "Ergate",
+  "asset": "Archetypes_Troops/Troop_Grell_Worker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Grell_Worker",
+  "desc": "Can harvest resources from structures",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 0,
+  "time": 25.0,
+  "supply": 1.0,
+  "producer": [
+   "Building.Grell.PrimeRoot"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Attackable.ArmorType.Light",
+   "Attackable.Unit.Worker",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.Biological"
+  ],
+  "hp": 350.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 300.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_WorkerAttack",
+   "DamagePerShot": 15.0,
+   "ShotCooldown": 0.1,
+   "BurstLength": 3,
+   "BurstCooldown": 1.7,
+   "EffectiveRange": 500.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_PROJECTILE",
+   "ProjectileSpeed": 800.0,
+   "HomingAcceleration": 1500.0,
+   "dps": 23.68
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Prot_Griffin": {
+  "name": "Griffin",
+  "asset": "Archetypes_Troops/Troop_Prot_Griffin",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Griffin",
+  "desc": "Fast airship that can repair mechanical units. Detector.",
+  "qty": 1,
+  "hexite": 125.0,
+  "flux": 175.0,
+  "time": 53.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Production.Air"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1800.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_AirCaster",
+   "WeaponName": "Magellan Light Pulse Cannon",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 1.1,
+   "BurstLength": 1,
+   "BurstCooldown": 1.1,
+   "EffectiveRange": 1400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "dps": 10.91
+  },
+  "upgrades": [
+   "RI_Prot_Artemis_EMP_C",
+   "RI_Prot_MP_Griffin_UpgradeHealTurret_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Kingdom_Crab": {
+  "name": "Cha'Kru Clakjaw",
+  "asset": "Archetypes_Troops/Troop_Kingdom_Crab",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Kingdom_Crab",
+  "desc": "[DYNAMIC]",
+  "qty": 2,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic",
+   "Building.Merc.B"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.B",
+   "Attackable.Beast"
+  ],
+  "hp": 275.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 5.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": 3.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 275.0,
+   "MaxHealth": 275.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 5.0,
+   "RegenRateHealth": 3.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_KingdomCrab",
+   "WeaponName": "Stonesplitting Pincers",
+   "DamagePerShot": 18.0,
+   "ShotCooldown": 0.8,
+   "BurstLength": 1,
+   "BurstCooldown": 0.8,
+   "EffectiveRange": 140.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 22.5
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_KingdomCrabSmall": {
+  "name": "Cha'Kru Ghost Crab",
+  "asset": "Archetypes_Troops/Troop_KingdomCrabSmall",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Kingdom_CrabSmall",
+  "desc": "Light melee unit which explodes, dealing area damage. \r\nDeals bonus damage to Light. ",
+  "qty": 5,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 1.0,
+  "producer": [
+   "Building.Merc.Generic",
+   "Building.Merc.B"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.B",
+   "Attackable.Unit.Chakru.GhostCrab"
+  ],
+  "hp": 60.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 60.0,
+   "MaxHealth": 60.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_SmallCrab_Suicide",
+   "WeaponName": "Explosive Carapace",
+   "DamagePerShot": 40.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "AreaEffectRange": 300.0,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_DUMMY_SHOW",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 2.0
+   },
+   "dps": 40.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_KingdomCultist": {
+  "name": "Cha'Kru Pak'o",
+  "asset": "Archetypes_Troops/Troop_KingdomCultist",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Kingdom_Cultist",
+  "desc": "Light infantry that heals allied biological units.",
+  "qty": 2,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic",
+   "Building.Merc.A"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.A"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_KingdomCultist_Heal",
+   "WeaponName": "Cultivator's Touch",
+   "DamagePerShot": 19.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3,
+   "EffectiveRange": 400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_INVISIBLE",
+   "HomingAcceleration": 100000000.0,
+   "ScanTargetType": "ENovaFriendlyFire::TARGET_ONLYTEAM",
+   "dps": 14.62
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Kingdom_Jaguar": {
+  "name": "Cha\u2019Kru Ghost Crab",
+  "asset": "Archetypes_Troops/Troop_Kingdom_Jaguar",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Kingdom_Jaguar",
+  "desc": null,
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Unit.Temporary",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.Unit.Chakru.GhostCrab"
+  ],
+  "hp": 60.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 60.0,
+   "MaxHealth": 60.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_KingdomJaguar",
+   "DamagePerShot": 7.0,
+   "ShotCooldown": 1.3125,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3125,
+   "EffectiveRange": 74.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 5.33
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Kingdom_Rageborn": {
+  "name": "Cha'Kru Saq'chi",
+  "asset": "Archetypes_Troops/Troop_Kingdom_Rageborn",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Kingdom_Rageborn",
+  "desc": "Medium melee brawler. Slams ground every 4th attack, damaging and slowing nearby enemy units.",
+  "qty": 2,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic",
+   "Building.Merc.A"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Logic.ABES",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.A"
+  ],
+  "hp": 625.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": 4.0,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 625.0,
+   "MaxHealth": 625.0,
+   "SightRange": 1600.0,
+   "MaxEnergy": 4.0,
+   "Energy": 4.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_KingdomRageborn",
+   "WeaponName": "Blood Slam",
+   "DamagePerShot": 50.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.8,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 27.78
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Kingdom_Warrior": {
+  "name": "Cha'Kru Chas'ki",
+  "asset": "Archetypes_Troops/Troop_Kingdom_Warrior",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Kingdom_Warrior",
+  "desc": "Ranged skirmisher that moves faster out of combat.\r\nDeals bonus damage to Harvesters. ",
+  "qty": 3,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic",
+   "Building.Merc.A"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.A"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 625.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Kingdom_BloodWarriorWeapon",
+   "WeaponName": "Sacred Knives",
+   "DamagePerShot": 18.0,
+   "ShotCooldown": 1.6,
+   "BurstLength": 1,
+   "BurstCooldown": 1.6,
+   "EffectiveRange": 1100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.5
+   },
+   "dps": 11.25
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Kingdom_CannibalShrimp": {
+  "name": "Cha'Kru Hat'un",
+  "asset": "Archetypes_Troops/Troop_Kingdom_CannibalShrimp",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Kingdom_Wurm",
+  "desc": "Large melee unit that can create a Rift, blocking unit pathing.",
+  "qty": 1,
+  "hexite": 125.0,
+  "flux": 200.0,
+  "time": null,
+  "supply": 7.0,
+  "producer": [
+   "Building.Merc.Generic",
+   "Building.Merc.B"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.B",
+   "Attackable.Beast"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 625.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0,
+   "StunResist": 50.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_KingdomWurm",
+   "WeaponName": "Rift Breaker",
+   "DamagePerShot": 65.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 110.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 65.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Koru_BileDigger": {
+  "name": "Bile Digger",
+  "asset": "Archetypes_Troops/Troop_Koru_BileDigger",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Koru_BileDigger",
+  "desc": "The Koru Bile Digger moves underground and unearths to reveal a corrossive spitting flower",
+  "qty": 1,
+  "hexite": 125.0,
+  "flux": 0,
+  "time": 16.0,
+  "supply": 1.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 170.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 170.0,
+   "MaxHealth": 170.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_HarbingerWeapon",
+   "WeaponName": "Corrosive Spit",
+   "DamagePerShot": 24.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.7,
+   "EffectiveRange": 600.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 1500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 2.0
+   },
+   "dps": 14.12
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Koru_Carrion": {
+  "name": "Koru Carrion",
+  "asset": "Archetypes_Troops/Troop_Koru_Carrion",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Koru_Carrion",
+  "desc": "Koru Carrion",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 200.0,
+  "time": 30.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological"
+  ],
+  "hp": 1200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 250.0,
+  "vitals": {
+   "Health": 1200.0,
+   "MaxHealth": 1200.0,
+   "SightRange": 1800.0,
+   "ArmorRating": 2.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Koru_Carrion",
+   "WeaponName": "Corroding Lash",
+   "DamagePerShot": 150.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_INVISIBLE",
+   "dps": 75.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Koru_Parasite": {
+  "name": "Koru Parasite",
+  "asset": "Archetypes_Troops/Troop_Koru_Parasite",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Koru_Parasite",
+  "desc": "Koru Parasite",
+  "qty": 1,
+  "hexite": null,
+  "flux": null,
+  "time": null,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 450.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 450.0,
+   "MaxHealth": 450.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Koru_Parasite",
+   "WeaponName": "Fluxtouched Claws",
+   "DamagePerShot": 75.0,
+   "ShotCooldown": 0.6,
+   "BurstLength": 1,
+   "BurstCooldown": 0.6,
+   "EffectiveRange": 300.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 125.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Koru_Tainted": {
+  "name": "Koru Tainted",
+  "asset": "Archetypes_Troops/Troop_Koru_Tainted",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Koru_Tainted",
+  "desc": "Koru Tainted",
+  "qty": 2,
+  "hexite": 125.0,
+  "flux": 0,
+  "time": 16.0,
+  "supply": 1.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 170.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 170.0,
+   "MaxHealth": 170.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_GrellingMelee",
+   "WeaponName": "Feral Claws",
+   "DamagePerShot": 6.0,
+   "ShotCooldown": 0.65,
+   "BurstLength": 1,
+   "BurstCooldown": 0.65,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 9.23
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Legion_Harvester": {
+  "name": "Legion Labourer",
+  "asset": "Archetypes_Troops/Troop_Legion_Harvester",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Legion_Harvester_Limited",
+  "desc": "Harvests flux.\r\nCan build and repair mechanical units and structures.",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 0,
+  "time": 12.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Production.Harvester"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.Biological",
+   "Attackable.Unit.Scavenger",
+   "Unit.Builder",
+   "Attackable.SecondaryType.Infantry",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 150.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": 4.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "RegenRateHealth": 4.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Legion/Weapon_Legion_MP_Harvester_Repair",
+   "WeaponName": "Tools of Labour",
+   "FastDamageSettings": {
+    "bIsHeal": true
+   },
+   "DamagePerShot": 26.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.33,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ScanTargetType": "ENovaFriendlyFire::TARGET_ONLYTEAM",
+   "dps": 19.55
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Empire_Fanatic": {
+  "name": "Dark Disciple",
+  "asset": "Archetypes_Troops/Troop_Empire_Fanatic",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_DarkDisciple",
+  "desc": "Light ranged infantry. \r\nIts damage increases the longer it attacks a single target. Loses half of bonus damage upon switching target. Deals bonus damage to Heavy.",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 100.0,
+  "time": 48.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.DarkDisciple"
+  ],
+  "hp": 180.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 180.0,
+   "MaxHealth": 180.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Legion_Psyker",
+   "WeaponName": "Oblivion's Call",
+   "DamagePerShot": 6.0,
+   "ShotCooldown": 0.8,
+   "BurstLength": 1,
+   "BurstCooldown": 0.8,
+   "EffectiveRange": 1400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 1.75
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 7.5
+  },
+  "upgrades": [
+   "RI_Leg_Psyker_Frenzy_C",
+   "RI_Leg_Psyker_Frenzy_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Leg_Dreadnaught": {
+  "name": "Dreadnought",
+  "asset": "Archetypes_Troops/Troop_Leg_Dreadnaught",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Dreadnaught",
+  "desc": "Massive heavy aircraft with 2 slots installable turrets.\r\nTurrets have 200 health and split damage with the Dreadnought one turret at a time ",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 250.0,
+  "time": 80.0,
+  "supply": 15.0,
+  "producer": [
+   "Building.Production.Mech",
+   "Building.Production.Tank"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Unit.Massive",
+   "Local.Legion.Dreadnought"
+  ],
+  "hp": 800.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 800.0,
+   "MaxHealth": 800.0,
+   "SightRange": 1800.0,
+   "StunResist": 70.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Empire_EmperorProjection": {
+  "name": "Emperor Projection",
+  "asset": "Archetypes_Troops/Troop_Empire_EmperorProjection",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_EmperorProjection",
+  "desc": null,
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Logic.NoVeterancy",
+   "Attackable.Unit.Massive",
+   "Logic.MapBoss",
+   "Local.Legion.Emperor"
+  ],
+  "hp": 5000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 5000.0,
+   "MaxHealth": 5000.0,
+   "ArmorRating": 2.0,
+   "SightRange": 1800.0,
+   "StunResist": 100.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Legion_EmperorProjection",
+   "DamagePerShot": 100.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.4,
+   "AreaEffectRange": 175.0,
+   "EffectiveRange": 300.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.Building'}": 2.0
+   },
+   "bFireOnlyAtTargetable": false,
+   "dps": 71.43
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Leg_Extractor": {
+  "name": "Extractor",
+  "asset": "Archetypes_Troops/Troop_Leg_Extractor",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Extractor",
+  "desc": "Extracts Hexite.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.DontRally",
+   "Attackable.Building",
+   "Building.Extractor",
+   "Logic.NoVeterancy",
+   "Logic.BlockingForConstruction",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_Empire_Galavax": {
+  "name": "Galavax",
+  "asset": "Archetypes_Heroes/Troop_Empire_Galavax",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Galavax",
+  "desc": "Ranged caster hero with Fireball and Sacrificial Spear abilities.",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 150.0,
+  "time": 45.0,
+  "supply": 10.0,
+  "producer": [
+   "Building.Production.Advanced"
+  ],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 260.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 525.0,
+  "vitals": {
+   "Health": 260.0,
+   "MaxHealth": 260.0,
+   "MaxEnergy": 100.0,
+   "Energy": 50.0,
+   "RegenRateEnergy": 2.5,
+   "SightRange": 1800.0,
+   "StunResist": 40.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Legion/Weapon_Legion_MP_Galavax",
+   "WeaponName": "The Emperor's Reach",
+   "DamagePerShot": 22.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.4,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2000.0,
+   "HomingAcceleration": 100000000.0,
+   "dps": 15.71
+  },
+  "upgrades": [
+   "RI_Empire_Hero3_LightningSpear_C",
+   "RI_Empire_Hero3_ImprovedSacrificeHealing_C",
+   "RI_Empire_Hero3_ImprovedFireball_C",
+   "RI_Empire_Hero3_FastFireball_C"
+  ]
+ },
+ "Archetypes_Buildings/Turret_HeroHallCaster": {
+  "name": "Proxy",
+  "asset": "Archetypes_Buildings/Turret_HeroHallCaster",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_HeroHallProxy",
+  "desc": null,
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": null,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": null,
+  "hp": null,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": null,
+  "energy": null,
+  "regen": null,
+  "speed": null,
+  "vitals": {},
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Troop_Empire_Inquisitress": {
+  "name": "Inquisitress",
+  "asset": "Archetypes_Heroes/Troop_Empire_Inquisitress",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Inquisitress",
+  "desc": "Melee hero who can charge through enemies or cleave them apart.",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 150.0,
+  "time": 45.0,
+  "supply": 10.0,
+  "producer": [
+   "Building.Production.Advanced"
+  ],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 350.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "MaxEnergy": 100.0,
+   "Energy": 50.0,
+   "RegenRateEnergy": 2.5,
+   "SightRange": 1800.0,
+   "StunResist": 70.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Leg_Inquistress_Melee",
+   "WeaponName": "Sylthar",
+   "DamagePerShot": 31.0,
+   "ShotCooldown": 1.05,
+   "BurstLength": 1,
+   "BurstCooldown": 1.05,
+   "EffectiveRange": 150.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 29.52
+  },
+  "upgrades": [
+   "RI_Empire_Hero1_ImprovedCharge_C",
+   "RI_Empire_Hero1_ImprovedCleave_C",
+   "RI_Empire_Hero1_OneLifeForAnother_C",
+   "RI_Legion_MP_Inquisitress_ChargeFire_C"
+  ]
+ },
+ "Archetypes_Heroes/Troop_Empire_Kraegar": {
+  "name": "Kraegar",
+  "asset": "Archetypes_Heroes/Troop_Empire_Kraegar",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Kraegar",
+  "desc": "Ranged hero who can fire a powerful shot and activate a burst of speed.\r\nSpawns with his war-beast Krag'vorn, which grows by feeding on fallen beast allies. ",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 150.0,
+  "time": 45.0,
+  "supply": 10.0,
+  "producer": [
+   "Building.Production.Advanced"
+  ],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 260.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 260.0,
+   "MaxHealth": 260.0,
+   "SightRange": 1800.0,
+   "StunResist": 40.0,
+   "MaxEnergy": 100.0,
+   "Energy": 50.0,
+   "RegenRateEnergy": 2.5
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Legion/Weapon_Legion_MP_Kraegar",
+   "WeaponName": "Plaguebringer",
+   "DamagePerShot": 15.0,
+   "ShotCooldown": 1.2,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 11.54
+  },
+  "upgrades": [
+   "RI_Empire_Hero2_SpeedburstAOE_C",
+   "RI_Empire_Hero2_MoreFeed_C",
+   "RI_Empire_Hero2_PiercingShotExplosion_C",
+   "RI_Empire_Hero2_MoreDogs_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Empire_Mammoth": {
+  "name": "Mammoth",
+  "asset": "Archetypes_Troops/Troop_Empire_Mammoth",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Mammoth",
+  "desc": "Heavy beast that can be mounted by Legion infantry units.\r\nCan walk over allied infantry. Deals {dmg} damage in a line upon killing a unit. Deals bonus damage to Buildings.",
+  "qty": 1,
+  "hexite": 175.0,
+  "flux": 100.0,
+  "time": 48.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Prot.Factory"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Mammoth",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Beast"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Mammoth",
+   "WeaponName": "Unstoppable Ram",
+   "DamagePerShot": 90.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 250.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.Building'}": 2.5
+   },
+   "dps": 45.0
+  },
+  "upgrades": [
+   "RI_Empire_Mammoth_DoubleStats_C",
+   "RI_Empire_Mammoth_DoubleStats_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Empire_Steelsworn": {
+  "name": "Steelsworn",
+  "asset": "Archetypes_Troops/Troop_Empire_Steelsworn",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Steelsworn",
+  "desc": "Tanky melee infantry.",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 0,
+  "time": 24.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Thrall.Armored"
+  ],
+  "hp": 200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Legion_ThrallMelee",
+   "WeaponName": "Steel Pincers",
+   "DamagePerShot": 15.0,
+   "ShotCooldown": 1.37,
+   "BurstLength": 1,
+   "BurstCooldown": 1.37,
+   "EffectiveRange": 120.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 10.95
+  },
+  "upgrades": [
+   "RI_Empire_ThrallArmored_T1A_C",
+   "RI_Empire_ThrallArmored_Saw_C",
+   "RI_AThrall_T2Speed_C",
+   "RI_AThrall_T2Speed_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Leg_TerrorTank": {
+  "name": "Terror Tank",
+  "asset": "Archetypes_Troops/Troop_Leg_TerrorTank",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_TerrorTank",
+  "desc": "Massive heavy tank with 4 slots for installable turrets.\r\nTurrets have 500 health and split damage with the Terror Tank one turret at a time",
+  "qty": 1,
+  "hexite": 250.0,
+  "flux": 150.0,
+  "time": 90.0,
+  "supply": 15.0,
+  "producer": [
+   "Building.Production.Mech",
+   "Building.Production.Tank"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Ability.Imperium.TerrorTank.Repair",
+   "Attackable.Unit.Massive",
+   "Local.Legion.TerrorTank"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "SightRange": 1600.0,
+   "StunResist": 70.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Empire_TerrorTankMain",
+   "WeaponName": "Truthbringer Turret",
+   "DamagePerShot": 38.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.9,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 42.22
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Empire_Thrall": {
+  "name": "Thrall",
+  "asset": "Archetypes_Troops/Troop_Empire_Thrall",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_Thrall",
+  "desc": "Expendable ranged infantry.",
+  "qty": 3,
+  "hexite": 50.0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 1.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Thrall.Ranged"
+  ],
+  "hp": 70.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 525.0,
+  "vitals": {
+   "Health": 70.0,
+   "MaxHealth": 70.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Legion_WorkerRifle",
+   "WeaponName": "Galynx Assault Cannon",
+   "DamagePerShot": 7.0,
+   "ShotCooldown": 1.5,
+   "BurstLength": 1,
+   "BurstCooldown": 1.5,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 4.67
+  },
+  "upgrades": [
+   "RI_Empire_Thrall_T1A_C",
+   "RI_Empire_Thrall_T1B_C",
+   "RI_Thrall_T2Speed_C",
+   "RI_Thrall_T2Speed_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Empire_ThrallTotem": {
+  "name": "Sacrificial site",
+  "asset": "Archetypes_Troops/Troop_Empire_ThrallTotem",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Leg_ThrallTotem",
+  "desc": null,
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.IgnoreAllArmySelect",
+   "Local.Legion.Infantry.ThrallTotem",
+   "Attackable.Biological"
+  ],
+  "hp": 150.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 50.0,
+  "energy": null,
+  "regen": null,
+  "speed": null,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "SightRange": 50.0,
+   "StunResist": 100.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Marran_Badger": {
+  "name": "Marran Badger",
+  "asset": "Archetypes_Troops/Troop_Marran_Badger",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Marran_Badger",
+  "desc": null,
+  "qty": 3,
+  "hexite": 0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Marran.Cruicible"
+  ],
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "Shields": 150.0,
+   "MaxShields": 150.0,
+   "SightRange": 1600.0,
+   "RegenRateShields": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_MarranBadgerGun",
+   "WeaponName": "Pulse Charge",
+   "DamagePerShot": 16.0,
+   "ShotCooldown": 1.7,
+   "BurstLength": 1,
+   "BurstCooldown": 1.7,
+   "EffectiveRange": 1500.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 3000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.5
+   },
+   "dps": 9.41
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Marran_Charger": {
+  "name": "Marran Charger",
+  "asset": "Archetypes_Troops/Troop_Marran_Charger",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Marran_Charger",
+  "desc": "Fast and durable transport<br>Generates protective shields on nearby attacked units",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 25.0,
+  "time": 25.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.NoAttackShieldHealer",
+   "Attackable.ArmorType.Medium",
+   "Local.Marran.Charger"
+  ],
+  "hp": 250.0,
+  "shields": 250.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 700.0,
+  "vitals": {
+   "Health": 250.0,
+   "MaxHealth": 250.0,
+   "Shields": 250.0,
+   "MaxShields": 250.0,
+   "SightRange": 1800.0,
+   "RegenRateShields": 9.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Marran_Halo": {
+  "name": "Marran Halo Tank",
+  "asset": "Archetypes_Troops/Troop_Marran_Halo",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Marran_Halo",
+  "desc": "Tank that can attack while moving.\r\nEach attack charges up a powerful laser, dealing damage in a line after {N} attacks.",
+  "qty": 1,
+  "hexite": 117.0,
+  "flux": 233.0,
+  "time": 40.0,
+  "supply": 7.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABES",
+   "Local.Marran.HaloTank"
+  ],
+  "hp": 350.0,
+  "shields": 350.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": 4.0,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "Shields": 350.0,
+   "MaxShields": 350.0,
+   "SightRange": 1600.0,
+   "MaxEnergy": 4.0,
+   "Energy": 4.0,
+   "RegenRateShields": 9.0,
+   "StunResist": 40.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Marran_HaloGun",
+   "WeaponName": "Obliterator",
+   "DamagePerShot": 50.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3,
+   "EffectiveRange": 1400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "bHitscanTrackTarget": true,
+   "dps": 38.46
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_MarranHoverTank": {
+  "name": "Marran Pulse Skimmer",
+  "asset": "Archetypes_Troops/Troop_MarranHoverTank",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Marran_HoverTank",
+  "desc": "Fast moving hovertank with quickly recharging shields. Deals bonus damage to Harvesters.",
+  "qty": 2,
+  "hexite": 100.0,
+  "flux": 83.0,
+  "time": 20.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Local.Marran.HoverTank"
+  ],
+  "hp": 100.0,
+  "shields": 200.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 750.0,
+  "vitals": {
+   "Health": 100.0,
+   "MaxHealth": 100.0,
+   "Shields": 200.0,
+   "MaxShields": 200.0,
+   "SightRange": 1600.0,
+   "RegenRateShields": 18.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_MarranHover",
+   "WeaponName": "Pulse Blaster",
+   "DamagePerShot": 8.0,
+   "ShotCooldown": 0.6,
+   "BurstLength": 1,
+   "BurstCooldown": 0.6,
+   "EffectiveRange": 600.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 3000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.5
+   },
+   "bHitscanTrackTarget": true,
+   "dps": 13.33
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Prot_Ironwing": {
+  "name": "Ironwing",
+  "asset": "Archetypes_Troops/Troop_Prot_Ironwing",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_ProtIronwing",
+  "desc": "Fast gunship. Deals bonus damage to Harvesters. ",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 75.0,
+  "time": 40.0,
+  "supply": 5.0,
+  "producer": [
+   "Building.Production.Air"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 175.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 175.0,
+   "MaxHealth": 175.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Protectorate/Weapon_Prot_MP_Ironwing",
+   "WeaponName": "AKUTA 40mm Autocannons",
+   "DamagePerShot": 8.0,
+   "ShotCooldown": 0.2,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 3000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 2.0
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 8.0
+  },
+  "upgrades": [
+   "RI_Prot_MP_Ironwing_SunderMissileUpgrade_C",
+   "RI_Prot_MP_Ironwing_MovespeedUpgrade_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Titan": {
+  "name": "Titan",
+  "asset": "Archetypes_Troops/Troop_Prot_Titan",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Atlas",
+  "desc": "Mobile mech equipped with a powerful secondary anti-air weapon. Main weapon deals bonus damage to Medium.",
+  "qty": 1,
+  "hexite": 125.0,
+  "flux": 75.0,
+  "time": 40.0,
+  "supply": 5.0,
+  "producer": [
+   "Building.Production.Tank"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 425.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 425.0,
+   "MaxHealth": 425.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Atlas_Gatling",
+   "WeaponName": "Dual GSP-114 30mm Rotary Cannon",
+   "DamagePerShot": 8.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.5,
+   "EffectiveRange": 1000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 3000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 1.25
+   },
+   "dps": 16.0
+  },
+  "upgrades": [
+   "RI_Prot_Atlas_Jump_C",
+   "RI_Atlas_Attack_Range_All_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Avenger": {
+  "name": "Avenger",
+  "asset": "Archetypes_Troops/Troop_Prot_Avenger",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Avenger",
+  "desc": "Medium tank with optional turret add-ons<br>Attacks ground units",
+  "qty": 1,
+  "hexite": 125.0,
+  "flux": 25.0,
+  "time": 50.0,
+  "supply": 5.0,
+  "producer": [
+   "Building.Production.Tank"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABES"
+  ],
+  "hp": 550.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 550.0,
+   "MaxHealth": 550.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_ProtAvenger",
+   "DamagePerShot": 25.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.6,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 2.0
+   },
+   "dps": 15.62
+  },
+  "upgrades": [
+   "RI_Prot_Avenger_AutoShot_C",
+   "RI_Prot_Avenger_ShotMitigate_C",
+   "RI_Prot_Avenger_AutoPctShot_C",
+   "RI_Avenger_HardenedArmor_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Bastion": {
+  "name": "Bastion",
+  "asset": "Archetypes_Troops/Troop_Prot_Bastion",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Bastion",
+  "desc": "Infantry with a short range flamethrower. Deals bonus damage to Light.",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 25.0,
+  "time": 30.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Attackable.Unit.Light",
+   "Local.Prot.Bastion"
+  ],
+  "hp": 275.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 540.0,
+  "vitals": {
+   "Health": 275.0,
+   "MaxHealth": 275.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_Bastion",
+   "WeaponName": "G53 Flamethrower ",
+   "DamagePerShot": 16.0,
+   "ShotCooldown": 1.5,
+   "BurstLength": 1,
+   "BurstCooldown": 1.5,
+   "AreaEffectRange": 80.0,
+   "LineDamageRangeMultiplier": 1.5,
+   "EffectiveRange": 225.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "DamageTypeTags": [
+    "Weapon.Damage.Burning_Death"
+   ],
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 2.0
+   },
+   "bLineDamage": true,
+   "dps": 10.67
+  },
+  "upgrades": [
+   "RI_Prot_MedMech_Armor_C",
+   "RI_Prot_MedMech_SpeedyBuff_C",
+   "RI_Prot_MedMech_Range_C",
+   "RI_Prot_MP_Bastion_SelfDestruct_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Commando": {
+  "name": "Commando",
+  "asset": "Archetypes_Troops/Troop_Prot_Commando",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Commando",
+  "desc": "Ranged infantry equipped with a jetpack.",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 0,
+  "time": 24.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 125.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 125.0,
+   "MaxHealth": 125.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Protectorate/Weapon_Prot_MP_Commando",
+   "WeaponName": "S-10 Combat Rifle",
+   "DamagePerShot": 7.0,
+   "ShotCooldown": 0.84,
+   "BurstLength": 1,
+   "BurstCooldown": 0.78,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 8.97
+  },
+  "upgrades": [
+   "RI_Prot_Commando_ImprovedJump_C",
+   "RI_Prot_Com_Range_C",
+   "RI_Prot_Commando_LandStim_C",
+   "RI_Prot_Commando_LandStim_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Extractor": {
+  "name": "Extractor",
+  "asset": "Archetypes_Troops/Troop_Prot_Extractor",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Extractor",
+  "desc": "Extracts Hexite.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.DontRally",
+   "Attackable.Building",
+   "Building.Extractor",
+   "Logic.NoVeterancy",
+   "Logic.BlockingForConstruction",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Prot_Juggernaut": {
+  "name": "Juggernaut",
+  "asset": "Archetypes_Troops/Troop_Prot_Juggernaut",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Juggernaut",
+  "desc": "Heavy tank that gains thermal charge as it attacks. Heat can be vented to deal area damage. Deals bonus damage to Massive.",
+  "qty": 1,
+  "hexite": 175.0,
+  "flux": 125.0,
+  "time": 60.0,
+  "supply": 8.0,
+  "producer": [
+   "Building.Prot.AdvFactory"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Prot.Juggernaut",
+   "Logic.ABES"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1600.0,
+  "energy": 7.0,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 2.0,
+   "Energy": 7.0,
+   "MaxEnergy": 7.0,
+   "StunResist": 50.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_ProtJuggerCannon",
+   "WeaponName": "Dual TL-7 Mag Accelerator Cannons",
+   "DamagePerShot": 120.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.2,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "DamageTypeTags": [
+    "Weapon.Damage.Burning_Death"
+   ],
+   "dps": 54.55
+  },
+  "upgrades": [
+   "RI_Prot_Juggernaut_HeatDischargeMoveCast_C",
+   "RI_Prot_MP_Juggernaut_Armor_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Strider": {
+  "name": "Strider",
+  "asset": "Archetypes_Troops/Troop_Prot_Strider",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Strider",
+  "desc": "Massive walker that can load infantry inside, allowing them to attack with bonus range. Can enter Fortress Mode to provide an aura bonus. Attacks while moving. Heals units inside.",
+  "qty": 1,
+  "hexite": 225.0,
+  "flux": 225.0,
+  "time": 60.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Prot.AdvFactory",
+   "Unit.None"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Prot.Strider",
+   "Attackable.Unit.Massive"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "SightRange": 1600.0,
+   "StunResist": 50.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_Strider_TurboLaser",
+   "WeaponName": "120mm LR Rampart Cannon",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 0.1,
+   "BurstLength": 5,
+   "BurstCooldown": 3.0,
+   "EffectiveRange": 600.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 17.65
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Prot_Worker": {
+  "name": "Engineer",
+  "asset": "Archetypes_Troops/Troop_Prot_Worker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_P_Worker",
+  "desc": "Can build buildings and repair mechanical units and structures",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Building.Nova.HQ",
+   "Unit.None"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Attackable.ArmorType.Light",
+   "Attackable.Unit.Worker",
+   "Unit.Builder",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.Biological"
+  ],
+  "hp": 50.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 50.0,
+   "MaxHealth": 50.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_ProtEnginnerHealBeam",
+   "DamageApplicationTickTime": 1.0,
+   "BeamDamageTickRate": 1.0,
+   "BeamDamageIncreasePerTick": 0.0,
+   "FastDamageSettings": {
+    "bIsHeal": true
+   },
+   "DamagePerShot": 6.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 300.0,
+   "ProjectileSpeed": 100.0,
+   "ScanTargetType": "ENovaFriendlyFire::TARGET_ONLYTEAM",
+   "dps": 6.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/MiscObjects/Troop_GasRefined": {
+  "name": "Convert to Flux",
+  "asset": "Archetypes_Troops/MiscObjects/Troop_GasRefined",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_RefinedGas",
+  "desc": "Converts 400 scrap to 300 flux",
+  "qty": 1,
+  "hexite": 400.0,
+  "flux": 0,
+  "time": 8.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Nova.HQ"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 100.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": null,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 100.0,
+   "MaxHealth": 100.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/MiscObjects/Troop_ScrapConvert": {
+  "name": "Convert to Scrap",
+  "asset": "Archetypes_Troops/MiscObjects/Troop_ScrapConvert",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_RefinedScrap",
+  "desc": "Converts 400 flux to 300 scrap",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 400.0,
+  "time": 8.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Nova.HQ"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 100.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": null,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 100.0,
+   "MaxHealth": 100.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Prot_RepairDrone": {
+  "name": "Drone",
+  "asset": "Archetypes_Troops/Troop_Prot_RepairDrone",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_RepairDrone",
+  "desc": null,
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Local.General.Drone.Repair",
+   "Unit.ExcludeFromStats",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.DummyUnit",
+   "Unit.AutoControlGroup.Ignore"
+  ],
+  "hp": 10000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 1000.0,
+  "vitals": {
+   "MaxHealth": 10000.0,
+   "Health": 10000.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_ProtHealBeam",
+   "DamageApplicationTickTime": 0.5,
+   "BeamDamageIncreasePerTick": 0.0,
+   "DamagePerShot": 1.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.5,
+   "EffectiveRange": 1000.0,
+   "ProjectileSpeed": 100.0,
+   "ScanTargetType": "ENovaFriendlyFire::TARGET_ONLYTEAM",
+   "dps": 2.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_ScoutingDrone": {
+  "name": "Recon Drone",
+  "asset": "Archetypes_Troops/Troop_ScoutingDrone",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_ScoutingDrone",
+  "desc": "Flying scout.",
+  "qty": 1,
+  "hexite": 25.0,
+  "flux": 0,
+  "time": 10.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Production.Harvester"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.ArmorType.Light",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.NoVeterancy",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.ScoutingDrone"
+  ],
+  "hp": 75.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 75.0,
+   "MaxHealth": 75.0,
+   "SightRange": 1800.0,
+   "Detection": 1800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_ScoutingDrone_Legion": {
+  "name": "Scouting Drone",
+  "asset": "Archetypes_Troops/Troop_ScoutingDrone_Legion",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_ScoutingDrone_Legion",
+  "desc": "Light flying scouting drone.",
+  "qty": 1,
+  "hexite": 25.0,
+  "flux": 0,
+  "time": 10.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Production.Harvester"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.ArmorType.Light",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.NoVeterancy",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.ScoutingDrone"
+  ],
+  "hp": 75.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 75.0,
+   "MaxHealth": 75.0,
+   "SightRange": 1800.0,
+   "Detection": 1800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Corporation/Troop_Corp_Spiderbot1": {
+  "name": "Spider Bot",
+  "asset": "Archetypes_Troops/Corporation/Troop_Corp_Spiderbot1",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_SpiderBot",
+  "desc": "Long range single-target damage dealer",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 200.0,
+  "time": 45.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Production.Advanced",
+   "Building.Production.Mech"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 500.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 384.0,
+  "vitals": {
+   "Health": 500.0,
+   "MaxHealth": 500.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Corp_SpiderBot",
+   "WeaponName": "Heavy Railgun",
+   "DamagePerShot": 25.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.5,
+   "EffectiveRange": 2000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 2.5
+   },
+   "bHitscanTrackTarget": true,
+   "dps": 10.0
+  },
+  "upgrades": [
+   "RI_Corp_SpiderBot_DoT_C",
+   "RI_Corp_SpiderBot_HardenedShield_C",
+   "RI_Corp_SpiderBot_PiercingDamage_C",
+   "RI_Corp_SpiderBot_OnKillExplosion_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_GrellSpiderling": {
+  "name": "Spiderling",
+  "asset": "Archetypes_Troops/Troop_GrellSpiderling",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Spiderling",
+  "desc": "Small and weak melee unit.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": 16.0,
+  "supply": 0.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 80.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 725.0,
+  "vitals": {
+   "Health": 80.0,
+   "MaxHealth": 80.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_SpiderlingMelee",
+   "WeaponName": "Arkanid Piercer",
+   "DamagePerShot": 4.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 4.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_StealthTank": {
+  "name": "Stealth Tank",
+  "asset": "Archetypes_Troops/Troop_StealthTank",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_StealthTank",
+  "desc": "Cloaked tank, squishy, fires powerful salvo of missiles.",
+  "qty": 2,
+  "hexite": 50.0,
+  "flux": 100.0,
+  "time": 45.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 450.0,
+  "shields": 750.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 450.0,
+   "MaxHealth": 450.0,
+   "MaxShields": 750.0,
+   "Shields": 750.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_StealthTank",
+   "DamagePerShot": 60.0,
+   "ShotCooldown": 0.04,
+   "BurstCooldown": 6.0,
+   "LeadTargetLocation": 0.9,
+   "EffectiveRange": 900.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_INVISIBLE",
+   "ProjectileSpeed": 2000.0,
+   "dps": 10.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Grell_Stinger": {
+  "name": "Stinger",
+  "asset": "Archetypes_Troops/Troop_Grell_Stinger",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Stinger",
+  "desc": "Fast small melee unit.",
+  "qty": 3,
+  "hexite": 75.0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 1.0,
+  "producer": [
+   "Building.Grell.Production1"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 100.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 100.0,
+   "MaxHealth": 100.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_GrellingMelee",
+   "WeaponName": "Feral Claws",
+   "DamagePerShot": 6.0,
+   "ShotCooldown": 0.65,
+   "BurstLength": 1,
+   "BurstCooldown": 0.65,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 9.23
+  },
+  "upgrades": [
+   "RI_Stinger_MovementSpeed_C",
+   "RI_Grelling_StealthCreep_C",
+   "RI_Grelling_JumpDownCliffs_C",
+   "RI_Stinger_PoisonSting_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Valkaru_Beast": {
+  "name": "Valkaru Beast",
+  "asset": "Archetypes_Troops/Troop_Valkaru_Beast",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Valkaru_Beast",
+  "desc": "Tanky melee unit",
+  "qty": 1,
+  "hexite": 200.0,
+  "flux": 150.0,
+  "time": null,
+  "supply": 6.0,
+  "producer": [
+   "Merc.Upgrade"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Biological",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABES",
+   "Attackable.Unit.Massive",
+   "Attackable.Beast"
+  ],
+  "hp": 800.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 575.0,
+  "vitals": {
+   "Health": 800.0,
+   "MaxHealth": 800.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0,
+   "StunResist": 50.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Valkaru_Beast_Melee",
+   "WeaponName": "Pulverizing Fists",
+   "DamagePerShot": 130.0,
+   "ShotCooldown": 2.5,
+   "BurstLength": 1,
+   "BurstCooldown": 2.5,
+   "EffectiveRange": 150.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 52.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Valk_Flamewalker": {
+  "name": "Valkaru Flame Walker",
+  "asset": "Archetypes_Troops/Troop_Valk_Flamewalker",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Valkaru_FlameWalker",
+  "desc": "Heavy flame infantry which deals damage in a line.\r\nCan leap to slow units. Explodes on death. Deals bonus damage to Light.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 0,
+  "time": null,
+  "supply": 6.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Heavy",
+   "Local.Valkaru"
+  ],
+  "hp": 800.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 800.0,
+   "MaxHealth": 800.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0,
+   "StunResist": 40.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_ValkaruFlameWalker",
+   "DamageApplicationTickTime": 0.2,
+   "BeamLeewayAfterTargeting": 0.5,
+   "bContinueFiringWhenTargetSwitch": true,
+   "WeaponName": "Remnant Flames",
+   "DamagePerShot": 3.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 950.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_BEAM",
+   "ProjectileSpeed": 100.0,
+   "DamageTypeTags": [
+    "Weapon.Damage.Burning_Death"
+   ],
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 2.5
+   },
+   "dps": 3.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Valk_Grabber": {
+  "name": "Valkaru Tow Bot",
+  "asset": "Archetypes_Troops/Troop_Valk_Grabber",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Valkaru_Grabber",
+  "desc": "Heavy walker which can pull units towards itself.\r\nHeals friendly units.",
+  "qty": 1,
+  "hexite": 67.0,
+  "flux": 17.0,
+  "time": 22.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Valkaru"
+  ],
+  "hp": 425.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 425.0,
+   "MaxHealth": 425.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_TowBot_Heal",
+   "DamageApplicationTickTime": 0.5,
+   "WeaponName": "Utility Laser",
+   "DamagePerShot": 6.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.01,
+   "EffectiveRange": 800.0,
+   "ProjectileSpeed": 100.0,
+   "ScanTargetType": "ENovaFriendlyFire::TARGET_ONLYTEAM",
+   "dps": 600.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Valk_Hound": {
+  "name": "Valkaru Hound",
+  "asset": "Archetypes_Troops/Troop_Valk_Hound",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Valkaru_Hounds",
+  "desc": "Ironclad melee hound.",
+  "qty": 4,
+  "hexite": 67.0,
+  "flux": 8.0,
+  "time": 25.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Valkaru",
+   "Attackable.Beast"
+  ],
+  "hp": 310.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 310.0,
+   "MaxHealth": 310.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Valkaru/Weapon_Valkaru_MP_Hound",
+   "WeaponName": "Metalfused Claws",
+   "DamagePerShot": 17.0,
+   "ShotCooldown": 1.3125,
+   "BurstLength": 1,
+   "BurstCooldown": 1.3125,
+   "EffectiveRange": 120.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 12.95
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Valk_SensorBot": {
+  "name": "Valkaru Sensor Pod",
+  "asset": "Archetypes_Troops/Troop_Valk_SensorBot",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Valkaru_SensorPod",
+  "desc": "Valkaru Sensor Pod",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Light",
+   "Local.Valkaru"
+  ],
+  "hp": 250.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 2200.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 250.0,
+   "MaxHealth": 250.0,
+   "SightRange": 2200.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_SensorBot",
+   "WeaponName": "Temporal Beam",
+   "DamagePerShot": 5.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.7,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 7.14
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Valk_ShockTrooper": {
+  "name": "Valkaru Shock Trooper",
+  "asset": "Archetypes_Troops/Troop_Valk_ShockTrooper",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_Valkaru_ShockTrooper",
+  "desc": "Medium ranged infantry with splash damage.",
+  "qty": 2,
+  "hexite": 100.0,
+  "flux": 42.0,
+  "time": 25.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Valkaru"
+  ],
+  "hp": 375.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 375.0,
+   "MaxHealth": 375.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Valkaru_Shock_Rifle",
+   "WeaponName": "Ionic Coil",
+   "DamagePerShot": 30.0,
+   "ShotCooldown": 3.0,
+   "BurstLength": 1,
+   "BurstCooldown": 3.0,
+   "AreaEffectRange": 250.0,
+   "EffectiveRange": 1250.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_ARC_LATERAL_PROJECTILE",
+   "ProjectileSpeed": 1620.0,
+   "bFireOnlyAtTargetable": false,
+   "dps": 10.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Aegis": {
+  "name": "Aegis",
+  "asset": "Archetypes_Troops/Troop_Xol_Aegis",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Aegis",
+  "desc": "Nearby allies take reduced damage as long as its shield holds.",
+  "qty": 1,
+  "hexite": 275.0,
+  "flux": 100.0,
+  "time": 24.0,
+  "supply": 6.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Aegis",
+   "Attackable.ArmorType.Heavy",
+   "Troop.Xol.Tier2"
+  ],
+  "hp": 600.0,
+  "shields": 300.0,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 540.0,
+  "vitals": {
+   "Health": 600.0,
+   "MaxHealth": 600.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1600.0,
+   "MaxShields": 300.0,
+   "Shields": 300.0,
+   "RegenRateShields": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Aegis_AG",
+   "WeaponName": "Mass Driver",
+   "DamagePerShot": 22.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 1000.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN_DELAY",
+   "ProjectileSpeed": 5000.0,
+   "dps": 11.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Catalyst": {
+  "name": "Cataclyst",
+  "asset": "Archetypes_Troops/Troop_Xol_Catalyst",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Catalyst",
+  "desc": "Ultimate flying unit with destructive abilities.\r\nLimit of 1.",
+  "qty": 1,
+  "hexite": 525.0,
+  "flux": 450.0,
+  "time": 50.0,
+  "supply": 15.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Local.Xol.Catalyst",
+   "Troop.Xol.Tier4",
+   "Attackable.Unit.Massive",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 1000.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 350.0,
+  "vitals": {
+   "Health": 1000.0,
+   "MaxHealth": 1000.0,
+   "SightRange": 1800.0,
+   "StunResist": 25.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Catalyst",
+   "WeaponName": "Arc Cascade",
+   "DamagePerShot": 15.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.25,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "dps": 60.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Defiant": {
+  "name": "Defiant",
+  "asset": "Archetypes_Troops/Troop_Xol_Defiant",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Defiant",
+  "desc": "Tanky Melee, semi-fast. Deals area damage to enemies when attacked",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 50.0,
+  "time": 16.0,
+  "supply": 4.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Defiant",
+   "Logic.ABESAttacked",
+   "Troop.Xol.Tier2",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 500.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1600.0,
+  "energy": 6.0,
+  "regen": null,
+  "speed": 575.0,
+  "vitals": {
+   "Health": 500.0,
+   "MaxHealth": 500.0,
+   "SightRange": 1600.0,
+   "MaxEnergy": 6.0,
+   "Energy": 0.0,
+   "ArmorRating": 2.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Defiant",
+   "WeaponName": "Vector Slash",
+   "DamagePerShot": 36.0,
+   "ShotCooldown": 1.25,
+   "BurstLength": 1,
+   "BurstCooldown": 1.25,
+   "EffectiveRange": 150.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Light'}": 1.5
+   },
+   "dps": 28.8
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Echo": {
+  "name": "Echo",
+  "asset": "Archetypes_Troops/Troop_Xol_Echo",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Echo",
+  "desc": "Flying harassment unit.",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 50.0,
+  "time": 16.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Xol.ProductionT1.Echo"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Echo",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Light"
+  ],
+  "hp": 125.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 800.0,
+  "vitals": {
+   "Health": 125.0,
+   "MaxHealth": 125.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Xol/Weapon_Xol_MP_Echo",
+   "WeaponName": "Nebula Pulse",
+   "DamagePerShot": 13.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 500.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 2.0
+   },
+   "dps": 6.5
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Eradicator": {
+  "name": "Eradicator",
+  "asset": "Archetypes_Troops/Troop_Xol_Eradicator",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Eradicator",
+  "desc": "A towering mech-like unit. Can launch nearby rollers.",
+  "qty": 1,
+  "hexite": 125.0,
+  "flux": 250.0,
+  "time": 24.0,
+  "supply": 6.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Xol.Eradicator",
+   "Troop.Xol.Tier3"
+  ],
+  "hp": 750.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 750.0,
+   "MaxHealth": 750.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Eradicator_Laser",
+   "WeaponName": "Aether Shockwave",
+   "DamagePerShot": 18.0,
+   "ShotCooldown": 3.0,
+   "BurstLength": 1,
+   "BurstCooldown": 3.0,
+   "AreaEffectRange": 150.0,
+   "EffectiveRange": 1300.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "bHitscanTrackTarget": true,
+   "dps": 6.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Extractor": {
+  "name": "Extractor",
+  "asset": "Archetypes_Troops/Troop_Xol_Extractor",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Extractor",
+  "desc": "Automatically extracts Hexite. Build on top of Hexite crystals.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 0.0,
+  "producer": [
+   "Unit.None"
+  ],
+  "tags": [
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Rally.OnlyMove",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.DontRally",
+   "Attackable.Building",
+   "Building.Extractor",
+   "Logic.NoVeterancy",
+   "Logic.BlockingForConstruction",
+   "Logic.CanBeBuiltOver",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 330.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 330.0,
+   "MaxHealth": 330.0,
+   "SightRange": 800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Havoc": {
+  "name": "Havoc",
+  "asset": "Archetypes_Troops/Troop_Xol_Havoc",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Havoc",
+  "desc": "A unit that can trample enemies in it\u2019s path, rollers can be loaded to increase the unit\u2019s effectiveness",
+  "qty": 1,
+  "hexite": 200.0,
+  "flux": 200.0,
+  "time": null,
+  "supply": 4.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Havoc",
+   "Attackable.SecondaryType.Vehicle",
+   "Attackable.ArmorType.Medium",
+   "Troop.Xol.Tier2"
+  ],
+  "hp": 400.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 900.0,
+  "vitals": {
+   "Health": 400.0,
+   "MaxHealth": 400.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_TimeBender": {
+  "name": "Paradox",
+  "asset": "Archetypes_Troops/Troop_Xol_TimeBender",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Paradox",
+  "desc": "A large caster that can manipulate time, offering potentially game-changing effects.",
+  "qty": 1,
+  "hexite": 250.0,
+  "flux": 250.0,
+  "time": 50.0,
+  "supply": 10.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Paradox",
+   "Troop.Xol.Tier4",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Unit.Massive"
+  ],
+  "hp": 750.0,
+  "shields": 750.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 750.0,
+   "MaxHealth": 750.0,
+   "SightRange": 1800.0,
+   "Shields": 750.0,
+   "MaxShields": 750.0,
+   "RegenRateShields": 9.0,
+   "StunResist": 50.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Xol/Weapon_Xol_MP_Paradox",
+   "WeaponName": "Cosmic Charge",
+   "DamagePerShot": 25.0,
+   "ShotCooldown": 2.5,
+   "BurstLength": 1,
+   "BurstCooldown": 3.5,
+   "AreaEffectRange": 200.0,
+   "EffectiveRange": 1300.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 1400.0,
+   "HomingAcceleration": 8000.0,
+   "dps": 7.14
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Ripple": {
+  "name": "Gravitron",
+  "asset": "Archetypes_Troops/Troop_Xol_Ripple",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Ripple",
+  "desc": "A caster unit that can warp time to slow down units\u2019 Attack and Movespeed in an area.",
+  "qty": 1,
+  "hexite": 125.0,
+  "flux": 100.0,
+  "time": 24.0,
+  "supply": 3.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Ripple",
+   "Attackable.ArmorType.Medium",
+   "Troop.Xol.Tier3"
+  ],
+  "hp": 200.0,
+  "shields": 200.0,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 200.0,
+   "MaxHealth": 200.0,
+   "SightRange": 1600.0,
+   "Shields": 200.0,
+   "MaxShields": 200.0,
+   "RegenRateShields": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Rippler",
+   "WeaponName": "Collapsing Pulse",
+   "DamagePerShot": 6.0,
+   "ShotCooldown": 1.2,
+   "BurstLength": 1,
+   "BurstCooldown": 0.6,
+   "EffectiveRange": 750.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 10.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Rumbler": {
+  "name": "Roller",
+  "asset": "Archetypes_Troops/Troop_Xol_Rumbler",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Rumbler",
+  "desc": "Short range unit that can roll when moving.",
+  "qty": 2,
+  "hexite": 25.0,
+  "flux": 0,
+  "time": 24.0,
+  "supply": 1.0,
+  "producer": [
+   "Building.Xol.ProductionT1.Roller"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Local.Xol.Rumbler",
+   "Troop.Xol.Tier1",
+   "Attackable.Unit.Light"
+  ],
+  "hp": 80.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 375.0,
+  "vitals": {
+   "Health": 80.0,
+   "MaxHealth": 80.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Rumbler",
+   "DamageApplicationTickTime": 0.4,
+   "BeamDamageTickRate": 0.25,
+   "BeamDamageIncreasePerTick": 0.0,
+   "BeamLeewayAfterTargeting": 3.0,
+   "WeaponName": "Sentinel Ray",
+   "DamagePerShot": 4.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 200.0,
+   "ProjectileSpeed": 100.0,
+   "dps": 4.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Spectron": {
+  "name": "Spectron",
+  "asset": "Archetypes_Troops/Troop_Xol_Spectron",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Spectron",
+  "desc": "Range unit that charges up its projectile dealing more damage.",
+  "qty": 1,
+  "hexite": 25.0,
+  "flux": 50.0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Xol.ProductionT1.Spectron"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Spectron",
+   "Troop.Xol.Tier1",
+   "Attackable.ArmorType.Light",
+   "Attackable.Unit.Light"
+  ],
+  "hp": 120.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 120.0,
+   "MaxHealth": 120.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Xol/Weapon_Xol_MP_Spectron",
+   "WeaponName": "Singularity Orb",
+   "DamagePerShot": 18.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.4,
+   "EffectiveRange": 800.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2300.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 1.5
+   },
+   "dps": 12.86
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Synapse": {
+  "name": "Synapse",
+  "asset": "Archetypes_Troops/Troop_Xol_Synapse",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Synapse",
+  "desc": "Flying support unit which periodically heals nearby friendly units",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 150.0,
+  "time": 16.0,
+  "supply": 4.0,
+  "producer": [
+   "Unit.NoTrain"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Synapse",
+   "Attackable.FlyingUnit",
+   "Troop.Xol.Tier3",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 250.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 675.0,
+  "vitals": {
+   "Health": 250.0,
+   "MaxHealth": 250.0,
+   "SightRange": 1800.0,
+   "ArmorRating": 0.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Synapse",
+   "WeaponName": "Stellaris Lash",
+   "DamagePerShot": 20.0,
+   "ShotCooldown": 1.8,
+   "BurstLength": 1,
+   "BurstCooldown": 1.8,
+   "EffectiveRange": 550.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 11.11
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Xyther": {
+  "name": "Xyther",
+  "asset": "Archetypes_Troops/Troop_Xol_Xyther",
+  "research": "Archetypes_ResearchItems/Troops/RI_Troop_X_Xyther",
+  "desc": "Melee unit. Shield takes reduced damage over certain amount.",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 2.0,
+  "producer": [
+   "Building.Xol.ProductionT1.Xyther"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Local.Xol.Xyther",
+   "Troop.Xol.Tier1"
+  ],
+  "hp": 150.0,
+  "shields": 100.0,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 540.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "ArmorRating": 0.0,
+   "SightRange": 1600.0,
+   "MaxShields": 100.0,
+   "Shields": 100.0,
+   "DamageCapShields": 20.0,
+   "RegenRateShields": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Xol_Xyther",
+   "WeaponName": "Nexus Sever",
+   "DamagePerShot": 24.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 110.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 12.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_Harvester": {
+  "name": "Xol Harvester",
+  "asset": "Archetypes_Troops/Troop_Xol_Harvester",
+  "research": "Archetypes_ResearchItems/Multiplayer/Xol/Units/RI_Troop_Xol_MP_Harvester",
+  "desc": "Harvests flux\r\nHarvesters respawn {respawn_dur}s after being destroyed.",
+  "qty": 1,
+  "hexite": 175.0,
+  "flux": 0,
+  "time": 30.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Production.Harvester"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.Scavenger",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 400.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 400.0,
+   "MaxHealth": 400.0,
+   "SightRange": 1800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Xol_ScoutingDrone": {
+  "name": "Scouting Drone",
+  "asset": "Archetypes_Troops/Troop_Xol_ScoutingDrone",
+  "research": "Archetypes_ResearchItems/Multiplayer/Xol/Units/RI_Troop_Xol_MP_ScoutingDrone",
+  "desc": "Light flying scouting drone. Limit of {limit}.",
+  "qty": 1,
+  "hexite": 25.0,
+  "flux": 0,
+  "time": 10.0,
+  "supply": 0.0,
+  "producer": [
+   "Building.Production.Harvester"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.ArmorType.Light",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.NoVeterancy",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.ScoutingDrone",
+   "Local.Xol.ScoutingDrone"
+  ],
+  "hp": 75.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 75.0,
+   "MaxHealth": 75.0,
+   "SightRange": 1800.0,
+   "Detection": 1800.0
+  },
+  "weapon": null,
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Prot_Disruptor": {
+  "name": "Cyclops",
+  "asset": "Archetypes_Troops/Troop_Prot_Disruptor",
+  "research": "Archetypes_ResearchItems/Multiplayer/Protectorate/Units/RI_Prot_Troop_MP_Cyclone",
+  "desc": "Fast tank equipped with a long range laser that deals more damage as it fires. Deals bonus damage to Heavy targets. Attacks while moving. ",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 150.0,
+  "time": 45.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Prot.Factory"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 350.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 350.0,
+   "MaxHealth": 350.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_ProtDisrupterBeam",
+   "DamageApplicationTickTime": 0.4,
+   "BeamDamageTickRate": 0.25,
+   "BeamDamageIncreasePerTick": 0.1667,
+   "BeamLeewayAfterTargeting": 0.6,
+   "WeaponName": "Spherewalker Particle Cannon",
+   "DamagePerShot": 4.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1300.0,
+   "ArmorPenetration": 100.0,
+   "ProjectileSpeed": 100.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 1.75
+   },
+   "dps": 4.0
+  },
+  "upgrades": [
+   "RI_Prot_Disrupter_ChargeTime_C",
+   "RI_Prot_Disrupter_ChargeTime_C"
+  ]
+ },
+ "Archetypes_Troops/Multiplayer/Protectorate/Troop_Prot_MP_Hauler": {
+  "name": "Hauler",
+  "asset": "Archetypes_Troops/Multiplayer/Protectorate/Troop_Prot_MP_Hauler",
+  "research": "Archetypes_ResearchItems/Multiplayer/Protectorate/Units/RI_Prot_Troop_MP_Hauler",
+  "desc": "Air transport. Heals biological units inside.\r\nCan land to heal biological units nearby.\r\nMust land to load and unload units.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 100.0,
+  "time": 40.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Production.Air"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Heavy"
+  ],
+  "hp": 500.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 2.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 500.0,
+   "MaxHealth": 500.0,
+   "SightRange": 1800.0,
+   "ArmorRating": 2.0
+  },
+  "weapon": null,
+  "upgrades": [
+   "RI_Hauler_Upg_Healing_C",
+   "RI_Hauler_Upg_Transport_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Hellfire": {
+  "name": "Hellfire",
+  "asset": "Archetypes_Troops/Troop_Prot_Hellfire",
+  "research": "Archetypes_ResearchItems/Multiplayer/Protectorate/Units/RI_Prot_Troop_MP_Hellfire",
+  "desc": "Area damage artillery vehicle.",
+  "qty": 1,
+  "hexite": 150.0,
+  "flux": 100.0,
+  "time": 50.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Prot.AdvFactory"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium"
+  ],
+  "hp": 300.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 300.0,
+   "MaxHealth": 300.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_StrikerBase",
+   "WeaponName": "Ifrit Scatter Missile",
+   "DamagePerShot": 16.0,
+   "ShotCooldown": 0.2,
+   "BurstLength": 6,
+   "LeadTargetLocation": 1.0,
+   "AreaEffectRange": 200.0,
+   "MinRange": 600.0,
+   "EffectiveRange": 1400.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_DELAY_OVERLAP",
+   "ProjectileSpeed": 2000.0,
+   "bContinueFiringAtDestroyedTarget": true,
+   "dps": 80.0
+  },
+  "upgrades": [
+   "RI_Prot_Striker_ResonantMissiles_C",
+   "RI_Prot_Striker_ResonantMissiles_C"
+  ]
+ },
+ "Archetypes_Troops/Troop_Prot_Predator": {
+  "name": "Predator",
+  "asset": "Archetypes_Troops/Troop_Prot_Predator",
+  "research": "Archetypes_ResearchItems/Multiplayer/Protectorate/Units/RI_Prot_Troop_MP_Predator",
+  "desc": "Fast vehicle. Deals bonus damage to harvesters. ",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 0,
+  "time": 22.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Prot.Factory"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light"
+  ],
+  "hp": 140.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 800.0,
+  "vitals": {
+   "Health": 140.0,
+   "MaxHealth": 140.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Vulture_GrenadeLauncher",
+   "WeaponName": "SKT-23 Shock Cannon",
+   "DamagePerShot": 26.0,
+   "ShotCooldown": 1.6,
+   "BurstLength": 1,
+   "BurstCooldown": 1.6,
+   "EffectiveRange": 700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 3500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.5
+   },
+   "dps": 16.25
+  },
+  "upgrades": [
+   "RI_Prot_Predator_PermShield_C",
+   "RI_Predator_MineUpgrade_C"
+  ]
+ },
+ "Archetypes_Troops/Multiplayer/Protectorate/Troop_Prot_MP_HeavyRail": {
+  "name": "Sentinel",
+  "asset": "Archetypes_Troops/Multiplayer/Protectorate/Troop_Prot_MP_HeavyRail",
+  "research": "Archetypes_ResearchItems/Multiplayer/Protectorate/Units/RI_Prot_Troop_MP_Rocket",
+  "desc": "Ranged infantry equipped with a railgun. Deals bonus damage to Heavy.",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 75.0,
+  "time": 36.0,
+  "supply": 3.0,
+  "producer": [
+   "Building.Prot.Barracks"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ],
+  "hp": 180.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 0.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 180.0,
+   "MaxHealth": 180.0,
+   "SightRange": 1600.0,
+   "ArmorRating": 0.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Prot_RocketTrooper_Beam",
+   "WeaponName": "HR-7 Rail Cannon",
+   "DamagePerShot": 30.0,
+   "ShotCooldown": 2.6,
+   "BurstLength": 1,
+   "BurstCooldown": 2.6,
+   "EffectiveRange": 1300.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 2.0
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 11.54
+  },
+  "upgrades": [
+   "RI_RocketTrooper_AttackRange_C",
+   "RI_RocketTrooper_HeavyAttack_C"
+  ]
+ },
+ "Archetypes_Troops/Multiplayer/Marran/Troop_Marran_MP_HeavyTrooper": {
+  "name": "Marran Heavy Trooper",
+  "asset": "Archetypes_Troops/Multiplayer/Marran/Troop_Marran_MP_HeavyTrooper",
+  "research": "Archetypes_ResearchItems/Multiplayer/Marran/Units/RI_Troop_Marran_MP_HeavyTrooper",
+  "desc": "Long range infantry. Deals bonus damage to Heavy.",
+  "qty": 2,
+  "hexite": 75.0,
+  "flux": 75.0,
+  "time": 30.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Marran"
+  ],
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "Shields": 150.0,
+   "MaxShields": 150.0,
+   "SightRange": 1600.0,
+   "RegenRateShields": 9.0,
+   "ArmorRating": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Marran_HeavyTrooper_MP",
+   "WeaponName": "Railgun",
+   "DamagePerShot": 40.0,
+   "ShotCooldown": 2.2,
+   "BurstLength": 1,
+   "BurstCooldown": 1.7,
+   "EffectiveRange": 900.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "ProjectileSpeed": 5000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 2.0
+   },
+   "bHitscanTrackTarget": true,
+   "bHitscanTrackTargetSourceOnly": true,
+   "dps": 23.53
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Multiplayer/Legion/Troop_Legion_MP_StormBringer": {
+  "name": "Storm Bringer",
+  "asset": "Archetypes_Troops/Multiplayer/Legion/Troop_Legion_MP_StormBringer",
+  "research": "Archetypes_ResearchItems/Multiplayer/Legion/Units/RI_Troop_Legion_MP_StormBringer",
+  "desc": "Caster that can use a Tempest ability.\r\nGains extra energy by attacking",
+  "qty": 1,
+  "hexite": 50.0,
+  "flux": 125.0,
+  "time": 48.0,
+  "supply": 4.0,
+  "producer": [
+   "Building.Production.Infantry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.StormBringer"
+  ],
+  "hp": 150.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 450.0,
+  "vitals": {
+   "Health": 150.0,
+   "MaxHealth": 150.0,
+   "SightRange": 1600.0,
+   "Energy": 25.0,
+   "MaxEnergy": 100.0,
+   "RegenRateEnergy": 1.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Legion/Weapon_Legion_MP_DarkDisciple_Siphon",
+   "DamageApplicationTickTime": 0.4,
+   "BeamDamageTickRate": 0.25,
+   "BeamDamageIncreasePerTick": 0.0,
+   "WeaponName": "Blightstorm",
+   "DamagePerShot": 4.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 1400.0,
+   "bFastDamageApplication": false,
+   "dps": 4.0
+  },
+  "upgrades": [
+   "RI_Legion_MP_Stormbringer_EnergyUpgrade_C",
+   "RI_Legion_MP_Stormbringer_BuildingUpgrade_C"
+  ]
+ },
+ "Archetypes_Troops/Versus_Troop_GrellSpiderling": {
+  "name": "Arkanid",
+  "asset": "Archetypes_Troops/Versus_Troop_GrellSpiderling",
+  "research": "Archetypes_ResearchItems/Multiplayer/Grell/Units/RI_Troop_Grell_MP_Spiderling",
+  "desc": "Small and weak unit spawned by other Grell units.\r\nTemporary unit with timed life.",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": 16.0,
+  "supply": 0.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Unit.Temporary"
+  ],
+  "hp": 5.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1200.0,
+  "energy": null,
+  "regen": null,
+  "speed": 725.0,
+  "vitals": {
+   "Health": 5.0,
+   "MaxHealth": 5.0,
+   "SightRange": 1200.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Grell_SpiderlingMelee",
+   "WeaponName": "Arkanid Piercer",
+   "DamagePerShot": 4.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 4.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Endari_Devourer": {
+  "name": "Endari Devourer",
+  "asset": "Archetypes_Troops/Troop_Endari_Devourer",
+  "research": "Archetypes_ResearchItems/Multiplayer/Endari/Units/RI_Troop_Endari_MP_Devourer",
+  "desc": "Titanic lumbering monster that spews deadly bile and devour enemies, slowly digesting them.",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 50.0,
+  "time": 26.0,
+  "supply": 8.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Local.Endari"
+  ],
+  "hp": 1200.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 9.0,
+  "speed": 400.0,
+  "vitals": {
+   "Health": 1200.0,
+   "MaxHealth": 1200.0,
+   "SightRange": 1800.0,
+   "ArmorRating": 1.0,
+   "RegenRateHealth": 9.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endair_Devourer_Beam",
+   "DamageApplicationTickTime": 0.4,
+   "WeaponName": "Burning Plea",
+   "DamagePerShot": 12.0,
+   "ShotCooldown": 0.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "AreaEffectRange": 200.0,
+   "EffectiveRange": 800.0,
+   "ProjectileSpeed": 100.0,
+   "dps": 12.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Endari_Drake": {
+  "name": "Endari Wyrm",
+  "asset": "Archetypes_Troops/Troop_Endari_Drake",
+  "research": "Archetypes_ResearchItems/Multiplayer/Endari/Units/RI_Troop_Endari_MP_Drake",
+  "desc": "Fast moving ambush flier that can strafe enemies in a line.",
+  "qty": 1,
+  "hexite": 75.0,
+  "flux": 100.0,
+  "time": 45.0,
+  "supply": 5.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Local.Endari",
+   "Attackable.Biological"
+  ],
+  "hp": 300.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": 100.0,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 300.0,
+   "MaxHealth": 300.0,
+   "SightRange": 1800.0,
+   "MaxEnergy": 100.0,
+   "Energy": 100.0,
+   "RegenRateEnergy": 2.5
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endari_Drake",
+   "WeaponName": "Unvoice",
+   "DamagePerShot": 20.0,
+   "ShotCooldown": 2.5,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "EffectiveRange": 1200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2000.0,
+   "HomingAcceleration": 100000000.0,
+   "bFastDamageApplication": false,
+   "dps": 10.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Endari_Impaler": {
+  "name": "Endari Twisted Visage",
+  "asset": "Archetypes_Troops/Troop_Endari_Impaler",
+  "research": "Archetypes_ResearchItems/Multiplayer/Endari/Units/RI_Troop_Endari_MP_Impaler",
+  "desc": "Monsterous high health and damage creature that targets ground enemies.",
+  "qty": 1,
+  "hexite": 200.0,
+  "flux": 250.0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Biological",
+   "Logic.ABES",
+   "Attackable.ArmorType.Medium",
+   "Local.Endari"
+  ],
+  "hp": 800.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": 5.0,
+  "regen": null,
+  "speed": 700.0,
+  "vitals": {
+   "Health": 800.0,
+   "MaxHealth": 800.0,
+   "SightRange": 1600.0,
+   "MaxEnergy": 5.0,
+   "Energy": 5.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endari_Impaler",
+   "WeaponName": "Hungering Lance",
+   "DamagePerShot": 60.0,
+   "ShotCooldown": 1.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "AreaEffectRange": 100.0,
+   "EffectiveRange": 160.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 60.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Endari_Needler": {
+  "name": "Endari Needler",
+  "asset": "Archetypes_Troops/Troop_Endari_Needler",
+  "research": "Archetypes_ResearchItems/Multiplayer/Endari/Units/RI_Troop_Endari_MP_Needler",
+  "desc": "Swift ranged attacker that deals heavy burst damage.",
+  "qty": 2,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 650.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endari_Needler",
+   "WeaponName": "Impossible Shards",
+   "DamagePerShot": 12.0,
+   "BurstLength": 1,
+   "BurstCooldown": 0.3,
+   "EffectiveRange": 775.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 3750.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Medium'}": 1.75
+   },
+   "dps": 40.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Endari_Oracle": {
+  "name": "Endari Oracle",
+  "asset": "Archetypes_Troops/Troop_Endari_Oracle",
+  "research": "Archetypes_ResearchItems/Multiplayer/Endari/Units/RI_Troop_Endari_MP_Oracle",
+  "desc": "High damage ranged attacker",
+  "qty": 1,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 700.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endari_Oracle",
+   "WeaponName": "Mercies of the Shattered",
+   "DamagePerShot": 27.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 2.0,
+   "AreaEffectDamageCalculation": "ENovaAOEDamageMultiplierType::NOVA_AOE_LINEARFALLOFF_DAMAGE",
+   "AreaEffectRange": 300.0,
+   "EffectiveRange": 1700.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HOMING_PROJECTILE",
+   "ProjectileSpeed": 2500.0,
+   "HomingAcceleration": 100000000.0,
+   "DamageAffinities": {
+    "{'TagName': 'Attackable.ArmorType.Heavy'}": 1.5
+   },
+   "dps": 13.5
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Troop_Endari_Shade": {
+  "name": "Endari Shade",
+  "asset": "Archetypes_Troops/Troop_Endari_Shade",
+  "research": "Archetypes_ResearchItems/Multiplayer/Endari/Units/RI_Troop_Endari_MP_Shade",
+  "desc": "Deadly melee entity. Can path through other units.",
+  "qty": 3,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 2.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari"
+  ],
+  "hp": 225.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 725.0,
+  "vitals": {
+   "Health": 225.0,
+   "MaxHealth": 225.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endari_Shade",
+   "WeaponName": "Unmaking Blade",
+   "DamagePerShot": 22.0,
+   "ShotCooldown": 0.9,
+   "BurstLength": 1,
+   "BurstCooldown": 0.9,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 24.44
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Multiplayer/Endari/Troop_Endari_ShadowLeech": {
+  "name": "Endari Shadow Leech",
+  "asset": "Archetypes_Troops/Multiplayer/Endari/Troop_Endari_ShadowLeech",
+  "research": "Archetypes_ResearchItems/Multiplayer/Endari/Units/RI_Troop_Endari_MP_ShadowLeech",
+  "desc": null,
+  "qty": 2,
+  "hexite": 0,
+  "flux": 0,
+  "time": null,
+  "supply": 1.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari.ShadowLeech"
+  ],
+  "hp": 120.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": null,
+  "speed": 600.0,
+  "vitals": {
+   "Health": 120.0,
+   "MaxHealth": 120.0,
+   "SightRange": 1800.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Weapon_Endari_ShadowLeech",
+   "WeaponName": "Become One",
+   "DamagePerShot": 8.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.0,
+   "EffectiveRange": 100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_DUMMY_SHOW",
+   "dps": 8.0
+  },
+  "upgrades": []
+ },
+ "Archetypes_Troops/Multiplayer/Arandi/Troop_Arandi_MP_Judgement": {
+  "name": "Arandi Judgement",
+  "asset": "Archetypes_Troops/Multiplayer/Arandi/Troop_Arandi_MP_Judgement",
+  "research": "Archetypes_ResearchItems/Multiplayer/Arandi/Units/RI_Troop_Arandi_MP_Judgement",
+  "desc": "Killed friendly units nearby spawn hallucination on death.",
+  "qty": 1,
+  "hexite": 100.0,
+  "flux": 200.0,
+  "time": 15.0,
+  "supply": 6.0,
+  "producer": [
+   "Building.Merc.Generic"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Arandi.Judgement"
+  ],
+  "hp": 500.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": 1.0,
+  "sight": 1600.0,
+  "energy": null,
+  "regen": null,
+  "speed": 550.0,
+  "vitals": {
+   "Health": 500.0,
+   "MaxHealth": 500.0,
+   "ArmorRating": 1.0,
+   "SightRange": 1600.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Arandi/Weapon_Arandi_MP_Judgement_DummyAttack",
+   "WeaponName": "Chronobind",
+   "DamagePerShot": 20.0,
+   "ShotCooldown": 2.0,
+   "BurstLength": 1,
+   "BurstCooldown": 1.7,
+   "EffectiveRange": 1100.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_HITSCAN",
+   "bHitscanTrackTarget": true,
+   "dps": 11.76
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Multiplayer/Troop_MP_ChakruHero": {
+  "name": "Loi'kru",
+  "asset": "Archetypes_Heroes/Multiplayer/Troop_MP_ChakruHero",
+  "research": "Archetypes_Heroes/Multiplayer/RI_Hero_MP_ChakruHero",
+  "desc": "Melee hero who transforms between a shielding Earth form and Healing water form. ",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ],
+  "hp": 300.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 12.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 300.0,
+   "MaxHealth": 300.0,
+   "StunResist": 60.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 12.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Chakru/Weapon_Chakru_MP_ChakruHero_Water",
+   "WeaponName": "Leviathan Slash",
+   "DamagePerShot": 20.0,
+   "ShotCooldown": 1.3,
+   "BurstLength": 1,
+   "BurstCooldown": 1.4,
+   "EffectiveRange": 200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "ProjectileSpeed": 5000.0,
+   "dps": 14.29
+  },
+  "upgrades": []
+ },
+ "Archetypes_Heroes/Multiplayer/Troop_Hero_MP_XolHero": {
+  "name": "Anrubic",
+  "asset": "Archetypes_Heroes/Multiplayer/Troop_Hero_MP_XolHero",
+  "research": "Archetypes_Heroes/Multiplayer/RI_Hero_MP_XolHero",
+  "desc": "Powerful hero that can grapple enemies and merge with other Xol units to augment its abilities.",
+  "qty": 1,
+  "hexite": 220.0,
+  "flux": 0,
+  "time": null,
+  "supply": 10.0,
+  "producer": null,
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Troop.Xol.Hero"
+  ],
+  "hp": 250.0,
+  "shields": null,
+  "armor": null,
+  "armor_rating": null,
+  "sight": 1800.0,
+  "energy": null,
+  "regen": 6.0,
+  "speed": 500.0,
+  "vitals": {
+   "Health": 250.0,
+   "MaxHealth": 250.0,
+   "StunResist": 70.0,
+   "SightRange": 1800.0,
+   "RegenRateHealth": 6.0
+  },
+  "weapon": {
+   "asset": "Archetype_Abilities/Weapons/Multiplayer/Xol/Weapon_Xol_MP_XolHero",
+   "WeaponName": "Morph Blade",
+   "DamagePerShot": 23.0,
+   "ShotCooldown": 1.2,
+   "BurstLength": 1,
+   "BurstCooldown": 1.2,
+   "AreaEffectRange": 150.0,
+   "EffectiveRange": 200.0,
+   "ProjectileType": "ENovaWeaponProjectileType::WEAPON_MELEE",
+   "dps": 19.17
+  },
+  "upgrades": []
+ }
+}

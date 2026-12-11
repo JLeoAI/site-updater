@@ -1,0 +1,2337 @@
+[
+{
+"id": "Ability_CorpSiege_Siege",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_CorpSiege_Siege",
+"name": null,
+"CooldownTime": 3.0
+},
+{
+"id": "Ability_CorpSiege_Siege_Fast",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_CorpSiege_Siege_Fast",
+"name": null,
+"CooldownTime": 2.0
+},
+{
+"id": "Ability_CorpSiege_Unsiege",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_CorpSiege_Unsiege",
+"name": null,
+"CooldownTime": 1.2
+},
+{
+"id": "Ability_CorpSiege_Unsiege_Fast",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_CorpSiege_Unsiege_Fast",
+"name": null,
+"CooldownTime": 0.8
+},
+{
+"id": "Ability_Corp_AirliftDrop",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_Corp_AirliftDrop",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "Ability_Corp_AirliftPickup",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_Corp_AirliftPickup",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "Ability_Corp_BatteryOff",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_Corp_BatteryOff",
+"name": null,
+"CooldownTime": 2.0
+},
+{
+"id": "Ability_Corp_BatteryOn",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_Corp_BatteryOn",
+"name": null,
+"CooldownTime": 2.0
+},
+{
+"id": "Ability_Corp_MissileBoat_Siege",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_Corp_MissileBoat_Siege",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "Ability_Corp_MissileBoat_Unsiege",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_Corp_MissileBoat_Unsiege",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "Ability_ValkSensor_Unsiege",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_ValkSensor_Unsiege",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "Ability_VallkSensor_Siege",
+"path": "Archetype_Abilities/Troop_Abilities/Ability_VallkSensor_Siege",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "BuildingAbility_SpawnSeedlings",
+"path": "Archetype_Abilities/Troop_Abilities/BuildingAbility_SpawnSeedlings",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 5000.0,
+"cost_energy": 25.0
+},
+{
+"id": "BuildingAbility_SpawnVine",
+"path": "Archetype_Abilities/Troop_Abilities/BuildingAbility_SpawnVine",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1200.0,
+"cost_energy": 55.0
+},
+{
+"id": "TroopAbility_AbductUnits",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AbductUnits",
+"name": null,
+"CooldownTime": 120.0,
+"AOERadius": 300.0
+},
+{
+"id": "TroopAbility_AOEHealPersist",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOEHealPersist",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 800.0,
+"MaxCharges": 2,
+"mod:Ability.Payload.Healburst": 30.0
+},
+{
+"id": "TroopAbility_AOEJuggernautBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOEJuggernautBlast",
+"name": null,
+"CooldownTime": 30.0,
+"AOERadius": 150.0,
+"CastingRange": 2000.0,
+"mod:Weapon.Damage": 150.0
+},
+{
+"id": "TroopAbility_AOEJuggernautHeatBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOEJuggernautHeatBlast",
+"name": null,
+"CooldownTime": 0.0,
+"AOERadius": 200.0,
+"CastingRange": 1500.0,
+"cost_energy": 65.0
+},
+{
+"id": "TroopAbility_AOEPoison",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOEPoison",
+"name": null,
+"CooldownTime": 30.0,
+"mod:Weapon.Damage": 100.0
+},
+{
+"id": "TroopAbility_AOERevealMineBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOERevealMineBlast",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 2000.0,
+"mod:Weapon.Damage": 150.0
+},
+{
+"id": "TroopAbility_AOERootPersist",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOERootPersist",
+"name": null,
+"CooldownTime": 30.0
+},
+{
+"id": "TroopAbility_AOEStunMineBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOEStunMineBlast",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 2000.0,
+"mod:Weapon.Damage": 100.0,
+"mod:Ability.StunLength": 3.0
+},
+{
+"id": "TroopAbility_AOEStunMineBlast_200",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AOEStunMineBlast_200",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 2000.0,
+"mod:Weapon.Damage": 175.0,
+"mod:Ability.StunLength": 5.0
+},
+{
+"id": "TroopAbility_AsterHealingBurst",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AsterHealingBurst",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 700.0,
+"MaxCharges": 5,
+"cost_energy": 1.0,
+"mod:Ability.Payload.Healburst": 150.0
+},
+{
+"id": "TroopAbility_Aster_PredatorMine",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Aster_PredatorMine",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 300.0,
+"MaxCharges": 2
+},
+{
+"id": "TroopAbility_AtlasJumpBoom",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AtlasJumpBoom",
+"name": null,
+"CastingRange": 1600.0
+},
+{
+"id": "TroopAbility_AtlasMeltdown",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AtlasMeltdown",
+"name": null,
+"CooldownTime": 1000000.0,
+"CastingRange": 200.0,
+"MaxCharges": 1,
+"StartingCharges": 0,
+"mod:Weapon.Damage": 500.0
+},
+{
+"id": "TroopAbility_Atlas_Shields",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Atlas_Shields",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 700.0,
+"cost_energy": 50.0
+},
+{
+"id": "TroopAbility_AvengerBolt",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AvengerBolt",
+"name": null,
+"CooldownTime": 1.0,
+"AOERadius": 100.0,
+"CastingRange": 1300.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_AvengerBolt1Pct",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AvengerBolt1Pct",
+"name": null,
+"CooldownTime": 1.0,
+"AOERadius": 100.0,
+"CastingRange": 1300.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_AvengerBoltTaunt",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AvengerBoltTaunt",
+"name": null,
+"CooldownTime": 1.0,
+"AOERadius": 100.0,
+"CastingRange": 2000.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_AvengerBolt_Fast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AvengerBolt_Fast",
+"name": null,
+"CooldownTime": 1.0,
+"AOERadius": 100.0,
+"CastingRange": 1300.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_AvengerBolt_FastPct",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_AvengerBolt_FastPct",
+"name": null,
+"CooldownTime": 1.0,
+"AOERadius": 100.0,
+"CastingRange": 1300.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_BastionShieldBlocker",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BastionShieldBlocker",
+"name": null,
+"CooldownTime": 90.0
+},
+{
+"id": "TroopAbility_BastionStun",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BastionStun",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 200.0,
+"mod:Ability.StunLength": 1.5
+},
+{
+"id": "TroopAbility_BastionStunCharge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BastionStunCharge",
+"name": null,
+"CooldownTime": 40.0,
+"CastingRange": 1000.0,
+"mod:Ability.StunLength": 0.5
+},
+{
+"id": "TroopAbility_BehemothYamato",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BehemothYamato",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 1300.0
+},
+{
+"id": "TroopAbility_BehemothYamato_CastingRange",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BehemothYamato_CastingRange",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 1690.0
+},
+{
+"id": "TroopAbility_Blink",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Blink",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_BodyBlock",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BodyBlock",
+"name": null,
+"CooldownTime": 35.0,
+"mod:Ability.DurationLength": 12.0
+},
+{
+"id": "TroopAbility_BoostDodge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BoostDodge",
+"name": null,
+"CooldownTime": 45.0,
+"mod:Ability.Payload.Movespeed": 450.0,
+"mod:Ability.DurationLength": 15.0,
+"mod:Ability.Payload.Dodge": 0.5
+},
+{
+"id": "TroopAbility_BoostSpeed",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BoostSpeed",
+"name": null,
+"mod:Ability.Payload.Movespeed": 1.5,
+"mod:Ability.DurationLength": 6.0
+},
+{
+"id": "TroopAbility_BoostSpeedGrelling",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BoostSpeedGrelling",
+"name": null,
+"CooldownTime": 15.0,
+"mod:Ability.Payload.Movespeed": 1.4,
+"mod:Ability.DurationLength": 4.0
+},
+{
+"id": "TroopAbility_BoostSpeedStrider",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_BoostSpeedStrider",
+"name": null,
+"mod:Ability.Payload.Movespeed": 1.5,
+"mod:Ability.DurationLength": 10.0
+},
+{
+"id": "TroopAbility_CallMinersToMine",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_CallMinersToMine",
+"name": null,
+"CooldownTime": 0.2
+},
+{
+"id": "TroopAbility_ChargeFlush",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ChargeFlush",
+"name": null,
+"CooldownTime": 1.0,
+"mod:Temp.Damage": 20.0,
+"mod:Ability.FlushLength": 5.0,
+"mod:Ability.StunLength": 5.0,
+"mod:Ability.SilenceLength": 6.0,
+"mod:Ability.RootLength": 10.0
+},
+{
+"id": "TroopAbility_ChargerShieldBattery",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ChargerShieldBattery",
+"name": null,
+"CooldownTime": 50.0
+},
+{
+"id": "TroopAbility_ChargerShieldBatteryBurst",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ChargerShieldBatteryBurst",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 780.0
+},
+{
+"id": "TroopAbility_ChargerShieldBatteryPlus1",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ChargerShieldBatteryPlus1",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 780.0
+},
+{
+"id": "TroopAbility_ChargerShieldBoost",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ChargerShieldBoost",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 700.0
+},
+{
+"id": "TroopAbility_ChargeStun",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ChargeStun",
+"name": null,
+"mod:Temp.Damage": 20.0,
+"mod:Ability.FlushLength": 5.0,
+"mod:Ability.StunLength": 5.0,
+"mod:Ability.SilenceLength": 6.0,
+"mod:Ability.RootLength": 10.0
+},
+{
+"id": "TroopAbility_Commando_Fly",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Commando_Fly",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 1500.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_Commando_Jump",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Commando_Jump",
+"name": null,
+"CooldownTime": 18.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_ConsumeSeedling",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ConsumeSeedling",
+"name": null,
+"CooldownTime": 45.0,
+"CastingRange": 250.0,
+"mod:Ability.Payload.HealthRegen": 10.0,
+"mod:Ability.DurationLength": 10.0
+},
+{
+"id": "TroopAbility_CorpGuardKnockback",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_CorpGuardKnockback",
+"name": null,
+"CooldownTime": 60.0,
+"AOERadius": 100.0,
+"CastingRange": 400.0,
+"MaxCharges": 1,
+"mod:Weapon.Damage": 10.0
+},
+{
+"id": "TroopAbility_DisrupterInstantCharge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DisrupterInstantCharge",
+"name": null,
+"CooldownTime": 65.0,
+"CastingRange": 200.0
+},
+{
+"id": "TroopAbility_DisrupterOvercharge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DisrupterOvercharge",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 200.0,
+"mod:Weapon.Damage": 1000000.0
+},
+{
+"id": "TroopAbility_DisruptionMineExection",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DisruptionMineExection",
+"name": null,
+"mod:Weapon.Damage": 20.0
+},
+{
+"id": "TroopAbility_DiveBomb",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DiveBomb",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 300.0,
+"mod:Weapon.Damage": 150.0
+},
+{
+"id": "TroopAbility_DreadDroneExplode",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadDroneExplode",
+"name": null,
+"CooldownTime": 1000000.0,
+"CastingRange": 200.0,
+"MaxCharges": 1,
+"StartingCharges": 0,
+"mod:Weapon.Damage": 100.0
+},
+{
+"id": "TroopAbility_DreadHeroMineExecution",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadHeroMineExecution",
+"name": null,
+"mod:Weapon.Damage": 30.0
+},
+{
+"id": "TroopAbility_DreadMine",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadMine",
+"name": null,
+"CooldownTime": 75.0,
+"CastingRange": 300.0,
+"MaxCharges": 2,
+"StartingCharges": 2
+},
+{
+"id": "TroopAbility_DreadMine1Reveal",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadMine1Reveal",
+"name": null,
+"CooldownTime": 75.0,
+"MaxCharges": 5,
+"StartingCharges": 2
+},
+{
+"id": "TroopAbility_DreadMine1Stun",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadMine1Stun",
+"name": null,
+"CooldownTime": 75.0,
+"MaxCharges": 5,
+"StartingCharges": 2
+},
+{
+"id": "TroopAbility_DreadSniperStun",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadSniperStun",
+"name": null,
+"CooldownTime": 45.0,
+"CastingRange": 1750.0
+},
+{
+"id": "TroopAbility_DreadSniperStunLong",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadSniperStunLong",
+"name": null,
+"CooldownTime": 75.0,
+"AOERadius": 100.0,
+"CastingRange": 1500.0,
+"MaxCharges": 1,
+"mod:Weapon.Damage": 75.0
+},
+{
+"id": "TroopAbility_DreadSniperStun_Range",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_DreadSniperStun_Range",
+"name": null,
+"CooldownTime": 45.0,
+"CastingRange": 1750.0
+},
+{
+"id": "TroopAbility_Ensnare",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Ensnare",
+"name": null,
+"CooldownTime": 0.0,
+"AOERadius": 230.0,
+"Duration": 3.5,
+"CastingRange": 1600.0,
+"Delay": 1.0,
+"cost_energy": 10.0,
+"mod:Ability.DurationLength": 0.5
+},
+{
+"id": "TroopAbility_Ensnare2",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Ensnare2",
+"name": null,
+"CooldownTime": 18.0,
+"AOERadius": 200.0,
+"CastingRange": 1200.0,
+"mod:Weapon.Damage": 25.0
+},
+{
+"id": "TroopAbility_Eruption",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Eruption",
+"name": null,
+"CooldownTime": 16.0,
+"Damage": 125.0,
+"AOERadius": 75.0,
+"CastingRange": 1600.0,
+"Delay": 1.5,
+"cost_health": 75.0,
+"mod:Weapon.Damage": 125.0
+},
+{
+"id": "TroopAbility_Eruption_ArmorShred",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Eruption_ArmorShred",
+"name": null,
+"CooldownTime": 16.0,
+"Damage": 125.0,
+"AOERadius": 75.0,
+"CastingRange": 1600.0,
+"Delay": 1.5,
+"cost_health": 75.0,
+"mod:Weapon.Damage": 125.0
+},
+{
+"id": "TroopAbility_Eruption_ArmorShredRadius",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Eruption_ArmorShredRadius",
+"name": null,
+"CooldownTime": 16.0,
+"Damage": 125.0,
+"AOERadius": 120.0,
+"CastingRange": 1600.0,
+"Delay": 1.5,
+"cost_health": 75.0,
+"mod:Weapon.Damage": 125.0
+},
+{
+"id": "TroopAbility_Eruption_Radius",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Eruption_Radius",
+"name": null,
+"CooldownTime": 16.0,
+"Damage": 125.0,
+"AOERadius": 135.0,
+"CastingRange": 1600.0,
+"Delay": 1.5,
+"cost_health": 75.0,
+"mod:Weapon.Damage": 125.0
+},
+{
+"id": "TroopAbility_FlameTankBurrow",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_FlameTankBurrow",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "TroopAbility_Generic_MineOnLocation",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Generic_MineOnLocation",
+"name": null,
+"CooldownTime": 120.0,
+"CastingRange": 300.0,
+"MaxCharges": 2
+},
+{
+"id": "TroopAbility_GrellRootDamage",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_GrellRootDamage",
+"name": null,
+"CooldownTime": 1.5
+},
+{
+"id": "TroopAbility_GrellRootDamageAlternate",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_GrellRootDamageAlternate",
+"name": null,
+"CooldownTime": 0.5
+},
+{
+"id": "TroopAbility_GunshipVolley",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_GunshipVolley",
+"name": null,
+"CooldownTime": 16.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_GunshipVolleyAuto",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_GunshipVolleyAuto",
+"name": null,
+"CooldownTime": 40.0,
+"MaxCharges": 2,
+"mod:Weapon.Damage": 50.0
+},
+{
+"id": "TroopAbility_GunshipVolleyRange",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_GunshipVolleyRange",
+"name": null,
+"CooldownTime": 40.0,
+"CastingRange": 900.0,
+"MaxCharges": 2,
+"mod:Weapon.Damage": 50.0
+},
+{
+"id": "TroopAbility_GunshipVolley_Antistatic",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_GunshipVolley_Antistatic",
+"name": null,
+"CooldownTime": 16.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_GunshipWard",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_GunshipWard",
+"name": null,
+"CooldownTime": 45.0,
+"CastingRange": 15000.0
+},
+{
+"id": "TroopAbility_HarvesterSiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HarvesterSiege",
+"name": null,
+"CooldownTime": 10.0
+},
+{
+"id": "TroopAbility_HarvesterUnsiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HarvesterUnsiege",
+"name": null,
+"CooldownTime": 6.0
+},
+{
+"id": "TroopAbility_Harvester_Explode",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Harvester_Explode",
+"name": null,
+"CooldownTime": 0.0,
+"AOERadius": 800.0,
+"CastingRange": 700.0,
+"StartingCharges": 0,
+"mod:Weapon.Damage": 300.0
+},
+{
+"id": "TroopAbility_Harvester_Stun",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Harvester_Stun",
+"name": null,
+"CooldownTime": 60.0,
+"AOERadius": 600.0,
+"CastingRange": 700.0,
+"StartingCharges": 0,
+"mod:Ability.StunLength": 3.0
+},
+{
+"id": "TroopAbility_HealInstant",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HealInstant",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1000.0,
+"cost_energy": 10.0,
+"mod:Ability.Payload.HealthRegen": 180.0,
+"mod:Ability.DurationLength": 1.0,
+"mod:Ability.Payload.Healburst": 20.0
+},
+{
+"id": "TroopAbility_HealInstant3",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HealInstant3",
+"name": null,
+"CooldownTime": 40.0,
+"MaxCharges": 3,
+"mod:Ability.Payload.HealthRegen": 400.0
+},
+{
+"id": "TroopAbility_HealInstant_AOE",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HealInstant_AOE",
+"name": null,
+"CooldownTime": 40.0,
+"mod:Ability.Payload.HealthRegen": 40.0
+},
+{
+"id": "TroopAbility_HealInstant_Improved",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HealInstant_Improved",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1500.0,
+"cost_energy": 10.0,
+"mod:Ability.Payload.HealthRegen": 160.0,
+"mod:Ability.DurationLength": 1.0,
+"mod:Ability.Payload.Healburst": 20.0
+},
+{
+"id": "TroopAbility_HealInstant_PercentAdd",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HealInstant_PercentAdd",
+"name": null,
+"CooldownTime": 40.0,
+"mod:Ability.Payload.HealthRegen": 150.0
+},
+{
+"id": "TroopAbility_HealthRegen",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HealthRegen",
+"name": null,
+"CooldownTime": 45.0,
+"mod:Ability.Payload.HealthRegen": 5.0,
+"mod:Ability.DurationLength": 4.0
+},
+{
+"id": "TroopAbility_Heal_ProtHero",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Heal_ProtHero",
+"name": null,
+"CastingRange": 1000.0,
+"MaxCharges": 10,
+"StartingCharges": 0,
+"mod:Ability.Payload.HealthRegen": 150.0
+},
+{
+"id": "TroopAbility_HeroicJump",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HeroicJump",
+"name": null,
+"CooldownTime": 15.0,
+"CastingRange": 900.0
+},
+{
+"id": "TroopAbility_HeroicRecall",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HeroicRecall",
+"name": null,
+"CooldownTime": 120.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_HeroShieldRegen",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_HeroShieldRegen",
+"name": null,
+"CooldownTime": 45.0,
+"StartingCharges": 0,
+"mod:Ability.Payload.HealthRegen": 18.0,
+"mod:Ability.DurationLength": 10.0
+},
+{
+"id": "TroopAbility_JuggernautSiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_JuggernautSiege",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "TroopAbility_JuggernautUnsiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_JuggernautUnsiege",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "TroopAbility_Jugg_ControlledHeatDischarge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Jugg_ControlledHeatDischarge",
+"name": null,
+"CooldownTime": 0.0,
+"AOERadius": 400.0,
+"CastingRange": 700.0,
+"StartingCharges": 0,
+"cost_energy": 50.0,
+"mod:Weapon.Damage": 30.0
+},
+{
+"id": "TroopAbility_Jugg_HeatDischarge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Jugg_HeatDischarge",
+"name": null,
+"CooldownTime": 0.0,
+"Duration": 5.0,
+"cost_energy": 7.0
+},
+{
+"id": "TroopAbility_Jugg_UncontrolledHeatDischarge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Jugg_UncontrolledHeatDischarge",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 900.0,
+"StartingCharges": 0,
+"cost_energy": 50.0,
+"mod:Weapon.Damage": 700.0
+},
+{
+"id": "TroopAbility_JumpDodge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_JumpDodge",
+"name": null,
+"CooldownTime": 12.0,
+"CastingRange": 1000.0
+},
+{
+"id": "TroopAbility_Jump_Far",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Jump_Far",
+"name": null,
+"CooldownTime": 12.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_LasherStealth",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_LasherStealth",
+"name": null,
+"CastingRange": 1600.0,
+"mod:Ability.DurationLength": 6.0
+},
+{
+"id": "TroopAbility_LasherStealth_Extended",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_LasherStealth_Extended",
+"name": null,
+"CooldownTime": 12.5,
+"CastingRange": 1600.0,
+"mod:Ability.DurationLength": 6.0
+},
+{
+"id": "TroopAbility_LasherVolley",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_LasherVolley",
+"name": null,
+"CooldownTime": 35.0,
+"AOERadius": 100.0,
+"CastingRange": 1600.0,
+"mod:Weapon.Damage": 150.0
+},
+{
+"id": "TroopAbility_LegionDeathMineBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_LegionDeathMineBlast",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 2000.0,
+"mod:Weapon.Damage": 20.0
+},
+{
+"id": "TroopAbility_LegionHarvesterMine",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_LegionHarvesterMine",
+"name": null,
+"CooldownTime": 120.0,
+"CastingRange": 300.0,
+"MaxCharges": 2
+},
+{
+"id": "TroopAbility_MarranHaloLinearAOE",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_MarranHaloLinearAOE",
+"name": null,
+"CooldownTime": 0.1,
+"Duration": 1.5,
+"cost_energy": 4.0,
+"mod:Weapon.Damage": 15.0
+},
+{
+"id": "TroopAbility_MarranTrooperSiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_MarranTrooperSiege",
+"name": null,
+"CooldownTime": 1.0,
+"CastingRange": 2500.0,
+"StartingCharges": 0,
+"mod:Ability.Payload.RangeIncrease": 1200.0
+},
+{
+"id": "TroopAbility_MarranTrooperUnsiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_MarranTrooperUnsiege",
+"name": null,
+"CooldownTime": 1.3
+},
+{
+"id": "TroopAbility_MarranZoom",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_MarranZoom",
+"name": null,
+"CooldownTime": 45.0,
+"mod:Ability.Payload.Movespeed": 480.0,
+"mod:Ability.DurationLength": 10.0,
+"mod:Ability.Payload.Dodge": 0.5
+},
+{
+"id": "TroopAbility_MarranZoom_Shields",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_MarranZoom_Shields",
+"name": null,
+"CooldownTime": 45.0,
+"mod:Ability.Payload.Movespeed": 480.0,
+"mod:Ability.DurationLength": 10.0,
+"mod:Ability.Payload.Dodge": 0.5
+},
+{
+"id": "TroopAbility_MBTLinearShot",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_MBTLinearShot",
+"name": null,
+"mod:Temp.Damage": 20.0
+},
+{
+"id": "TroopAbility_MineTargeted",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_MineTargeted",
+"name": null,
+"CooldownTime": 120.0,
+"CastingRange": 300.0,
+"MaxCharges": 2
+},
+{
+"id": "TroopAbility_Mutator_MineBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Mutator_MineBlast",
+"name": null,
+"mod:Weapon.Damage": 70.0
+},
+{
+"id": "TroopAbility_PlaceSecondaryWaypoint",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_PlaceSecondaryWaypoint",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TroopAbility_RangerShotBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_RangerShotBlast",
+"name": null,
+"mod:Temp.Damage": 20.0
+},
+{
+"id": "TroopAbility_RavagerCharge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_RavagerCharge",
+"name": null,
+"CooldownTime": 40.0,
+"CastingRange": 800.0
+},
+{
+"id": "TroopAbility_ReaverCharge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ReaverCharge",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1600.0,
+"StartingCharges": 0,
+"cost_energy": 15.0,
+"mod:Weapon.Damage": 80.0
+},
+{
+"id": "TroopAbility_ReaverChargeDamage",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ReaverChargeDamage",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1600.0,
+"StartingCharges": 0,
+"cost_energy": 15.0,
+"mod:Weapon.Damage": 250.0
+},
+{
+"id": "TroopAbility_ReaverCharge_AOE",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ReaverCharge_AOE",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1600.0,
+"StartingCharges": 0,
+"cost_energy": 15.0,
+"mod:Weapon.Damage": 80.0
+},
+{
+"id": "TroopAbility_ReaverCharge_LongRange",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ReaverCharge_LongRange",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 2400.0,
+"StartingCharges": 0,
+"cost_energy": 15.0,
+"mod:Weapon.Damage": 120.0
+},
+{
+"id": "TroopAbility_ReaverCharge_LongRangeAOE",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ReaverCharge_LongRangeAOE",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 2400.0,
+"StartingCharges": 0,
+"cost_energy": 15.0,
+"mod:Weapon.Damage": 120.0
+},
+{
+"id": "TroopAbility_Repair",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Repair",
+"name": null,
+"mod:Ability.Payload.ArmorRepair": 30.0,
+"mod:Ability.ResourceRequirement": 10.0,
+"mod:Ability.ResourceType": 0.0
+},
+{
+"id": "TroopAbility_Repair_TerrorTank",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Repair_TerrorTank",
+"name": null,
+"CooldownTime": 1.0,
+"CastingRange": 440.0,
+"mod:Ability.ResourceRequirement": 10.0,
+"mod:Ability.ResourceType": 0.0
+},
+{
+"id": "TroopAbility_ResourceSteal",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ResourceSteal",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 200.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_ResourceSteal_Raider",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ResourceSteal_Raider",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 200.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_SalvageTurret",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SalvageTurret",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TroopAbility_ScatterShot",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ScatterShot",
+"name": null,
+"CooldownTime": 15.0,
+"CastingRange": 800.0,
+"mod:Weapon.Damage": 100.0
+},
+{
+"id": "TroopAbility_SelfDestroyDebug",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SelfDestroyDebug",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 200.0,
+"mod:Weapon.Damage": 1000000.0
+},
+{
+"id": "TroopAbility_SetPrimaryOT",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SetPrimaryOT",
+"name": null,
+"CooldownTime": 0.2
+},
+{
+"id": "TroopAbility_ShieldRegen",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ShieldRegen",
+"name": null,
+"CooldownTime": 45.0,
+"StartingCharges": 0,
+"mod:Ability.Payload.HealthRegen": 5.0,
+"mod:Ability.DurationLength": 6.0
+},
+{
+"id": "TroopAbility_SkrellingSelfExplode",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SkrellingSelfExplode",
+"name": null,
+"CooldownTime": 1000000.0,
+"CastingRange": 250.0,
+"MaxCharges": 1,
+"mod:Weapon.Damage": 150.0
+},
+{
+"id": "TroopAbility_Skrelling_Landmine",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Skrelling_Landmine",
+"name": null,
+"CooldownTime": 5.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_SpawnCultivator",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SpawnCultivator",
+"name": null,
+"CooldownTime": 60.0,
+"StartingCharges": 0,
+"UpgradeCooldown": 30.0
+},
+{
+"id": "TroopAbility_SpotUpgradeDread",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SpotUpgradeDread",
+"name": null,
+"CooldownTime": 0.0,
+"AOERadius": 150.0
+},
+{
+"id": "TroopAbility_SpotUpgradeTerror",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SpotUpgradeTerror",
+"name": null,
+"CooldownTime": 0.0,
+"AOERadius": 150.0
+},
+{
+"id": "TroopAbility_SpyDisable",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_SpyDisable",
+"name": null,
+"CooldownTime": 17.0
+},
+{
+"id": "TroopAbility_StriderAirTransport",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_StriderAirTransport",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 100000000.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_StriderSiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_StriderSiege",
+"name": null,
+"CooldownTime": 2.0
+},
+{
+"id": "TroopAbility_StriderUnsiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_StriderUnsiege",
+"name": null,
+"CooldownTime": 0.8
+},
+{
+"id": "TroopAbility_StrikerMineBlast",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_StrikerMineBlast",
+"name": null,
+"mod:Weapon.Damage": 30.0
+},
+{
+"id": "TroopAbility_StrikerSiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_StrikerSiege",
+"name": null,
+"CooldownTime": 2.5
+},
+{
+"id": "TroopAbility_StrikerUnsiege1",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_StrikerUnsiege1",
+"name": null,
+"CooldownTime": 0.8
+},
+{
+"id": "TroopAbility_Striker_Flare",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Striker_Flare",
+"name": null,
+"CooldownTime": 30.0,
+"AOERadius": 1200.0,
+"Duration": 12.0,
+"CastingRange": 3400.0
+},
+{
+"id": "TroopAbility_TerminatorMissileTurret",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_TerminatorMissileTurret",
+"name": null,
+"CooldownTime": 2.0
+},
+{
+"id": "TroopAbility_Thrall_Stim",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_Thrall_Stim",
+"name": null,
+"CooldownTime": 0.1,
+"CastingRange": 1600.0,
+"mod:Ability.DurationLength": 10.0
+},
+{
+"id": "TroopAbility_ThresherHardenedSiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ThresherHardenedSiege",
+"name": null,
+"CooldownTime": 1.0
+},
+{
+"id": "TroopAbility_ThresherSiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ThresherSiege",
+"name": null,
+"CooldownTime": 1.25
+},
+{
+"id": "TroopAbility_ThresherUnsiege",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ThresherUnsiege",
+"name": null,
+"CooldownTime": 1.2
+},
+{
+"id": "TroopAbility_TowbotGrabAndPull",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_TowbotGrabAndPull",
+"name": null,
+"CooldownTime": 5.0,
+"CastingRange": 1200.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_UnloadDropship",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_UnloadDropship",
+"name": null,
+"CooldownTime": 0.2
+},
+{
+"id": "TroopAbility_UnloadDropshipInArea",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_UnloadDropshipInArea",
+"name": null,
+"CooldownTime": 0.2,
+"CastingRange": 500.0
+},
+{
+"id": "TroopAbility_UnloadFromTunnelNetwork",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_UnloadFromTunnelNetwork",
+"name": null,
+"CooldownTime": 0.2
+},
+{
+"id": "TroopAbility_WeaverSpawnGrelling",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_WeaverSpawnGrelling",
+"name": null,
+"CooldownTime": 60.0,
+"MaxCharges": 3
+},
+{
+"id": "TroopAbility_ZealotCharge",
+"path": "Archetype_Abilities/Troop_Abilities/TroopAbility_ZealotCharge",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 1500.0,
+"StartingCharges": 0,
+"mod:Ability.StunLength": 1.5,
+"mod:Weapon.Damage": 75.0
+},
+{
+"id": "TroopAbility_Amplifier_MindControl",
+"path": "Archetype_Abilities/Troop_Abilities/Amplifier_MindControl/TroopAbility_Amplifier_MindControl",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 1400.0,
+"cost_energy": 10.0
+},
+{
+"id": "TroopAbility_Artemis_EMP",
+"path": "Archetype_Abilities/Troop_Abilities/Artemis_EMP/TroopAbility_Artemis_EMP",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 2300.0,
+"mod:Ability.DurationLength": 1.0,
+"mod:Ability.Effect.Slowed": 5.0,
+"mod:Weapon.Damage.ShieldBonus": -50.0,
+"mod:Ability.SilenceLength": 1.0
+},
+{
+"id": "TroopAbility_EndariHeroJump",
+"path": "Archetype_Abilities/Troop_Abilities/Assasin_Jump/TroopAbility_EndariHeroJump",
+"name": null,
+"CooldownTime": 13.0,
+"Damage": 50.0,
+"Radius": 200.0,
+"CastingRange": 1400.0
+},
+{
+"id": "TroopAbility__AssasinJump",
+"path": "Archetype_Abilities/Troop_Abilities/Assasin_Jump/TroopAbility__AssasinJump",
+"name": null,
+"CooldownTime": 30.0,
+"Damage": 100.0,
+"Radius": 200.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_Aster_Jugg_HeatDischarge",
+"path": "Archetype_Abilities/Troop_Abilities/Aster_Jugg_HeatDischarge/TroopAbility_Aster_Jugg_HeatDischarge",
+"name": null,
+"CooldownTime": 0.0,
+"Duration": 5.0,
+"CastingRange": 700.0,
+"cost_energy": 7.0
+},
+{
+"id": "TroopAbility_Aster_Jump_Aster_New",
+"path": "Archetype_Abilities/Troop_Abilities/Aster_Jump/TroopAbility_Aster_Jump_Aster_New",
+"name": null,
+"CooldownTime": 8.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_Aster_Shockwave",
+"path": "Archetype_Abilities/Troop_Abilities/Aster_PlasmaBlast/TroopAbility_Aster_Shockwave",
+"name": null,
+"CooldownTime": 18.0,
+"CastingRange": 950.0,
+"mod:Weapon.Damage": 40.0,
+"mod:Ability.StunLength": 1.5
+},
+{
+"id": "TroopAbility_Aster_Rally",
+"path": "Archetype_Abilities/Troop_Abilities/Aster_Rally/TroopAbility_Aster_Rally",
+"name": null,
+"CooldownTime": 45.0,
+"CastingRange": 1000.0
+},
+{
+"id": "TroopAbility_AtlasMech_DropWeapon",
+"path": "Archetype_Abilities/Troop_Abilities/AtlasMech_Weapon/TroopAbility_AtlasMech_DropWeapon",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TroopAbility_AtlasMech_TakeWeapon",
+"path": "Archetype_Abilities/Troop_Abilities/AtlasMech_Weapon/TroopAbility_AtlasMech_TakeWeapon",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 150.0
+},
+{
+"id": "TroopAbility_AtlasDroneStrike",
+"path": "Archetype_Abilities/Troop_Abilities/Atlas_DroneStrike/TroopAbility_AtlasDroneStrike",
+"name": null,
+"CooldownTime": 0.0,
+"AOERange": 300.0,
+"CastingRange": 1700.0,
+"cost_energy": 65.0
+},
+{
+"id": "TroopAbility_AtlasDroneStrike_Range",
+"path": "Archetype_Abilities/Troop_Abilities/Atlas_DroneStrike/TroopAbility_AtlasDroneStrike_Range",
+"name": null,
+"CooldownTime": 0.0,
+"AOERange": 300.0,
+"CastingRange": 2380.0,
+"cost_energy": 65.0
+},
+{
+"id": "TroopAbility_AtlasEMP",
+"path": "Archetype_Abilities/Troop_Abilities/Atlas_EMP/TroopAbility_AtlasEMP",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1500.0,
+"cost_energy": 40.0
+},
+{
+"id": "TroopAbility_AtlasEMP_Range",
+"path": "Archetype_Abilities/Troop_Abilities/Atlas_EMP/TroopAbility_AtlasEMP_Range",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 2000.0,
+"cost_energy": 40.0
+},
+{
+"id": "TroopAbility_Energize",
+"path": "Archetype_Abilities/Troop_Abilities/BatteryBot_Energize/TroopAbility_Energize",
+"name": null,
+"CooldownTime": 10.0,
+"Radius": 500.0,
+"StartingCharges": 0,
+"cost_energy": 50.0
+},
+{
+"id": "TroopAbility_BatteryBot_Zap",
+"path": "Archetype_Abilities/Troop_Abilities/BatteryBot_Zap/TroopAbility_BatteryBot_Zap",
+"name": null,
+"CooldownTime": 2.0,
+"CastingRange": 800.0,
+"cost_energy": 30.0,
+"mod:Weapon.Damage": 300.0
+},
+{
+"id": "TroopAbility_BeastCharge",
+"path": "Archetype_Abilities/Troop_Abilities/Beast_Charge/TroopAbility_BeastCharge",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 2000.0,
+"StartingCharges": 0,
+"mod:Weapon.Damage": 80.0
+},
+{
+"id": "TroopAbility_Behemoth_Sacrifice",
+"path": "Archetype_Abilities/Troop_Abilities/Behemoth_Sacrifice/TroopAbility_Behemoth_Sacrifice",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 300.0
+},
+{
+"id": "TroopAbility_OrderHelSnipe",
+"path": "Archetype_Abilities/Troop_Abilities/Cam_OrderHelSnipe/TroopAbility_OrderHelSnipe",
+"name": null,
+"CooldownTime": -1.0,
+"CastingRange": 25000.0,
+"MaxCharges": 5
+},
+{
+"id": "TroopAbility_DarkDisciple_Stim",
+"path": "Archetype_Abilities/Troop_Abilities/DarkDisciple_Frenzy/TroopAbility_DarkDisciple_Stim",
+"name": null,
+"cost_energy": 75.0
+},
+{
+"id": "TroopAbility_Dreadnough_Bombing",
+"path": "Archetype_Abilities/Troop_Abilities/Dreadnought_Bombing/TroopAbility_Dreadnough_Bombing",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 350.0,
+"StartingCharges": 0,
+"mod:Weapon.Damage": 60.0,
+"mod:Attackable.ArmorType.Heavy": 2.0,
+"mod:Attackable.Building": 2.0
+},
+{
+"id": "TroopAbility_Dreadnough_Bombing_Galavax",
+"path": "Archetype_Abilities/Troop_Abilities/Dreadnought_Bombing/TroopAbility_Dreadnough_Bombing_Galavax",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 350.0,
+"StartingCharges": 0,
+"cost_energy": 50.0,
+"mod:Weapon.Damage": 60.0,
+"mod:Attackable.ArmorType.Heavy": 2.0,
+"mod:Attackable.Building": 2.0
+},
+{
+"id": "TroopAbility_Emperor_Cleave",
+"path": "Archetype_Abilities/Troop_Abilities/Emperor_Cleave/TroopAbility_Emperor_Cleave",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 900.0,
+"mod:Weapon.Damage": 150.0,
+"mod:Ability.StunLength": 2.0
+},
+{
+"id": "TroopAbility_EmpireCharge",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireCharge/TroopAbility_EmpireCharge",
+"name": null,
+"CooldownTime": 7.0,
+"CastingRange": 1500.0,
+"MaxCharges": 1,
+"cost_energy": 14.0,
+"mod:Weapon.Damage": 25.0
+},
+{
+"id": "TroopAbility_EmpireCleave",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireCleave/TroopAbility_EmpireCleave",
+"name": null,
+"CooldownTime": 5.0,
+"cost_energy": 23.0,
+"mod:Weapon.Damage": 65.0,
+"mod:Ability.DurationLength": 2.0,
+"mod:Ability.Effect.Slowed": 2.0
+},
+{
+"id": "TroopAbility_EmpireFireball",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireFireball/TroopAbility_EmpireFireball",
+"name": null,
+"CooldownTime": 14.0,
+"CastingRange": 2000.0,
+"cost_energy": 40.0
+},
+{
+"id": "TroopAbility_EmpireFlameStrike",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireFlameStrike/TroopAbility_EmpireFlameStrike",
+"name": null,
+"CooldownTime": 15.0,
+"AOERange": 400.0,
+"CastingRange": 1500.0,
+"cost_energy": 40.0,
+"mod:Weapon.Damage": 100.0
+},
+{
+"id": "TroopAbility_EmpireMarkTarget",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireMarkTarget/TroopAbility_EmpireMarkTarget",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1500.0,
+"StartingCharges": 0,
+"cost_energy": 25.0
+},
+{
+"id": "TroopAbility_EmpirePiercingShot",
+"path": "Archetype_Abilities/Troop_Abilities/EmpirePiercingShot/TroopAbility_EmpirePiercingShot",
+"name": null,
+"CooldownTime": 8.0,
+"CastingRange": 2500.0,
+"cost_energy": 30.0,
+"mod:Weapon.Damage": 60.0,
+"mod:Ability.DurationLength": 0.0
+},
+{
+"id": "TroopAbility_TerrorTankTeleport",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireTerrorTankTeleport/TroopAbility_TerrorTankTeleport",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 6000.0,
+"MaxCharges": 1
+},
+{
+"id": "TroopAbility_EmpireThrallHeal",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireThrallHeal/TroopAbility_EmpireThrallHeal",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 1500.0,
+"cost_energy": 20.0,
+"mod:Weapon.Damage": 80.0,
+"mod:Ability.DurationLength": 3.0,
+"mod:Ability.Effect.Slowed": 2.0
+},
+{
+"id": "TroopAbility_ToxicAmmunition",
+"path": "Archetype_Abilities/Troop_Abilities/EmpireToxicAmmunition/TroopAbility_ToxicAmmunition",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 1500.0,
+"StartingCharges": 0,
+"cost_energy": 25.0
+},
+{
+"id": "TroopAbility_DrakeLineAttack",
+"path": "Archetype_Abilities/Troop_Abilities/EndariDrake_LineAttack/TroopAbility_DrakeLineAttack",
+"name": null,
+"CooldownTime": 15.0,
+"Damage": 70.0,
+"Radius": 150.0,
+"CastingRange": 3200.0,
+"StartingCharges": 0,
+"cost_energy": 50.0
+},
+{
+"id": "TroopAbility_EndariHero_Cloak",
+"path": "Archetype_Abilities/Troop_Abilities/EndariHero_Cloak/TroopAbility_EndariHero_Cloak",
+"name": null,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_EndariHero_Transform",
+"path": "Archetype_Abilities/Troop_Abilities/EndariHero_Transform/TroopAbility_EndariHero_Transform",
+"name": null,
+"CooldownTime": 100.0
+},
+{
+"id": "TroopAbility__Eradicator_Throw",
+"path": "Archetype_Abilities/Troop_Abilities/Eradicator_RollerThrow/TroopAbility__Eradicator_Throw",
+"name": null,
+"CooldownTime": 12.0,
+"Damage": 10.0,
+"Radius": 275.0,
+"CastingRange": 4000.0
+},
+{
+"id": "TroopAbility_Flamewalker_Jump",
+"path": "Archetype_Abilities/Troop_Abilities/Flamewalker_Jump/TroopAbility_Flamewalker_Jump",
+"name": null,
+"CooldownTime": 15.0,
+"Radius": 300.0,
+"CastingRange": 1400.0,
+"mod:Ability.DurationLength": 2.0,
+"mod:Ability.Effect.Slowed": 3.0,
+"mod:Ability.StunLength": 1.0
+},
+{
+"id": "TroopAbility_Galavax_Emperor_Cleave",
+"path": "Archetype_Abilities/Troop_Abilities/Galavax_Emperor_Cleave/TroopAbility_Galavax_Emperor_Cleave",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 750.0,
+"mod:Weapon.Damage": 300.0,
+"mod:Ability.StunLength": 2.0
+},
+{
+"id": "TroopAbility_GrellHero_Channel",
+"path": "Archetype_Abilities/Troop_Abilities/GrellHero_Channel/TroopAbility_GrellHero_Channel",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1700.0
+},
+{
+"id": "TroopAbility_Grell_Stim",
+"path": "Archetype_Abilities/Troop_Abilities/Grell_Stim/TroopAbility_Grell_Stim",
+"name": null,
+"mod:Ability.DurationLength": 20.0
+},
+{
+"id": "TroopAbility_ThornyShield",
+"path": "Archetype_Abilities/Troop_Abilities/Grell_ThornyShield/TroopAbility_ThornyShield",
+"name": null,
+"CooldownTime": 60.0,
+"Duration": 30.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_Weaver_Channel",
+"path": "Archetype_Abilities/Troop_Abilities/Grell_Weaver_Channel/TroopAbility_Weaver_Channel",
+"name": null,
+"CooldownTime": 0.0,
+"Duration": 2.0,
+"CastingRange": 1700.0,
+"cost_energy": 10.0
+},
+{
+"id": "TroopAbility_Gunship_RocketBarrage",
+"path": "Archetype_Abilities/Troop_Abilities/Gunship_RocketBarrage/TroopAbility_Gunship_RocketBarrage",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 2000.0
+},
+{
+"id": "TroopAbility_GunshipSwitchToWeapon_Gatling",
+"path": "Archetype_Abilities/Troop_Abilities/Gunship_SwitchWeapons/TroopAbility_GunshipSwitchToWeapon_Gatling",
+"name": null,
+"CooldownTime": 2.0,
+"CastingRange": 1500.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_GunshipSwitchToWeapon_Railgun",
+"path": "Archetype_Abilities/Troop_Abilities/Gunship_SwitchWeapons/TroopAbility_GunshipSwitchToWeapon_Railgun",
+"name": null,
+"CooldownTime": 2.0,
+"CastingRange": 1500.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_GunshipSwitchWeapons",
+"path": "Archetype_Abilities/Troop_Abilities/Gunship_SwitchWeapons/TroopAbility_GunshipSwitchWeapons",
+"name": null,
+"CooldownTime": 2.0,
+"CastingRange": 1500.0,
+"StartingCharges": 0,
+"mod:Ability.DurationLength": 5.0
+},
+{
+"id": "TroopAbility_AsterAOEHeal",
+"path": "Archetype_Abilities/Troop_Abilities/HarvesterHealingBurst/TroopAbility_AsterAOEHeal",
+"name": null,
+"CooldownTime": -1.0,
+"CastingRange": 700.0,
+"MaxCharges": 5,
+"mod:Ability.Payload.Healburst": 150.0
+},
+{
+"id": "TroopAbility_Harvester_HealingBurst",
+"path": "Archetype_Abilities/Troop_Abilities/HarvesterHealingBurst/TroopAbility_Harvester_HealingBurst",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 900.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_Hel_Grenade",
+"path": "Archetype_Abilities/Troop_Abilities/Hel_Grenade/TroopAbility_Hel_Grenade",
+"name": null,
+"CooldownTime": 18.0,
+"CastingRange": 1600.0
+},
+{
+"id": "TroopAbility_Hel_Snipe",
+"path": "Archetype_Abilities/Troop_Abilities/Hel_Snipe/TroopAbility_Hel_Snipe",
+"name": null,
+"CooldownTime": 25.0,
+"CastingRange": 1900.0
+},
+{
+"id": "TroopAbility_Hel_Stealh",
+"path": "Archetype_Abilities/Troop_Abilities/Hel_Stealth/TroopAbility_Hel_Stealh",
+"name": null,
+"mod:Ability.DurationLength": 8.0
+},
+{
+"id": "TroopAbility_Iolin_BlackHole",
+"path": "Archetype_Abilities/Troop_Abilities/Iolin_BlackHole/TroopAbility_Iolin_BlackHole",
+"name": null,
+"CastingRange": 1400.0,
+"mod:Weapon.Damage": 100.0
+},
+{
+"id": "TroopAbility_Iolin_Singularity",
+"path": "Archetype_Abilities/Troop_Abilities/Iolin_Singularity/TroopAbility_Iolin_Singularity",
+"name": null,
+"CastingRange": 2000.0
+},
+{
+"id": "TroopAbility_Iolin_Teleport",
+"path": "Archetype_Abilities/Troop_Abilities/Iolin_Teleport/TroopAbility_Iolin_Teleport",
+"name": null,
+"CooldownTime": 12.0,
+"CastingRange": 1800.0,
+"mod:Weapon.BasicAttack": 0.3
+},
+{
+"id": "TroopAbility_KingdomBloodWarrior_Spawn",
+"path": "Archetype_Abilities/Troop_Abilities/Kingdom_BloodWarrior_Spawn/TroopAbility_KingdomBloodWarrior_Spawn",
+"name": null,
+"CooldownTime": 0.0,
+"cost_energy": 60.0
+},
+{
+"id": "TroopAbility_KingdomCultistBuff",
+"path": "Archetype_Abilities/Troop_Abilities/Kingdom_CultistBuff/TroopAbility_KingdomCultistBuff",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1500.0,
+"cost_energy": 40.0
+},
+{
+"id": "TroopAbility_KingdomCultistBuff_AOE",
+"path": "Archetype_Abilities/Troop_Abilities/Kingdom_CultistBuff_AOE/TroopAbility_KingdomCultistBuff_AOE",
+"name": null,
+"CooldownTime": 15.0,
+"CastingRange": 1000.0,
+"cost_energy": 50.0
+},
+{
+"id": "TroopAbility_KingdomWurm_Rift",
+"path": "Archetype_Abilities/Troop_Abilities/Kingdom_Wurm_Rift/TroopAbility_KingdomWurm_Rift",
+"name": null,
+"CooldownTime": 50.0,
+"CastingRange": 3000.0
+},
+{
+"id": "TroopAbility_Kraegar_Speedburst",
+"path": "Archetype_Abilities/Troop_Abilities/Kraegar_SpeedBurst/TroopAbility_Kraegar_Speedburst",
+"name": null,
+"cost_energy": 15.0
+},
+{
+"id": "TroopAbility_Mera_Charge",
+"path": "Archetype_Abilities/Troop_Abilities/Mera_Charge/TroopAbility_Mera_Charge",
+"name": null,
+"CooldownTime": 17.0,
+"CastingRange": 1500.0,
+"MaxCharges": 2,
+"mod:Weapon.Damage": 25.0
+},
+{
+"id": "TroopAbility_Mera_Charge_Improved",
+"path": "Archetype_Abilities/Troop_Abilities/Mera_Charge/TroopAbility_Mera_Charge_Improved",
+"name": null,
+"CooldownTime": 17.0,
+"CastingRange": 1500.0,
+"MaxCharges": 2,
+"mod:Weapon.Damage": 80.0
+},
+{
+"id": "TobarAbility_Mera_DesignateOfficer",
+"path": "Archetype_Abilities/Troop_Abilities/Mera_DesignateOfficer/TobarAbility_Mera_DesignateOfficer",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TroopAbility_Mera_Shield",
+"path": "Archetype_Abilities/Troop_Abilities/Mera_Shield/TroopAbility_Mera_Shield",
+"name": null,
+"CooldownTime": 40.0,
+"Radius": 450.0,
+"Duration": 16.0,
+"CastingRange": 1700.0
+},
+{
+"id": "TroopAbility_Mera_Shield_Improved",
+"path": "Archetype_Abilities/Troop_Abilities/Mera_Shield/TroopAbility_Mera_Shield_Improved",
+"name": null,
+"CooldownTime": 40.0,
+"Radius": 800.0,
+"Duration": 16.0,
+"CastingRange": 1700.0
+},
+{
+"id": "TroopAbility_MeraWeaponSwitch",
+"path": "Archetype_Abilities/Troop_Abilities/Mera_WeaponSwitch/TroopAbility_MeraWeaponSwitch",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TroopAbility_MeraWeaponSwitchCoop",
+"path": "Archetype_Abilities/Troop_Abilities/Mera_WeaponSwitch/TroopAbility_MeraWeaponSwitchCoop",
+"name": null,
+"CooldownTime": 2.0
+},
+{
+"id": "TroopAbility_MondarTorq_Hammer",
+"path": "Archetype_Abilities/Troop_Abilities/Mondar_Hammer/TroopAbility_MondarTorq_Hammer",
+"name": null,
+"CooldownTime": 7.0,
+"CastingRange": 100000.0,
+"mod:Weapon.Damage": 75.0,
+"mod:Ability.DurationLength": 5.0,
+"mod:Ability.Effect.Slowed": 2.0
+},
+{
+"id": "TroopAbility_Mutator_DreadMine",
+"path": "Archetype_Abilities/Troop_Abilities/Mutator_DreadCraft_Mine/TroopAbility_Mutator_DreadMine",
+"name": null,
+"CooldownTime": 75.0,
+"CastingRange": 300.0,
+"MaxCharges": 2,
+"StartingCharges": 2
+},
+{
+"id": "TroopAbility_UnstopCharge",
+"path": "Archetype_Abilities/Troop_Abilities/Older/TroopAbility_UnstopCharge",
+"name": null,
+"CooldownTime": 50.0
+},
+{
+"id": "TroopAbility_ProtCampHero_Charge",
+"path": "Archetype_Abilities/Troop_Abilities/ProtHero_Charge/TroopAbility_ProtCampHero_Charge",
+"name": null,
+"CastingRange": 1500.0,
+"MaxCharges": 2
+},
+{
+"id": "TroopAbility_PsykerStorm",
+"path": "Archetype_Abilities/Troop_Abilities/Psyker_Storm/TroopAbility_PsykerStorm",
+"name": null,
+"CooldownTime": 0.0,
+"AOERange": 400.0,
+"CastingRange": 2400.0
+},
+{
+"id": "TroopAbility_PsykerStorm_MP",
+"path": "Archetype_Abilities/Troop_Abilities/Psyker_Storm/TroopAbility_PsykerStorm_MP",
+"name": null,
+"CooldownTime": 0.0,
+"Damage": 40.0,
+"AOERange": 318.0,
+"Duration": 5.0,
+"CastingRange": 1400.0,
+"cost_energy": 40.0
+},
+{
+"id": "TroopAbility_PsykerStorm_Unsiege",
+"path": "Archetype_Abilities/Troop_Abilities/Psyker_Storm/TroopAbility_PsykerStorm_Unsiege",
+"name": null,
+"CooldownTime": 0.3
+},
+{
+"id": "TroopAbility_PsykerStorm_Unsiege_MP",
+"path": "Archetype_Abilities/Troop_Abilities/Psyker_Storm/TroopAbility_PsykerStorm_Unsiege_MP",
+"name": null,
+"CooldownTime": 0.3
+},
+{
+"id": "TroopAbility_Rhino_Ensnare",
+"path": "Archetype_Abilities/Troop_Abilities/Rhino_Ensnare/TroopAbility_Rhino_Ensnare",
+"name": null,
+"CooldownTime": 15.0,
+"Duration": 5.0,
+"CastingRange": 500.0,
+"mod:Ability.RootLength": 5.0
+},
+{
+"id": "TroopAbility_Shockwave",
+"path": "Archetype_Abilities/Troop_Abilities/Shockwave/TroopAbility_Shockwave",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 1300.0,
+"mod:Weapon.Damage": 60.0,
+"mod:Ability.StunLength": 3.0
+},
+{
+"id": "TroopAbility_Strider_SiegeCannon",
+"path": "Archetype_Abilities/Troop_Abilities/Strider_SiegeCannon/TroopAbility_Strider_SiegeCannon",
+"name": null,
+"CooldownTime": 1.0,
+"CastingRange": 3000.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_Strider_SiegeCannon_Unsiege",
+"path": "Archetype_Abilities/Troop_Abilities/Strider_SiegeCannon/TroopAbility_Strider_SiegeCannon_Unsiege",
+"name": null,
+"CooldownTime": 0.3
+},
+{
+"id": "TroopAbility_AirCaster_SuppressionWeb",
+"path": "Archetype_Abilities/Troop_Abilities/SuppressionWeb/TroopAbility_AirCaster_SuppressionWeb",
+"name": null,
+"CooldownTime": 0.0,
+"Radius": 500.0,
+"CastingRange": 2000.0,
+"StartingCharges": 0,
+"cost_energy": 50.0
+},
+{
+"id": "TroopAbility_TimeWarper_Siege",
+"path": "Archetype_Abilities/Troop_Abilities/TimeWarper_Siege/TroopAbility_TimeWarper_Siege",
+"name": null,
+"CooldownTime": 2.5,
+"Radius": 800.0,
+"CastingRange": 2500.0
+},
+{
+"id": "TroopAbility_TimeWarper_Unsiege",
+"path": "Archetype_Abilities/Troop_Abilities/TimeWarper_Siege/TroopAbility_TimeWarper_Unsiege",
+"name": null,
+"CooldownTime": 0.3
+},
+{
+"id": "TroopAbility_AirCaster_Recall",
+"path": "Archetype_Abilities/Troop_Abilities/TimeWarper_Teleport/TroopAbility_AirCaster_Recall",
+"name": null,
+"CooldownTime": 120.0,
+"Radius": 300.0,
+"CastingRange": 100000.0
+},
+{
+"id": "TroopAbility_Arandi_CallGuard",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Arandi_CallGuard/TroopAbility_Arandi_CallGuard",
+"name": null,
+"CooldownTime": 45.0,
+"cost_energy": 20.0
+},
+{
+"id": "TroopAbility_Arandi_CallGuard_Healing",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Arandi_CallGuard/TroopAbility_Arandi_CallGuard_Healing",
+"name": null,
+"CooldownTime": 45.0,
+"cost_energy": 20.0
+},
+{
+"id": "TobarAbility_Chakru_SacrificeA",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Chakru_Sacrifice/TobarAbility_Chakru_SacrificeA",
+"name": null,
+"CooldownTime": 120.0,
+"cost_energy": 12.0
+},
+{
+"id": "TobarAbility_Chakru_SacrificeB",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Chakru_Sacrifice/TobarAbility_Chakru_SacrificeB",
+"name": null,
+"CooldownTime": 120.0,
+"cost_energy": 12.0
+},
+{
+"id": "TopbarAbility_DarkBlessing",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_DarkBlessing/TopbarAbility_DarkBlessing",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TroopAbility_Endari_Night",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Endari_Night/TroopAbility_Endari_Night",
+"name": null,
+"CooldownTime": 120.0,
+"cost_energy": 25.0
+},
+{
+"id": "TobarAbility_Galavax_DarkPact",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Galavax_DarkPact/TobarAbility_Galavax_DarkPact",
+"name": null,
+"CooldownTime": 120.0,
+"MaxCharges": 100,
+"StartingCharges": 2
+},
+{
+"id": "TobarAbility_ProtShield",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Prot_Shield/TobarAbility_ProtShield",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TobarAbility_Reanimate",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_Reanimate/TobarAbility_Reanimate",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TobarAbility_VirulentSpores",
+"path": "Archetype_Abilities/Troop_Abilities/Topbar_VirulentSpores/TobarAbility_VirulentSpores",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_TowBotPull",
+"path": "Archetype_Abilities/Troop_Abilities/TowBot_Pull/TroopAbility_TowBotPull",
+"name": null,
+"CooldownTime": 30.0,
+"AOERange": 225.0,
+"Duration": 2.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_SoulDynamo",
+"path": "Archetype_Abilities/Troop_Abilities/TT_SoulDynamo/TroopAbility_SoulDynamo",
+"name": null,
+"CooldownTime": 1.0,
+"CastingRange": 1800.0,
+"cost_energy": 100.0
+},
+{
+"id": "TroopAbility_UnloadD",
+"path": "Archetype_Abilities/Troop_Abilities/Unload/TroopAbility_UnloadD",
+"name": null,
+"CooldownTime": 0.2
+},
+{
+"id": "TroopAbility_Vynthra_Eruption",
+"path": "Archetype_Abilities/Troop_Abilities/Vynthra_HarbingerEruption/TroopAbility_Vynthra_Eruption",
+"name": null,
+"CooldownTime": 10.0,
+"Damage": 125.0,
+"AOERadius": 125.0,
+"CastingRange": 1600.0,
+"Delay": 1.5,
+"cost_health": 75.0,
+"mod:Weapon.Damage": 125.0
+},
+{
+"id": "TroopAbility_Vynthra_VirulentSpores",
+"path": "Archetype_Abilities/Troop_Abilities/Vynthra_VirulentSpores/TroopAbility_Vynthra_VirulentSpores",
+"name": null,
+"CooldownTime": 30.0,
+"Damage": 80.0,
+"Radius": 300.0,
+"CastingRange": 1800.0,
+"Delay": 0.8
+},
+{
+"id": "TroopAbility_Vynthra_Weaver_Plague",
+"path": "Archetype_Abilities/Troop_Abilities/Vynthra_Weaver_Plague/TroopAbility_Vynthra_Weaver_Plague",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 2000.0,
+"cost_energy": 75.0
+},
+{
+"id": "TroopAbility_Weaver_Cocoon",
+"path": "Archetype_Abilities/Troop_Abilities/Weaver_Cocoon/TroopAbility_Weaver_Cocoon",
+"name": null,
+"CooldownTime": 0.0,
+"Duration": 3.0,
+"CastingRange": 1500.0,
+"cost_energy": 50.0
+},
+{
+"id": "TroopAbility_Weaver_Plague",
+"path": "Archetype_Abilities/Troop_Abilities/Weaver_Plague/TroopAbility_Weaver_Plague",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1600.0,
+"cost_energy": 75.0
+},
+{
+"id": "TroopAbility_Xol_Ripple_Nova",
+"path": "Archetype_Abilities/Troop_Abilities/Xol_Ripple_Nova/TroopAbility_Xol_Ripple_Nova",
+"name": null,
+"CooldownTime": 24.0,
+"CastingRange": 2000.0
+},
+{
+"id": "TroopAbility_Xol_Abilitybar_Merge",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Abilitybar_Merge/TroopAbility_Xol_Abilitybar_Merge",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1200.0
+},
+{
+"id": "TroopAbility_Xol_Ability_Catalyst_BigSplash",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Catalyst_BigSplash/TroopAbility_Xol_Ability_Catalyst_BigSplash",
+"name": null,
+"CooldownTime": 120.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_Xol_MP_Catalyst_Laser",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Catalyst_Laser/TroopAbility_Xol_MP_Catalyst_Laser",
+"name": null,
+"CastingRange": 1600.0
+},
+{
+"id": "TroopAbility_Xol_MP_Echo_Mimic",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Echo_Mimic/TroopAbility_Xol_MP_Echo_Mimic",
+"name": null,
+"CooldownTime": 16.0,
+"Duration": 8.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_Xol_MP_Harvester_Overclock",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Harvester_Overclock/TroopAbility_Xol_MP_Harvester_Overclock",
+"name": null,
+"CooldownTime": 30.0,
+"Duration": 5.0,
+"CastingRange": 800.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_Xol_MP_Havoc_Leap",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Havoc_Leap/TroopAbility_Xol_MP_Havoc_Leap",
+"name": null,
+"CooldownTime": 10.0
+},
+{
+"id": "TroopAbility_Xol_MP_Overcharge",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Havoc_Overcharge/TroopAbility_Xol_MP_Overcharge",
+"name": null,
+"CooldownTime": 10.0,
+"Damage": 200.0
+},
+{
+"id": "TroopAbility_Xol_MP_Paradox_TimeBend",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Paradox_TimeBend/TroopAbility_Xol_MP_Paradox_TimeBend",
+"name": null,
+"CooldownTime": 90.0,
+"AOERange": 500.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_Xol_MP_Ripple_Siege",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Ripple_Siege/TroopAbility_Xol_MP_Ripple_Siege",
+"name": null,
+"CooldownTime": 0.5
+},
+{
+"id": "TroopAbility_Xol_MP_Ripple_Unsiege",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Ripple_Siege/TroopAbility_Xol_MP_Ripple_Unsiege",
+"name": null,
+"CooldownTime": 0.6
+},
+{
+"id": "TroopAbility_Xol_MP_Spectron_Blink",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Spectron_Blink/TroopAbility_Xol_MP_Spectron_Blink",
+"name": null,
+"CooldownTime": 12.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_Xol_MP_Spectron_Blink_Base",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Spectron_Blink/TroopAbility_Xol_MP_Spectron_Blink_Base",
+"name": null,
+"CooldownTime": 12.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TopbarAbility_Xol_MP_OrbitalLaser",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Topbar_OrbitalLaser/TopbarAbility_Xol_MP_OrbitalLaser",
+"name": null,
+"CooldownTime": 120.0,
+"AOERadius": 200.0,
+"CastingRange": 2000.0,
+"Delay": 2.0,
+"cost_energy": 25.0
+},
+{
+"id": "TopbarAbility_Xol_MP_Replicate",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Topbar_Replicate/TopbarAbility_Xol_MP_Replicate",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TopbarAbility_Xol_MP_Unmerge",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/Topbar_Unmerge/TopbarAbility_Xol_MP_Unmerge",
+"name": null,
+"Duration": 0.5
+},
+{
+"id": "TroopAbility_Xol_MP_XolHero_Blink",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/XolHero_Blink/TroopAbility_Xol_MP_XolHero_Blink",
+"name": null,
+"CooldownTime": 24.0,
+"Radius": 550.0,
+"CastingRange": 1600.0
+},
+{
+"id": "TroopAbility_Xol_MP_XolHero_FireRoller",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/XolHero_FireRoller/TroopAbility_Xol_MP_XolHero_FireRoller",
+"name": null,
+"CooldownTime": 6.0,
+"Damage": 15.0,
+"Radius": 150.0,
+"CastingRange": 1700.0
+},
+{
+"id": "TroopAbility_Xol_MP_XolHero_Grapple",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/XolHero_Grapple/TroopAbility_Xol_MP_XolHero_Grapple",
+"name": null,
+"CooldownTime": 14.0,
+"Damage": 40.0,
+"CastingRange": 2000.0,
+"Delay": 0.5
+},
+{
+"id": "TroopAbility_Xol_MP_XolHero_Leap",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/XolHero_Leap/TroopAbility_Xol_MP_XolHero_Leap",
+"name": null,
+"CooldownTime": 14.0,
+"Radius": 200.0,
+"CastingRange": 1100.0
+},
+{
+"id": "TroopAbility_Xol_MP_XolHero_Merge",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/XolHero_Merge/TroopAbility_Xol_MP_XolHero_Merge",
+"name": null,
+"CooldownTime": 16.0,
+"CastingRange": 500.0
+},
+{
+"id": "TroopAbility_Xol_MP_XolHero_Shield",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/XolHero_Shield/TroopAbility_Xol_MP_XolHero_Shield",
+"name": null,
+"CooldownTime": 10.0,
+"CastingRange": 700.0
+},
+{
+"id": "TroopAbility_Ability_XolHero_ShieldPlaced",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Xol/XolHero_ShieldPlaced/TroopAbility_Ability_XolHero_ShieldPlaced",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_Prot_MP_Hammerhead_Heal",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Protectorate/Hammerhead_Heal/TroopAbility_Prot_MP_Hammerhead_Heal",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 800.0,
+"StartingCharges": 0,
+"HealAmount": 100.0
+},
+{
+"id": "TroopAbility_Prot_Ability_MP_Hammerhead_Land",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Protectorate/Hammerhead_Land/TroopAbility_Prot_Ability_MP_Hammerhead_Land",
+"name": null,
+"CooldownTime": 0.5
+},
+{
+"id": "TroopAbility_Prot_Ability_MP_Hammerhead_Liftoff",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Protectorate/Hammerhead_Land/TroopAbility_Prot_Ability_MP_Hammerhead_Liftoff",
+"name": null,
+"CooldownTime": 0.5
+},
+{
+"id": "TroopAbility_Prot_MP_Hammerhead_Unload",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Protectorate/Hammerhead_Unload/TroopAbility_Prot_MP_Hammerhead_Unload",
+"name": null,
+"CooldownTime": 0.0,
+"CastingRange": 1100.0
+},
+{
+"id": "TroopAbility_Prot_MP_Predator_Mine",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Protectorate/Predator_Mine/TroopAbility_Prot_MP_Predator_Mine",
+"name": null,
+"CooldownTime": 90.0,
+"CastingRange": 300.0,
+"MaxCharges": 1
+},
+{
+"id": "TroopAbility_Prot_MP_Predator_Mine_Explode",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Protectorate/Predator_Mine/TroopAbility_Prot_MP_Predator_Mine_Explode",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 2000.0,
+"mod:Weapon.Damage": 25.0,
+"mod:Ability.StunLength": 1.5
+},
+{
+"id": "Ability_Prot_MP_Mera_Shield",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Protectorate/Mera/Shield/Ability_Prot_MP_Mera_Shield",
+"name": null,
+"CooldownTime": 40.0,
+"Radius": 450.0,
+"CastingRange": 1700.0
+},
+{
+"id": "TopbarAbility_Xol_MP_SummoningObelisk",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Legion/Topbar_SummoningObelisk/TopbarAbility_Xol_MP_SummoningObelisk",
+"name": null,
+"CooldownTime": 30.0,
+"MaxCharges": 3,
+"StartingCharges": 3,
+"cost_energy": 12.0
+},
+{
+"id": "TroopAbility_Grell_MP_Lasher_TakeFlight",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Grell/Lasher_TakeFlight/TroopAbility_Grell_MP_Lasher_TakeFlight",
+"name": null,
+"CooldownTime": 30.0,
+"CastingRange": 1600.0,
+"mod:Ability.DurationLength": 3.0
+},
+{
+"id": "TroopAbility_Endari_MP_Devourer_Devour",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Endari/Devourer_Devour/TroopAbility_Endari_MP_Devourer_Devour",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 2.0
+},
+{
+"id": "TroopAbility_Chakru_MP_ChakruHero_Boulder",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Chakru/ChakruHero_Boulder/TroopAbility_Chakru_MP_ChakruHero_Boulder",
+"name": null,
+"CooldownTime": 18.0,
+"CastingRange": 2000.0
+},
+{
+"id": "TroopAbility_Chakru_MP_ChakruHero_EarthShield",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Chakru/ChakruHero_EarthShield/TroopAbility_Chakru_MP_ChakruHero_EarthShield",
+"name": null,
+"CooldownTime": 15.0,
+"Damage": 50.0,
+"AOERadius": 500.0,
+"Duration": 10.0,
+"CastingRange": 1500.0
+},
+{
+"id": "TroopAbility_Chakru_MP_ChakruHero_HealingWave",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Chakru/ChakruHero_HealingWave/TroopAbility_Chakru_MP_ChakruHero_HealingWave",
+"name": null,
+"CooldownTime": 18.0,
+"CastingRange": 2000.0
+},
+{
+"id": "TroopAbility_Chakru_MP_ChakruHero_Torrent",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Chakru/ChakruHero_Torrent/TroopAbility_Chakru_MP_ChakruHero_Torrent",
+"name": null,
+"CooldownTime": 12.0,
+"Damage": 50.0,
+"CastingRange": 800.0
+},
+{
+"id": "TroopAbility_Chakru_MP_ChakruHero_Transform",
+"path": "Archetype_Abilities/Troop_Abilities/Multiplayer/Chakru/ChakruHero_Transform/TroopAbility_Chakru_MP_ChakruHero_Transform",
+"name": null,
+"CooldownTime": 0.0
+},
+{
+"id": "TroopAbility_Harvester_HealingBurst_Aster",
+"path": "Archetype_Abilities/Troop_Abilities/HarvesterHealingBurst/Harvester_HealingBurst_Aster/TroopAbility_Harvester_HealingBurst_Aster",
+"name": null,
+"CooldownTime": 60.0,
+"CastingRange": 800.0,
+"StartingCharges": 0
+},
+{
+"id": "TroopAbility_Beetle_Burrow",
+"path": "Archetype_Abilities/Troop_Abilities/Grell/Beetle/TroopAbility_Beetle_Burrow",
+"name": null,
+"CastingRange": 1600.0
+},
+{
+"id": "TroopAbility_Beetle_Jump2",
+"path": "Archetype_Abilities/Troop_Abilities/Grell/Beetle/TroopAbility_Beetle_Jump2",
+"name": null,
+"CooldownTime": 18.0,
+"CastingRange": 1400.0
+}
+]

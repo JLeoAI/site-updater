@@ -1,0 +1,391 @@
+{
+ "version": 1,
+ "stage": "grey",
+ "units": "metres, Y up, screen centre on the plan origin, screen faces +Z",
+ "glb": "world.glb",
+ "cameras": {
+  "F_wide": {
+   "pos": [
+    150.0,
+    5.8,
+    260.0
+   ],
+   "quat": [
+    -0.006837,
+    0.357535,
+    0.002618,
+    0.933871
+   ],
+   "vfov": 37.152,
+   "aspect": 1.77683
+  },
+  "A_seat": {
+   "pos": [
+    -54.0,
+    12.6,
+    142.0
+   ],
+   "quat": [
+    0.055695,
+    -0.172456,
+    0.009767,
+    0.983393
+   ],
+   "vfov": 32.657,
+   "aspect": 1.77683
+  },
+  "F_phone": {
+   "pos": [
+    150.0,
+    5.8,
+    260.0
+   ],
+   "quat": [
+    -0.025099,
+    0.283918,
+    0.007435,
+    0.958491
+   ],
+   "vfov": 70,
+   "aspect": 0.46154
+  },
+  "A_phone": {
+   "pos": [
+    -40.0,
+    12.6,
+    139.0
+   ],
+   "quat": [
+    0.0,
+    -0.139642,
+    0.0,
+    0.990202
+   ],
+   "vfov": 56,
+   "aspect": 0.46154
+  },
+  "seat_close": {
+   "pos": [
+    0.0,
+    40.0,
+    68.0337
+   ],
+   "quat": [
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "vfov": 34,
+   "aspect": 1.77683
+  }
+ },
+ "flight": {
+  "seconds": 3.6,
+  "ease": "cubic-bezier(.45,.02,.18,1)",
+  "curve": "catmullrom centripetal through pos; look is a target point, null means use the end camera rotation, blended over the first and last 18 percent",
+  "from": "F_wide",
+  "to": "A_seat",
+  "keys": [
+   {
+    "t": 0,
+    "pos": [
+     150.0,
+     5.8,
+     260.0
+    ],
+    "look": null
+   },
+   {
+    "t": 0.1,
+    "pos": [
+     139.0,
+     6.4,
+     243.0
+    ],
+    "look": [
+     0.0,
+     36.0,
+     0.0
+    ]
+   },
+   {
+    "t": 0.28,
+    "pos": [
+     108.0,
+     6.0,
+     196.0
+    ],
+    "look": [
+     0.0,
+     38.0,
+     0.0
+    ]
+   },
+   {
+    "t": 0.46,
+    "pos": [
+     74.0,
+     12.5,
+     138.0
+    ],
+    "look": [
+     0.0,
+     40.0,
+     0.0
+    ]
+   },
+   {
+    "t": 0.62,
+    "pos": [
+     34.0,
+     19.5,
+     98.0
+    ],
+    "look": [
+     0.0,
+     40.0,
+     0.0
+    ]
+   },
+   {
+    "t": 0.76,
+    "pos": [
+     -6.0,
+     18.5,
+     100.0
+    ],
+    "look": [
+     0.0,
+     41.0,
+     0.0
+    ]
+   },
+   {
+    "t": 0.89,
+    "pos": [
+     -36.0,
+     15.6,
+     120.0
+    ],
+    "look": [
+     0.0,
+     42.0,
+     0.0
+    ]
+   },
+   {
+    "t": 1.0,
+    "pos": [
+     -54.0,
+     12.6,
+     142.0
+    ],
+    "look": null
+   }
+  ]
+ },
+ "screen": {
+  "node": "screen",
+  "size": [
+   92.0,
+   40.0
+  ],
+  "aspect": 2.3,
+  "u_safe_A": [
+   0.2355,
+   0.7941
+  ],
+  "note": "F shows the full 2.3:1 face (cover-crop of the map). In A the pylons roll in front of the wings: fit the whole map inside u_safe_A, wings black. Blend over the flight."
+ },
+ "pylons": {
+  "pylon_L": {
+   "face": [
+    11.73,
+    38
+   ],
+   "A": [
+    -36.1,
+    0,
+    0
+   ],
+   "F_offset_x": -24.5
+  },
+  "pylon_R": {
+   "face": [
+    14.55,
+    38
+   ],
+   "A": [
+    36.0,
+    0,
+    0
+   ],
+   "F_offset_x": 24.5
+  },
+  "note": "meshes are exported in the A place; add F_offset_x on X for F, slide during the flight t .30 to .80 with ease and a 2 percent overshoot"
+ },
+ "hits": [
+  {
+   "route": "#replay",
+   "label": "Latest game",
+   "node": "screen",
+   "center": [
+    0,
+    40,
+    0.2
+   ],
+   "size": [
+    92,
+    40
+   ],
+   "rot_y": 0
+  },
+  {
+   "route": "#race/Grell",
+   "label": "Grell",
+   "node": "hall_grell",
+   "center": [
+    93.0857,
+    5.5857,
+    230.4499
+   ],
+   "size": [
+    12.86,
+    11.57
+   ],
+   "rot_y": 0.7313
+  },
+  {
+   "route": "#race/Legion",
+   "label": "Legion",
+   "node": "hall_legion",
+   "center": [
+    54.8004,
+    9.3353,
+    197.544
+   ],
+   "size": [
+    30.25,
+    14.14
+   ],
+   "rot_y": 0.7313
+  },
+  {
+   "route": "#race/Protectorate",
+   "label": "Protectorate",
+   "node": "hall_protectorate",
+   "center": [
+    44.9255,
+    8.4783,
+    152.675
+   ],
+   "size": [
+    29.46,
+    15.0
+   ],
+   "rot_y": 0.7313
+  },
+  {
+   "route": "#race/Xol",
+   "label": "Xol",
+   "node": "hall_xol",
+   "center": [
+    117.1048,
+    9.6567,
+    144.3244
+   ],
+   "size": [
+    24.69,
+    14.66
+   ],
+   "rot_y": 0.7313
+  },
+  {
+   "route": "#merc",
+   "label": "Mercenaries",
+   "node": "dock",
+   "center": [
+    140.3109,
+    2.029,
+    236.5199
+   ],
+   "size": [
+    11.83,
+    3.6
+   ],
+   "rot_y": 0.7313
+  },
+  {
+   "route": "#lab",
+   "label": "Build Lab",
+   "node": "lab",
+   "center": [
+    128.7056,
+    2.5861,
+    211.9867
+   ],
+   "size": [
+    14.29,
+    4.64
+   ],
+   "rot_y": 0.7313
+  },
+  {
+   "route": "#maps",
+   "label": "Maps",
+   "node": "observatory",
+   "center": [
+    -86.7078,
+    43.1674,
+    149.168
+   ],
+   "size": [
+    34.29,
+    25.71
+   ],
+   "rot_y": 0.7313
+  },
+  {
+   "route": "#ladder",
+   "label": "Ladder",
+   "node": "tower",
+   "center": [
+    -8.2684,
+    30.8687,
+    139.4969
+   ],
+   "size": [
+    9.75,
+    33.43
+   ],
+   "rot_y": 0.7313
+  }
+ ],
+ "nodes": [
+  "screen",
+  "pylon_L",
+  "pylon_R",
+  "seat_rows",
+  "hall_grell",
+  "hall_legion",
+  "hall_protectorate",
+  "hall_xol",
+  "dock",
+  "lab",
+  "observatory",
+  "tower",
+  "water"
+ ],
+ "light_groups": [
+  "sky",
+  "practicals",
+  "screen_L",
+  "screen_R",
+  "hall_grell",
+  "hall_legion",
+  "hall_protectorate",
+  "hall_xol"
+ ],
+ "plates": {}
+}

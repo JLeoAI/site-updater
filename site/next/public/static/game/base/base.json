@@ -1,0 +1,442 @@
+[
+ {
+  "name": "protectorate-hq",
+  "path": "/static/game/base/protectorate-hq.glb",
+  "race": "protectorate",
+  "tris": 4827,
+  "kb": 233,
+  "min": [
+   -2.791,
+   0.0,
+   -2.434
+  ],
+  "max": [
+   2.791,
+   5.974,
+   2.434
+  ],
+  "size_m": [
+   5.58,
+   5.97,
+   4.87
+  ]
+ },
+ {
+  "name": "protectorate-barracks",
+  "path": "/static/game/base/protectorate-barracks.glb",
+  "race": "protectorate",
+  "tris": 4499,
+  "kb": 198,
+  "min": [
+   -2.384,
+   0.0,
+   -2.386
+  ],
+  "max": [
+   2.384,
+   4.061,
+   2.386
+  ],
+  "size_m": [
+   4.77,
+   4.06,
+   4.77
+  ]
+ },
+ {
+  "name": "protectorate-platform",
+  "path": "/static/game/base/protectorate-platform.glb",
+  "race": "protectorate",
+  "tris": 2500,
+  "kb": 110,
+  "min": [
+   -1.533,
+   0.0,
+   -1.4
+  ],
+  "max": [
+   1.533,
+   1.923,
+   1.4
+  ],
+  "size_m": [
+   3.07,
+   1.92,
+   2.8
+  ]
+ },
+ {
+  "name": "protectorate-tower",
+  "path": "/static/game/base/protectorate-tower.glb",
+  "race": "protectorate",
+  "tris": 4500,
+  "kb": 205,
+  "min": [
+   -1.741,
+   0.0,
+   -1.61
+  ],
+  "max": [
+   1.741,
+   5.145,
+   1.61
+  ],
+  "size_m": [
+   3.48,
+   5.14,
+   3.22
+  ]
+ },
+ {
+  "name": "protectorate-airstrip",
+  "path": "/static/game/base/protectorate-airstrip.glb",
+  "race": "protectorate",
+  "tris": 4999,
+  "kb": 217,
+  "min": [
+   -2.805,
+   0.0,
+   -2.758
+  ],
+  "max": [
+   2.805,
+   4.054,
+   2.758
+  ],
+  "size_m": [
+   5.61,
+   4.05,
+   5.52
+  ]
+ },
+ {
+  "name": "legion-citadel",
+  "path": "/static/game/base/legion-citadel.glb",
+  "race": "legion",
+  "tris": 5500,
+  "kb": 239,
+  "min": [
+   -3.992,
+   0.0,
+   -4.294
+  ],
+  "max": [
+   3.992,
+   4.697,
+   4.295
+  ],
+  "size_m": [
+   7.98,
+   4.7,
+   8.59
+  ]
+ },
+ {
+  "name": "legion-barracks",
+  "path": "/static/game/base/legion-barracks.glb",
+  "race": "legion",
+  "tris": 4500,
+  "kb": 207,
+  "min": [
+   -2.658,
+   0.0,
+   -2.264
+  ],
+  "max": [
+   2.658,
+   2.6,
+   2.264
+  ],
+  "size_m": [
+   5.32,
+   2.6,
+   4.53
+  ]
+ },
+ {
+  "name": "grell-tree-of-life",
+  "path": "/static/game/base/grell-tree-of-life.glb",
+  "race": "grell",
+  "tris": 5500,
+  "kb": 244,
+  "min": [
+   -2.666,
+   0.005,
+   -2.55
+  ],
+  "max": [
+   2.68,
+   5.703,
+   2.554
+  ],
+  "size_m": [
+   5.35,
+   5.7,
+   5.1
+  ]
+ },
+ {
+  "name": "grell-hive",
+  "path": "/static/game/base/grell-hive.glb",
+  "race": "grell",
+  "tris": 4499,
+  "kb": 176,
+  "min": [
+   -2.542,
+   -0.002,
+   -2.806
+  ],
+  "max": [
+   2.555,
+   6.248,
+   2.8
+  ],
+  "size_m": [
+   5.1,
+   6.25,
+   5.61
+  ]
+ },
+ {
+  "name": "xol-world-forge",
+  "path": "/static/game/base/xol-world-forge.glb",
+  "race": "xol",
+  "tris": 3952,
+  "kb": 217,
+  "min": [
+   -2.859,
+   0.0,
+   -2.892
+  ],
+  "max": [
+   2.859,
+   2.901,
+   2.892
+  ],
+  "size_m": [
+   5.72,
+   2.9,
+   5.78
+  ]
+ },
+ {
+  "name": "valkaru-tavern",
+  "path": "/static/game/base/valkaru-tavern.glb",
+  "race": "valkaru",
+  "tris": 4436,
+  "kb": 206,
+  "min": [
+   -2.874,
+   0.0,
+   -2.985
+  ],
+  "max": [
+   2.874,
+   3.45,
+   2.985
+  ],
+  "size_m": [
+   5.75,
+   3.45,
+   5.97
+  ]
+ },
+ {
+  "name": "marran-mothership",
+  "path": "/static/game/base/marran-mothership.glb",
+  "race": "marran",
+  "tris": 4948,
+  "kb": 199,
+  "min": [
+   -2.66,
+   0.0,
+   -2.36
+  ],
+  "max": [
+   2.66,
+   2.37,
+   2.36
+  ],
+  "size_m": [
+   5.32,
+   2.37,
+   4.72
+  ]
+ },
+ {
+  "name": "arandi-mothership",
+  "path": "/static/game/base/arandi-mothership.glb",
+  "race": "arandi",
+  "tris": 4999,
+  "kb": 165,
+  "min": [
+   -1.869,
+   -0.002,
+   -3.099
+  ],
+  "max": [
+   1.869,
+   2.75,
+   3.1
+  ],
+  "size_m": [
+   3.74,
+   2.75,
+   6.2
+  ]
+ },
+ {
+  "name": "corsair-tavern",
+  "path": "/static/game/base/corsair-tavern.glb",
+  "race": "corsair",
+  "tris": 4180,
+  "kb": 237,
+  "min": [
+   -3.346,
+   0.0,
+   -3.375
+  ],
+  "max": [
+   3.346,
+   3.43,
+   3.375
+  ],
+  "size_m": [
+   6.69,
+   3.43,
+   6.75
+  ]
+ },
+ {
+  "name": "crystals",
+  "path": "/static/game/base/crystals.glb",
+  "race": null,
+  "tris": 5000,
+  "kb": 244,
+  "min": [
+   -2.639,
+   0.0,
+   -2.908
+  ],
+  "max": [
+   2.648,
+   1.485,
+   2.92
+  ],
+  "size_m": [
+   5.29,
+   1.49,
+   5.83
+  ]
+ },
+ {
+  "name": "lamp-post",
+  "path": "/static/game/base/lamp-post.glb",
+  "race": null,
+  "tris": 676,
+  "kb": 65,
+  "min": [
+   -1.758,
+   0.0,
+   -0.461
+  ],
+  "max": [
+   1.758,
+   5.015,
+   0.461
+  ],
+  "size_m": [
+   3.52,
+   5.01,
+   0.92
+  ]
+ },
+ {
+  "name": "crate",
+  "path": "/static/game/base/crate.glb",
+  "race": null,
+  "tris": 1648,
+  "kb": 92,
+  "min": [
+   -0.641,
+   0.0,
+   -0.835
+  ],
+  "max": [
+   0.641,
+   1.154,
+   0.835
+  ],
+  "size_m": [
+   1.28,
+   1.15,
+   1.67
+  ]
+ },
+ {
+  "name": "radar",
+  "path": "/static/game/base/radar.glb",
+  "race": null,
+  "tris": 2158,
+  "kb": 114,
+  "min": [
+   -0.835,
+   0.0,
+   -0.983
+  ],
+  "max": [
+   0.835,
+   3.978,
+   0.983
+  ],
+  "size_m": [
+   1.67,
+   3.98,
+   1.97
+  ]
+ },
+ {
+  "name": "base-gate",
+  "path": "/static/game/base/base-gate.glb",
+  "race": "protectorate",
+  "tris": 4500,
+  "kb": 156,
+  "min": [
+   -0.831,
+   0.0,
+   -2.64
+  ],
+  "max": [
+   0.831,
+   2.96,
+   2.64
+  ],
+  "size_m": [
+   1.66,
+   2.96,
+   5.28
+  ]
+ },
+ {
+  "name": "command-screen",
+  "path": "/static/game/base/command-screen.glb",
+  "race": "protectorate",
+  "tris": 2156,
+  "kb": 88,
+  "min": [
+   -0.6,
+   0.0,
+   -0.16
+  ],
+  "max": [
+   0.6,
+   0.684,
+   0.16
+  ],
+  "size_m": [
+   1.2,
+   0.68,
+   0.32
+  ]
+ }
+]

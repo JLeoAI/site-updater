@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZeroSpace ladder replays</title>
+<meta name="description" content="Watch ZeroSpace top-500 ranked 1v1 games in the browser as they finish, with plain ladder stats.">
+<link rel="stylesheet" href="/static/app.css?v=__V__">
+<style>
+body{background:var(--bg);color:var(--ink);margin:0}
+#main{max-width:1200px;margin:0 auto;padding:14px 16px 48px}
+.pubnav{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}
+.pubnav a{font-weight:650;font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--soft);text-decoration:none}
+.pubnav a.on{background:var(--petrol);border-color:var(--petrol);color:var(--on-petrol)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.filters select,.filters input{font:inherit;font-size:14px;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.sub{color:var(--mute);font-size:13px;margin:4px 0 8px}
+.games{display:flex;flex-direction:column;gap:6px}
+.gr{display:grid;grid-template-columns:minmax(0,1fr) 130px 52px 60px 90px 78px;gap:12px;align-items:center;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-size:14px}
+.gr:hover{border-color:var(--petrol)}
+.gr.fresh{animation:fresh 3s ease-out}
+@keyframes fresh{from{background:var(--petrol-16)}}
+@media (prefers-reduced-motion:reduce){.gr.fresh{animation:none}}
+.gr .who{display:flex;gap:8px;align-items:center;min-width:0;flex-wrap:wrap}
+.gr .pl{display:inline-flex;gap:6px;align-items:baseline;min-width:0}
+.gr .pl i{width:9px;height:9px;border-radius:50%;flex:none;align-self:center}
+.gr .pl b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gr .pl.won b{font-weight:800}
+.gr .pl.won b::after{content:" ✓";color:var(--good)}
+.gr .pl small{color:var(--mute);font-size:12px}
+.gr em{font-style:normal;color:var(--mute)}
+.gr .mp,.gr .ag{color:var(--soft);font-size:13px}
+.gr .ln,.gr .mm{font-variant-numeric:tabular-nums;color:var(--soft)}
+.gr .wt{font-weight:700;color:var(--petrol);text-align:right}
+@media(max-width:760px){.gr{grid-template-columns:auto auto auto minmax(0,1fr);gap:4px 10px}.gr .who{grid-column:1/-1}.gr .mm{display:none}.gr .ag{display:inline;font-size:12px}.gr .wt{grid-column:4}}
+.stats{display:flex;flex-direction:column;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card h2{font-size:14px;margin:0 0 10px;color:var(--soft);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.card h2 small{color:var(--mute);font-weight:600}
+.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:760px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rt{display:flex;flex-direction:column;gap:2px}
+.rt .big{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+.rt small{color:var(--mute);font-size:12px}
+.mus{display:grid;grid-template-columns:210px minmax(0,1fr) 110px;gap:8px 12px;align-items:center;font-size:14px}
+@media(max-width:600px){.mus{grid-template-columns:120px minmax(0,1fr) 84px;font-size:12.5px}}
+.mubar{display:flex;gap:2px;height:18px}.mubar i{border-radius:3px}
+.mv{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}.mv small{color:var(--mute);font-weight:600}
+.maptab{display:flex;flex-direction:column;gap:4px;font-size:13.5px;overflow-x:auto}
+.mrow{display:grid;grid-template-columns:150px repeat(6,minmax(78px,1fr));gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
+.mrow.h{color:var(--mute);font-size:12px;font-weight:700}
+.mrow span{font-variant-numeric:tabular-nums;font-weight:650}.mrow small{color:var(--mute);font-weight:500}
+.mrow .few{color:var(--mute);font-weight:500;font-size:12px}
+.lens{display:flex;flex-direction:column;gap:8px}
+.lr{display:grid;grid-template-columns:110px minmax(0,1fr) 90px;gap:10px;align-items:center;font-size:13.5px}
+.lt{position:relative;height:16px;background:var(--fill-soft);border-radius:3px}
+.lt i{position:absolute;top:0;bottom:0;background:var(--petrol);opacity:.55;border-radius:3px}
+.lt b{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);border-radius:2px}
+.lr span:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:650}.lr small{color:var(--mute);font-weight:500}
+footer{max-width:1200px;margin:0 auto;padding:0 16px 30px;color:var(--mute);font-size:12px}
+</style></head><body>
+<main id="main"></main>
+<div id="tip" class="tip" hidden></div>
+<footer>Fan-made. Not affiliated with the makers of ZeroSpace. Games come from the public ranked ladder; replays are kept while the game's servers offer them.</footer>
+<script src="/static/mp4-muxer.js?v=__V__"></script>
+<script src="/static/viewer.js?v=__V__"></script>
+<script src="/static/public.js?v=__V__"></script>
+</body></html>

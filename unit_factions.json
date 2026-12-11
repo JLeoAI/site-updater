@@ -1,0 +1,656 @@
+{
+"sol-invictus": [
+[
+"protectorate",
+"unit"
+]
+],
+"bastion": [
+[
+"protectorate",
+"unit"
+]
+],
+"sentinel": [
+[
+"protectorate",
+"unit"
+]
+],
+"ironwing": [
+[
+"protectorate",
+"unit"
+]
+],
+"hauler": [
+[
+"protectorate",
+"unit"
+]
+],
+"recon-drone": [
+[
+"protectorate",
+"unit"
+]
+],
+"cyclops": [
+[
+"protectorate",
+"unit"
+]
+],
+"juggernaut": [
+[
+"protectorate",
+"unit"
+]
+],
+"marv": [
+[
+"protectorate",
+"hero"
+]
+],
+"titan": [
+[
+"protectorate",
+"unit"
+]
+],
+"griffin": [
+[
+"protectorate",
+"unit"
+]
+],
+"strider": [
+[
+"protectorate",
+"unit"
+]
+],
+"commando": [
+[
+"protectorate",
+"unit"
+]
+],
+"mera": [
+[
+"protectorate",
+"hero"
+]
+],
+"predator": [
+[
+"protectorate",
+"unit"
+]
+],
+"hellfire": [
+[
+"protectorate",
+"unit"
+]
+],
+"prospector": [
+[
+"protectorate",
+"unit"
+]
+],
+"prot-build-drone": [
+[
+"protectorate",
+"unit"
+]
+],
+"prefect-aster": [
+[
+"protectorate",
+"hero"
+]
+],
+"seedling": [
+[
+"grell",
+"unit"
+]
+],
+"lasher": [
+[
+"grell",
+"unit"
+]
+],
+"gatherer": [
+[
+"grell",
+"unit"
+]
+],
+"grell-marv": [
+[
+"grell",
+"hero"
+]
+],
+"grell-mera": [
+[
+"grell",
+"hero"
+]
+],
+"reaver": [
+[
+"grell",
+"unit"
+]
+],
+"skrell": [
+[
+"grell",
+"unit"
+]
+],
+"thresher": [
+[
+"grell",
+"unit"
+]
+],
+"behemoth": [
+[
+"grell",
+"unit"
+]
+],
+"harbinger": [
+[
+"grell",
+"unit"
+]
+],
+"mandragora": [
+[
+"grell",
+"unit"
+]
+],
+"boomer": [
+[
+"grell",
+"unit"
+]
+],
+"stinger": [
+[
+"grell",
+"unit"
+]
+],
+"arkanid": [
+[
+"grell",
+"unit"
+]
+],
+"vynthra": [
+[
+"grell",
+"hero"
+]
+],
+"weaver": [
+[
+"grell",
+"unit"
+]
+],
+"keeper": [
+[
+"grell",
+"unit"
+]
+],
+"legion-labourer": [
+[
+"legion",
+"unit"
+]
+],
+"steelsworn": [
+[
+"legion",
+"unit"
+]
+],
+"kragvorn": [
+[
+"legion",
+"hero"
+]
+],
+"galavax": [
+[
+"legion",
+"hero"
+]
+],
+"sacrificial-site": [
+[
+"legion",
+"unit"
+]
+],
+"legion-scout-drone": [
+[
+"legion",
+"unit"
+]
+],
+"exalted": [
+[
+"legion",
+"unit"
+]
+],
+"inquisitress": [
+[
+"legion",
+"hero"
+]
+],
+"dreadnought": [
+[
+"legion",
+"unit"
+]
+],
+"storm-bringer": [
+[
+"legion",
+"unit"
+]
+],
+"dark-disciple": [
+[
+"legion",
+"unit"
+]
+],
+"kraegar": [
+[
+"legion",
+"hero"
+]
+],
+"thrall": [
+[
+"legion",
+"unit"
+]
+],
+"emperor-projection": [
+[
+"legion",
+"unit"
+]
+],
+"mammoth": [
+[
+"legion",
+"unit"
+]
+],
+"terror-tank": [
+[
+"legion",
+"unit"
+]
+],
+"legion-build-drone": [
+[
+"legion",
+"unit"
+]
+],
+"roller": [
+[
+"xol",
+"unit"
+]
+],
+"xyther": [
+[
+"xol",
+"unit"
+]
+],
+"cataclyst": [
+[
+"xol",
+"unit"
+]
+],
+"anrubic": [
+[
+"xol",
+"hero"
+]
+],
+"defiant": [
+[
+"xol",
+"unit"
+]
+],
+"aegis": [
+[
+"xol",
+"unit"
+]
+],
+"eradicator": [
+[
+"xol",
+"unit"
+]
+],
+"xol-harvester": [
+[
+"xol",
+"unit"
+]
+],
+"echo": [
+[
+"xol",
+"unit"
+]
+],
+"synapse": [
+[
+"xol",
+"unit"
+]
+],
+"gravitron": [
+[
+"xol",
+"unit"
+]
+],
+"havoc": [
+[
+"xol",
+"unit"
+]
+],
+"spectron": [
+[
+"xol",
+"unit"
+]
+],
+"paradox": [
+[
+"xol",
+"unit"
+]
+],
+"scouting-drone": [
+[
+"xol",
+"unit"
+]
+],
+"marran-sharpshooter": [
+[
+"marran",
+"unit"
+]
+],
+"hel": [
+[
+"marran",
+"hero"
+]
+],
+"marran-badger": [
+[
+"marran",
+"unit"
+]
+],
+"marran-halo-tank": [
+[
+"marran",
+"unit"
+]
+],
+"marran-pulse-skimmer": [
+[
+"marran",
+"unit"
+]
+],
+"marran-heavy-trooper": [
+[
+"marran",
+"unit"
+]
+],
+"valkaru-beast": [
+[
+"valkaru",
+"unit"
+]
+],
+"valkaru-tow-bot": [
+[
+"valkaru",
+"unit"
+]
+],
+"valkaru-mortar-brute": [
+[
+"valkaru",
+"unit"
+]
+],
+"valkaru-shock-trooper": [
+[
+"valkaru",
+"unit"
+]
+],
+"torq": [
+[
+"valkaru",
+"hero"
+]
+],
+"valkaru-hound": [
+[
+"valkaru",
+"unit"
+]
+],
+"mondar": [
+[
+"valkaru",
+"hero"
+]
+],
+"valkaru-flame-walker": [
+[
+"valkaru",
+"unit"
+]
+],
+"yearl": [
+[
+"free-corsairs",
+"hero"
+]
+],
+"corsair-deadeye": [
+[
+"free-corsairs",
+"unit"
+]
+],
+"corsair-hovercraft": [
+[
+"free-corsairs",
+"unit"
+]
+],
+"corsair-rover": [
+[
+"free-corsairs",
+"unit"
+]
+],
+"corsair-flamer": [
+[
+"free-corsairs",
+"unit"
+]
+],
+"corsair-raider": [
+[
+"free-corsairs",
+"unit"
+]
+],
+"arandi-asterion": [
+[
+"arandi",
+"unit"
+]
+],
+"iolin": [
+[
+"arandi",
+"hero"
+]
+],
+"arandi-phoenix-guard": [
+[
+"arandi",
+"unit"
+]
+],
+"arandi-judgement": [
+[
+"arandi",
+"unit"
+]
+],
+"arandi-ethermancer": [
+[
+"arandi",
+"unit"
+]
+],
+"arandi-chronowarper": [
+[
+"arandi",
+"unit"
+]
+],
+"loikru": [
+[
+"chakru",
+"hero"
+]
+],
+"chakru-hatun": [
+[
+"chakru",
+"unit"
+]
+],
+"chakru-pako": [
+[
+"chakru",
+"unit"
+]
+],
+"chakru-ghost-crab": [
+[
+"chakru",
+"unit"
+]
+],
+"chakru-saqchi": [
+[
+"chakru",
+"unit"
+]
+],
+"chakru-clakjaw": [
+[
+"chakru",
+"unit"
+]
+],
+"chakru-chaski": [
+[
+"chakru",
+"unit"
+]
+],
+"endari-shade": [
+[
+"endari",
+"unit"
+]
+],
+"endari-needler": [
+[
+"endari",
+"unit"
+]
+],
+"endari-impaler": [
+[
+"endari",
+"unit"
+]
+],
+"endari-devourer": [
+[
+"endari",
+"unit"
+]
+],
+"awoken-hollow": [
+[
+"endari",
+"unit"
+]
+],
+"umbra": [
+[
+"endari",
+"hero"
+]
+],
+"endari-shadow-leech": [
+[
+"endari",
+"unit"
+]
+],
+"endari-wyrm": [
+[
+"endari",
+"unit"
+]
+]
+}

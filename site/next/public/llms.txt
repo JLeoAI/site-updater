@@ -1,0 +1,48 @@
+# ArrivalOfTheReplays
+
+> Community statistics, 1v1 ladder replay hub, 3D replay viewer, unit codex, spoiler-free Wardii Cup brackets, Galactic War tracker, and Survival wave leaderboards for ZeroSpace (real-time strategy game by Starlance Studios).
+
+## Live Public Highlights
+
+- **Current balance window**: Since Update #21 (10 Dec) (data refreshed 2026-12-11).
+- **1v1 Ladder dataset**: 7,058 ranked 1v1 games, 973 playable replays, 865 tracked players.
+- **4 Versus races (last 30 days)**: Grell (40% non-mirror WR, 35.8% share), Legion (47% non-mirror WR, 20.2% share), Protectorate (60% non-mirror WR, 29.1% share), Xol (56% non-mirror WR, 14.9% share).
+- **6 Mercenary companies**: Free Corsairs, Valkaru, Arandi, Marran, Endari, Cha'Kru.
+- **Active 1v1 maps**: Starsand, Ascension, Canyon, Coastal Outpost, Tenebris.
+- **Unit database**: 95 units, heroes, and mercenaries with stats and combat data.
+- **Galactic War (Season 1)**: 147,451 battles across 82 Season 1 star systems and 12 standard co-op missions.
+- **4 Galactic War commanders**: Prefect Aster (Protectorate), Vynthra (Grell), Galavax (Legion), Anrubic (Xol).
+- **3 Galactic War alliances**: The Eden Accord (27 planets, 52.5% occupation); The Keeper Council (18 planets, 25.2% occupation); The Obsidian Order (12 planets, 22.3% occupation).
+- **Co-op leaderboards**: 18 ranked boards covering Season 1 (Live) Galactic War, Season 0 archives (Main Galaxy & Galaxy 2), 5 Pledge & Squad boards, and 7 All-Time Faction Damage Hall-of-Fame boards.
+- **Survival mode**: Peak recorded wave 28 (median wave 4, victory wave 10) across 10,162 runs and 5,143 players.
+- **Wardii Cup (spoiler-free)**: 12 WardiTV ZeroSpace Weekly tournaments, 190 series, 452 maps, 63 matched VODs (WardiTV & Aureil Casts).
+- **Interactive browser tools**: 3D Replay Viewer, Co-op Unit Calculator (4 commanders, 39 units, 26 live items & powers, 10 System Mastery types (23 mastery tiers), verified build 27273718 formulas), Build Lab opening planner, and 9 RTS micro/knowledge Challenges.
+
+## Pages
+
+- [Home](https://arrivalofthereplays.com/): Main ZeroSpace hub with latest 1v1 replays, balance highlights, and navigation.
+- [Galactic War Star Map](https://arrivalofthereplays.com/galactic-map): Interactive Season 1 star chart with 78/82 charted systems, 153 hyperlanes, 1-tap search for all 10 System Masteries, battle heatmaps, flip history, and Season 1 territory time-lapse.
+- [Galactic War](https://arrivalofthereplays.com/galactic-war): Co-op commanders, 4x4 duo synergy matrix, unit damage leaderboard, co-op missions, and speedruns.
+- [Co-op Commander Profiles](https://arrivalofthereplays.com/commander/aster): Dedicated pages for [Prefect Aster](https://arrivalofthereplays.com/commander/aster), [Vynthra](https://arrivalofthereplays.com/commander/vynthra), [Galavax](https://arrivalofthereplays.com/commander/galavax), and [Anrubic](https://arrivalofthereplays.com/commander/anrubic) with difficulty curves, build 27273718 rosters, talents, upgrades, duo partners, and top players.
+- [War Frontline](https://arrivalofthereplays.com/frontline): Season 1 alliance standings, territory breakdown, score timeline, Season 0 vs Season 1 champions, contested planets, and relic cap.
+- [Co-op Leaderboards](https://arrivalofthereplays.com/coop-leaderboards): Full 18-board hub covering Season 1 (Live) Galactic War, Season 0 archives (Main Galaxy & Galaxy 2), 5 Pledge & Squad boards, and 7 All-Time Faction Damage Hall-of-Fame boards.
+- [Survival](https://arrivalofthereplays.com/survival): Endless Survival wave distribution, hardest waves, peak wave records, and Survival leaderboard.
+- [Co-op Unit Calculator](https://arrivalofthereplays.com/coop-calculator): Live Co-op unit, Arsenal item, Planet Mastery, Topbar power, and Galactic War System Mastery stat calculator with verified build 27273718 formulas.
+- [Wardii Cup](https://arrivalofthereplays.com/wardii-cup): Spoiler-free WardiTV ZeroSpace Weekly tournament brackets, matched VODs, and tournament race meta.
+- [Races & Balance](https://arrivalofthereplays.com/races): Win rates and matchup splits for Grell, Legion, Protectorate, and Xol plus mercenary pick rates.
+- [2v2 Synergy & Ladder](https://arrivalofthereplays.com/2v2): All 10 2v2 team race compositions, synergy lift matrix, cross-race healing/unit/merc breakdowns, 2v2 maps, and Ranked 2v2 Top 100 leaderboard.
+- [Unit Database](https://arrivalofthereplays.com/units): Full ZeroSpace codex of 95 units, heroes, buildings, upgrades, and matchup counters.
+- [1v1 Replays](https://arrivalofthereplays.com/replays): Searchable ladder replays with in-browser 3D playback, build-order timelines, and spoiler-free winner hiding.
+- [Maps](https://arrivalofthereplays.com/maps): 1v1 ladder map win rates, median match durations, and engagement heatmaps.
+- [Players & Ratings](https://arrivalofthereplays.com/players): 1v1 ladder standings, Ranked 2v2 / 1vAI / 2vAI mode leaderboards, matchup-specific ratings (vP, vG, vL, vX), series odds predictor, and records.
+- [Watch Casts](https://arrivalofthereplays.com/watch): High-level ZeroSpace video casts by Aureil Casts linked to replays and player profiles.
+- [Patch Notes](https://arrivalofthereplays.com/patch): Versus balance patch history linked to unit stats and post-patch win-rate shifts.
+- [Build Lab](https://arrivalofthereplays.com/build-lab): Interactive ZeroSpace build-order planner and economy simulator.
+- [Challenges](https://arrivalofthereplays.com/challenge): Nine browser-based RTS micro and ZeroSpace unit knowledge mini-games with leaderboards.
+- [Mods](https://arrivalofthereplays.com/mods): 17 curated ZeroSpace custom-game mods with 1-click manager and manual .pak downloads (Steam files untouched).
+- [Faction Guides](https://arrivalofthereplays.com/race/grell): Dedicated 1v1 pages for [Grell](https://arrivalofthereplays.com/race/grell), [Protectorate](https://arrivalofthereplays.com/race/protectorate), [Legion](https://arrivalofthereplays.com/race/legion), and [Xol](https://arrivalofthereplays.com/race/xol).
+
+## Sitemap & Attribution
+
+- Sitemap: https://arrivalofthereplays.com/sitemap.xml
+- ArrivalOfTheReplays is a fan-made community site for ZeroSpace and is not officially endorsed by Starlance Studios.

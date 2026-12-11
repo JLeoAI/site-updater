@@ -1,0 +1,408 @@
+{
+ "Starsand": {
+  "image": "map_starsand.png",
+  "web": "map-starsand.jpg",
+  "w": 1025,
+  "h": 1016,
+  "replay_map": "/Game/Skypirinha_Maps/Starsand",
+  "transform": {
+   "px": [
+    5.5e-05,
+    0.049796,
+    503.214286
+   ],
+   "py": [
+    -0.049826,
+    0.000182,
+    498.5
+   ],
+   "form": "px = px[0]*x + px[1]*y + px[2]; py likewise; game x,y in Unreal units, pixels on the full-size image"
+  },
+  "starts": [
+   [
+    -7700,
+    8100
+   ],
+   [
+    7700,
+    -8100
+   ]
+  ],
+  "bases": [
+   [
+    8500,
+    -3200
+   ],
+   [
+    8400,
+    1000
+   ],
+   [
+    -7700,
+    8100
+   ],
+   [
+    -8500,
+    3200
+   ],
+   [
+    7700,
+    -8100
+   ],
+   [
+    4600,
+    -5100
+   ],
+   [
+    -8400,
+    -1000
+   ],
+   [
+    -4600,
+    5100
+   ],
+   [
+    2600,
+    -8600
+   ],
+   [
+    8100,
+    7800
+   ],
+   [
+    -3500,
+    -8700
+   ],
+   [
+    -8100,
+    -7800
+   ],
+   [
+    -2600,
+    8600
+   ],
+   [
+    3500,
+    8700
+   ]
+  ],
+  "symmetry": "point (180-degree turn)",
+  "symmetry_matches": "14/14 bases",
+  "fit_error_px": 6.9,
+  "fit_max_px": 14.5,
+  "n_spots": 14,
+  "note": "Fitted on the town-hall spots. The maps are point-symmetric, so a fit turned 180 degrees matches equally; that changes nothing on the heat maps because each page turns games so the named side starts top-left."
+ },
+ "Dune": {
+  "image": "map_dune.png",
+  "web": "map-dune.jpg",
+  "w": 1019,
+  "h": 1037,
+  "replay_map": "/Game/Skypirinha_Maps/Dune",
+  "transform": {
+   "px": [
+    -0.001984,
+    0.056186,
+    502.445423
+   ],
+   "py": [
+    -0.055815,
+    -0.001413,
+    512.536004
+   ],
+   "form": "px = px[0]*x + px[1]*y + px[2]; py likewise; game x,y in Unreal units, pixels on the full-size image"
+  },
+  "starts": [
+   [
+    -7400,
+    6400
+   ],
+   [
+    7400,
+    -6400
+   ]
+  ],
+  "bases": [
+   [
+    -4800,
+    4100
+   ],
+   [
+    -7400,
+    6400
+   ],
+   [
+    -7700,
+    900
+   ],
+   [
+    7400,
+    -6400
+   ],
+   [
+    4800,
+    -4100
+   ],
+   [
+    -8000,
+    -4100
+   ],
+   [
+    7700,
+    -900
+   ],
+   [
+    400,
+    6400
+   ],
+   [
+    -375,
+    -6425
+   ],
+   [
+    8000,
+    4100
+   ]
+  ],
+  "symmetry": "point (180-degree turn)",
+  "symmetry_matches": "10/10 bases",
+  "fit_error_px": 5.3,
+  "fit_max_px": 9.9,
+  "n_spots": 10,
+  "note": "Fitted on the town-hall spots. The maps are point-symmetric, so a fit turned 180 degrees matches equally; that changes nothing on the heat maps because each page turns games so the named side starts top-left."
+ },
+ "Canyon": {
+  "image": "map_canyon.png",
+  "web": "map-canyon.jpg",
+  "w": 1147,
+  "h": 1038,
+  "replay_map": "/Game/Skypirinha_Maps/Canyon",
+  "transform": {
+   "px": [
+    0.002898,
+    0.060517,
+    583.4
+   ],
+   "py": [
+    -0.061001,
+    0.002371,
+    537.0
+   ],
+   "form": "px = px[0]*x + px[1]*y + px[2]; py likewise; game x,y in Unreal units, pixels on the full-size image"
+  },
+  "starts": [
+   [
+    -4600,
+    -7100
+   ],
+   [
+    4600,
+    7100
+   ]
+  ],
+  "bases": [
+   [
+    -1200,
+    -7500
+   ],
+   [
+    1600,
+    2900
+   ],
+   [
+    -4600,
+    -7100
+   ],
+   [
+    -1600,
+    -2900
+   ],
+   [
+    4600,
+    7100
+   ],
+   [
+    1200,
+    7500
+   ],
+   [
+    -6000,
+    1300
+   ],
+   [
+    6000,
+    -1300
+   ],
+   [
+    4500,
+    -7800
+   ],
+   [
+    -4500,
+    7800
+   ]
+  ],
+  "symmetry": "point (180-degree turn)",
+  "symmetry_matches": "10/10 bases",
+  "fit_error_px": 3.5,
+  "fit_max_px": 5.5,
+  "n_spots": 10,
+  "note": "Fitted on the town-hall spots. The maps are point-symmetric, so a fit turned 180 degrees matches equally; that changes nothing on the heat maps because each page turns games so the named side starts top-left."
+ },
+ "Swamp Fever": {
+  "image": "map_swamp_fever.png",
+  "web": "map-swamp-fever.jpg",
+  "w": 1055,
+  "h": 1040,
+  "replay_map": "/Game/Skypirinha_Maps/Swamp_Fever",
+  "transform": {
+   "px": [
+    -0.000844,
+    0.061496,
+    523.8
+   ],
+   "py": [
+    -0.061442,
+    -0.000886,
+    510.9
+   ],
+   "form": "px = px[0]*x + px[1]*y + px[2]; py likewise; game x,y in Unreal units, pixels on the full-size image"
+  },
+  "starts": [
+   [
+    -6400,
+    -6000
+   ],
+   [
+    6400,
+    6000
+   ]
+  ],
+  "bases": [
+   [
+    6900,
+    2100
+   ],
+   [
+    2600,
+    6800
+   ],
+   [
+    -2600,
+    -6800
+   ],
+   [
+    6400,
+    6000
+   ],
+   [
+    -6900,
+    -2100
+   ],
+   [
+    -6400,
+    -6000
+   ],
+   [
+    7200,
+    -2600
+   ],
+   [
+    700,
+    -6700
+   ],
+   [
+    -7200,
+    2600
+   ],
+   [
+    -700,
+    6700
+   ]
+  ],
+  "symmetry": "point (180-degree turn)",
+  "symmetry_matches": "10/10 bases",
+  "fit_error_px": 5.5,
+  "fit_max_px": 10.4,
+  "n_spots": 10,
+  "note": "Fitted on the town-hall spots. The maps are point-symmetric, so a fit turned 180 degrees matches equally; that changes nothing on the heat maps because each page turns games so the named side starts top-left."
+ },
+ "Coastal Outpost": {
+  "image": "map_coastal_outpost_2.png",
+  "web": "map-coastal-outpost.jpg",
+  "w": 1038,
+  "h": 1035,
+  "replay_map": "/Game/Skypirinha_Maps/Coastal_Outpost_2",
+  "transform": {
+   "px": [
+    0.000293,
+    -0.051222,
+    517.954486
+   ],
+   "py": [
+    0.051285,
+    0.000373,
+    514.102906
+   ],
+   "form": "px = px[0]*x + px[1]*y + px[2]; py likewise; game x,y in Unreal units, pixels on the full-size image"
+  },
+  "starts": [
+   [
+    -7500,
+    7800
+   ],
+   [
+    7500,
+    -7800
+   ]
+  ],
+  "bases": [
+   [
+    -1023,
+    8597
+   ],
+   [
+    8100,
+    8600
+   ],
+   [
+    1000,
+    -8600
+   ],
+   [
+    -8400,
+    3900
+   ],
+   [
+    -8697,
+    -1806
+   ],
+   [
+    7500,
+    -7800
+   ],
+   [
+    8400,
+    -3900
+   ],
+   [
+    -7500,
+    7800
+   ],
+   [
+    -8100,
+    -8600
+   ],
+   [
+    8700,
+    1800
+   ]
+  ],
+  "symmetry": "point (180-degree turn)",
+  "symmetry_matches": "10/10 bases",
+  "fit_error_px": 2.0,
+  "fit_max_px": 3.1,
+  "n_spots": 10,
+  "note": "Fitted on the town-hall spots. The maps are point-symmetric, so a fit turned 180 degrees matches equally; that changes nothing on the heat maps because each page turns games so the named side starts top-left."
+ }
+}

@@ -1,0 +1,1451 @@
+{
+"Building_DeepNest_C": {
+"kind": "render",
+"pw": 576,
+"pic": "/static/game/map/deepnest.webp",
+"w": 574,
+"h": 343,
+"foot": 300
+},
+"Building_Dread_Sandbags_C": {
+"kind": "render",
+"pw": 265,
+"pic": "/static/game/map/dread-sandbags.webp",
+"w": 201,
+"h": 123,
+"foot": 190
+},
+"Building_Grell_CultivatorAttacker_C": {
+"kind": "render",
+"pw": 408,
+"pic": "/static/game/map/grell-cultivatorattacker.webp",
+"w": 408,
+"h": 236,
+"foot": 200
+},
+"Building_Grell_Cultivator_C": {
+"kind": "render",
+"pw": 408,
+"pic": "/static/game/map/grell-cultivator.webp",
+"w": 408,
+"h": 236,
+"foot": 200
+},
+"Building_Grell_Cultivator_HarvesterSpawn_C": {
+"kind": "render",
+"pw": 408,
+"pic": "/static/game/map/grell-cultivator-harvesterspawn.webp",
+"w": 408,
+"h": 236,
+"foot": 200
+},
+"Building_Grell_MP_NourishingPod_C": {
+"kind": "render",
+"pw": 316,
+"pic": "/static/game/map/grell-nourishingpod.webp",
+"w": 283,
+"h": 266,
+"foot": 280
+},
+"Building_Grell_Production_Adv_C": {
+"kind": "render",
+"pw": 497,
+"pic": "/static/game/map/grell-production-adv.webp",
+"w": 516,
+"h": 494,
+"foot": 480
+},
+"Building_Grell_Production_C": {
+"kind": "render",
+"pw": 571,
+"pic": "/static/game/map/grell-production.webp",
+"w": 430,
+"h": 329,
+"foot": 390
+},
+"Building_Grell_Production_Spc_C": {
+"kind": "render",
+"pw": 590,
+"pic": "/static/game/map/grell-production-spc.webp",
+"w": 561,
+"h": 625,
+"foot": 480
+},
+"Building_Grell_ResearchSpc_C": {
+"kind": "render",
+"pw": 473,
+"pic": "/static/game/map/grell-researchspc.webp",
+"w": 435,
+"h": 549,
+"foot": 280
+},
+"Building_Grell_Research_C": {
+"kind": "render",
+"pw": 302,
+"pic": "/static/game/map/grell-research.webp",
+"w": 303,
+"h": 458,
+"foot": 280
+},
+"Building_Grell_RootColony_Armed_C": {
+"kind": "render",
+"pw": 1117,
+"pic": "/static/game/map/grell-rootcolony-armed.webp",
+"w": 1135,
+"h": 376,
+"foot": 400
+},
+"Building_Grell_RootColony_C": {
+"kind": "render",
+"pw": 1080,
+"pic": "/static/game/map/grell-rootcolony.webp",
+"w": 1101,
+"h": 377,
+"foot": 400
+},
+"Building_Grell_SkrellingNest_C": {
+"kind": "render",
+"pw": 483,
+"pic": "/static/game/map/grell-skrellingnest.webp",
+"w": 477,
+"h": 677,
+"foot": 300
+},
+"Building_Grell_TreeOfLife_C": {
+"kind": "render",
+"pw": 427,
+"pic": "/static/game/map/grell-treeoflife.webp",
+"w": 535,
+"h": 570,
+"foot": 200
+},
+"Building_Grell_TunnelNetwork_C": {
+"hidden": true,
+"why": "not on the map: the game keeps it far below ground to hold units inside tunnels, and it has no model"
+},
+"Building_Hero_LightTurret_C": {
+"kind": "render",
+"pw": 253,
+"pic": "/static/game/map/hero-lightturret.webp",
+"w": 198,
+"h": 66,
+"foot": 100
+},
+"Building_Legion_Barracks_C": {
+"kind": "render",
+"pw": 541,
+"pic": "/static/game/map/legion-barracks.webp",
+"w": 532,
+"h": 260,
+"foot": 390
+},
+"Building_Legion_Beastiary_C": {
+"kind": "render",
+"pw": 692,
+"pic": "/static/game/map/legion-beastiary.webp",
+"w": 723,
+"h": 322,
+"foot": 490
+},
+"Building_Legion_Citadel_C": {
+"kind": "render",
+"pw": 732,
+"pic": "/static/game/map/legion-citadel.webp",
+"w": 859,
+"h": 470,
+"foot": 680
+},
+"Building_Legion_HeroBarracks_C": {
+"kind": "render",
+"pw": 524,
+"pic": "/static/game/map/legion-herobarracks.webp",
+"w": 460,
+"h": 212,
+"foot": 390
+},
+"Building_Legion_MP_SummoningObelisk_C": {
+"kind": "render",
+"pw": 280,
+"pic": "/static/game/map/legion-summoningobelisk.webp",
+"w": 226,
+"h": 550,
+"foot": 200
+},
+"Building_Legion_MP_TerrorTank_C": {
+"kind": "render",
+"pw": 600,
+"pic": "/static/game/map/legion-terrortank.webp",
+"w": 589,
+"h": 151,
+"foot": 600
+},
+"Building_Legion_Monolith_C": {
+"kind": "render",
+"pw": 460,
+"pic": "/static/game/map/legion-monolith.webp",
+"w": 458,
+"h": 633,
+"foot": 200
+},
+"Building_Legion_OT_Armed_C": {
+"kind": "render",
+"pw": 1093,
+"pic": "/static/game/map/legion-ot-armed.webp",
+"w": 1089,
+"h": 962,
+"foot": 700
+},
+"Building_Legion_OT_C": {
+"kind": "render",
+"pw": 1093,
+"pic": "/static/game/map/legion-ot.webp",
+"w": 1089,
+"h": 962,
+"foot": 700
+},
+"Building_Legion_Obelisk_Defensive_C": {
+"kind": "render",
+"pw": 280,
+"pic": "/static/game/map/legion-obelisk-defensive.webp",
+"w": 226,
+"h": 488,
+"foot": 280
+},
+"Building_Legion_Obelisk_Healing_C": {
+"kind": "render",
+"pw": 280,
+"pic": "/static/game/map/legion-obelisk-healing.webp",
+"w": 226,
+"h": 488,
+"foot": 280
+},
+"Building_Legion_Research1_C": {
+"kind": "render",
+"pw": 361,
+"pic": "/static/game/map/legion-research1.webp",
+"w": 356,
+"h": 342,
+"foot": 280
+},
+"Building_Legion_RitualSite_C": {
+"kind": "render",
+"pw": 773,
+"pic": "/static/game/map/legion-ritualsite.webp",
+"w": 678,
+"h": 313,
+"foot": 500
+},
+"Building_Legion_Stardock_C": {
+"kind": "render",
+"pw": 902,
+"pic": "/static/game/map/legion-stardock.webp",
+"w": 926,
+"h": 284,
+"foot": 500
+},
+"Building_Legion_Supply_C": {
+"kind": "render",
+"pw": 330,
+"pic": "/static/game/map/legion-supply.webp",
+"w": 335,
+"h": 268,
+"foot": 280
+},
+"Building_Legion_TerrorTower_C": {
+"kind": "render",
+"pw": 319,
+"pic": "/static/game/map/legion-terrortower.webp",
+"w": 337,
+"h": 721,
+"foot": 280
+},
+"Building_Merc_Arandi_C": {
+"kind": "render",
+"pw": 466,
+"pic": "/static/game/map/merc-arandi.webp",
+"w": 620,
+"h": 275,
+"foot": 420
+},
+"Building_Merc_ChakruA_C": {
+"kind": "render",
+"pw": 823,
+"pic": "/static/game/map/merc-chakrua.webp",
+"w": 739,
+"h": 449,
+"foot": 600
+},
+"Building_Merc_ChakruB_C": {
+"kind": "render",
+"pw": 737,
+"pic": "/static/game/map/merc-chakrub.webp",
+"w": 744,
+"h": 603,
+"foot": 600
+},
+"Building_Merc_Dread_C": {
+"kind": "render",
+"pw": 680,
+"pic": "/static/game/map/merc-dread.webp",
+"w": 675,
+"h": 343,
+"foot": 500
+},
+"Building_Merc_Endari_C": {
+"kind": "render",
+"pw": 618,
+"pic": "/static/game/map/merc-endari.webp",
+"w": 579,
+"h": 398,
+"foot": 420
+},
+"Building_Merc_Marran_C": {
+"kind": "render",
+"pw": 597,
+"pic": "/static/game/map/merc-marran.webp",
+"w": 532,
+"h": 237,
+"foot": 420
+},
+"Building_Merc_Valkaru_C": {
+"kind": "render",
+"pw": 621,
+"pic": "/static/game/map/merc-valkaru.webp",
+"w": 597,
+"h": 345,
+"foot": 500
+},
+"Building_PlatformTurret_C": {
+"kind": "render",
+"pw": 387,
+"pic": "/static/game/map/platformturret.webp",
+"w": 307,
+"h": 297,
+"foot": 280
+},
+"Building_Platform_C": {
+"kind": "render",
+"pw": 387,
+"pic": "/static/game/map/platform.webp",
+"w": 307,
+"h": 192,
+"foot": 280
+},
+"Building_Platform_Vision_C": {
+"kind": "render",
+"pw": 388,
+"pic": "/static/game/map/platform-vision.webp",
+"w": 348,
+"h": 515,
+"foot": 280
+},
+"Building_Prot_Airstrip_C": {
+"kind": "render",
+"pw": 528,
+"pic": "/static/game/map/prot-airstrip.webp",
+"w": 561,
+"h": 405,
+"foot": 500
+},
+"Building_Prot_ExtractorOperatingTower_Armed_C": {
+"kind": "render",
+"pw": 833,
+"pic": "/static/game/map/prot-extractoroperatingtower-armed.webp",
+"w": 934,
+"h": 854,
+"foot": 600
+},
+"Building_Prot_ExtractorOperatingTower_C": {
+"kind": "render",
+"pw": 833,
+"pic": "/static/game/map/prot-extractoroperatingtower.webp",
+"w": 934,
+"h": 445,
+"foot": 600
+},
+"Building_Prot_Factory_Adv_C": {
+"kind": "render",
+"pw": 738,
+"pic": "/static/game/map/prot-factory-adv.webp",
+"w": 697,
+"h": 341,
+"foot": 480
+},
+"Building_Prot_Factory_Barracks_C": {
+"kind": "render",
+"pw": 510,
+"pic": "/static/game/map/prot-factory-barracks.webp",
+"w": 477,
+"h": 406,
+"foot": 390
+},
+"Building_Prot_Factory_Med_C": {
+"kind": "render",
+"pw": 551,
+"pic": "/static/game/map/prot-factory-med.webp",
+"w": 532,
+"h": 247,
+"foot": 390
+},
+"Building_Prot_MP_Starport_C": {
+"kind": "render",
+"pw": 528,
+"pic": "/static/game/map/prot-starport.webp",
+"w": 567,
+"h": 518,
+"foot": 500
+},
+"Building_Prot_ResearchAdv_C": {
+"kind": "render",
+"pw": 424,
+"pic": "/static/game/map/prot-researchadv.webp",
+"w": 469,
+"h": 324,
+"foot": 390
+},
+"Building_Prot_Research_C": {
+"kind": "render",
+"pw": 443,
+"pic": "/static/game/map/prot-research.webp",
+"w": 467,
+"h": 361,
+"foot": 390
+},
+"Building_Prot_Strider_C": {
+"kind": "render",
+"pw": 964,
+"pic": "/static/game/map/prot-strider.webp",
+"w": 984,
+"h": 429,
+"foot": 500
+},
+"Building_Xol_MP_PowerBeam_C": {
+"kind": "render",
+"pw": 333,
+"pic": "/static/game/map/xol-powerbeam.webp",
+"w": 251,
+"h": 380,
+"foot": 280
+},
+"Building_Xol_MP_PowerCore_C": {
+"kind": "render",
+"pw": 259,
+"pic": "/static/game/map/xol-powercore.webp",
+"w": 190,
+"h": 184,
+"foot": 190
+},
+"Building_Xol_MP_Replicator_C": {
+"kind": "render",
+"pw": 562,
+"pic": "/static/game/map/xol-replicator.webp",
+"w": 413,
+"h": 52,
+"foot": 400
+},
+"Building_Xol_MP_RollerProducer_C": {
+"kind": "render",
+"pw": 527,
+"pic": "/static/game/map/xol-rollerproducer.webp",
+"w": 504,
+"h": 472,
+"foot": 390
+},
+"Building_Xol_MP_SpectronProducer_C": {
+"kind": "render",
+"pw": 491,
+"pic": "/static/game/map/xol-spectronproducer.webp",
+"w": 376,
+"h": 552,
+"foot": 390
+},
+"Building_Xol_MP_WorldEngine_C": {
+"kind": "render",
+"pw": 1262,
+"pic": "/static/game/map/xol-worldengine.webp",
+"w": 927,
+"h": 498,
+"foot": 900
+},
+"Building_Xol_MP_WorldEngine_Turret_C": {
+"kind": "render",
+"pw": 1262,
+"pic": "/static/game/map/xol-worldengine-turret.webp",
+"w": 927,
+"h": 498,
+"foot": 900
+},
+"Building_Xol_MP_WorldForge_C": {
+"kind": "render",
+"pw": 788,
+"pic": "/static/game/map/xol-worldforge.webp",
+"w": 578,
+"h": 290,
+"foot": 600
+},
+"Building_Xol_MP_XytherProducer_C": {
+"kind": "render",
+"pw": 532,
+"pic": "/static/game/map/xol-xytherproducer.webp",
+"w": 430,
+"h": 497,
+"foot": 390
+},
+"DreadnoughtHardpoint_C": {
+"hidden": true,
+"why": "gun or module of the Dreadnought, which has its own picture"
+},
+"Empire_DefensiveObelisk_Turret_C": {
+"hidden": true,
+"why": "attack point of the obelisk or monolith it stands on"
+},
+"Empire_Healing_Obelisk_Turret_C": {
+"hidden": true,
+"why": "attack point of the obelisk or monolith it stands on"
+},
+"Empire_MonolithTurret_C": {
+"hidden": true,
+"why": "attack point of the obelisk or monolith it stands on"
+},
+"GrellVineAttacker_C": {
+"hidden": true,
+"why": "attack point of the Cultivator it stands on"
+},
+"GrellVineAttacker_RootColony_C": {
+"hidden": true,
+"why": "gun of the control tower it stands on"
+},
+"Legion_DreadnaughtPlatform1X_C": {
+"hidden": true,
+"why": "gun or module of the Dreadnought, which has its own picture"
+},
+"Legion_DreadnaughtShieldGenerator_C": {
+"hidden": true,
+"why": "gun or module of the Dreadnought, which has its own picture"
+},
+"Legion_DreadnaughtTurretAA_2_C": {
+"hidden": true,
+"why": "gun or module of the Dreadnought, which has its own picture"
+},
+"Legion_Dreadnaught_BombBay2_C": {
+"hidden": true,
+"why": "gun or module of the Dreadnought, which has its own picture"
+},
+"Legion_Dreadnought_CommandModule_C": {
+"hidden": true,
+"why": "gun or module of the Dreadnought, which has its own picture"
+},
+"Legion_OT_Turret_C": {
+"hidden": true,
+"why": "gun of the control tower it stands on"
+},
+"Legion_TerrorFlameTurret_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"Legion_TerrorTankGatlingGun_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"Legion_TerrorTankPlatform1X_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"Legion_TerrorTankShieldGenerator_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"Legion_TerrorTank_GunEnhancer_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"OperatingTowerTurret_C": {
+"hidden": true,
+"why": "gun of the control tower it stands on"
+},
+"PlatformTurret_C": {
+"hidden": true,
+"why": "gun of the Supply Platform it stands on"
+},
+"ScrapCrystalHighYield_C": {
+"kind": "render",
+"pw": 356,
+"pic": "/static/game/map/scrapcrystalhighyield.webp",
+"w": 350,
+"h": 89,
+"foot": 200
+},
+"TerrorTankLeftBack_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"TerrorTankLeftFront_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"TerrorTankRightBack_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"TerrorTankRightFront_C": {
+"hidden": true,
+"why": "gun or track of the Terror Tank, which has its own picture"
+},
+"Troop_Arandi_Amplifier_C": {
+"kind": "render",
+"pw": 128,
+"pic": "/static/game/map/arandi-amplifier.webp",
+"w": 127,
+"h": 215,
+"r": 90
+},
+"Troop_Arandi_Ball_C": {
+"pic": "/static/game/cutouts/chronowarper.webp",
+"kind": "cutout",
+"w": 207,
+"h": 138,
+"r": 110
+},
+"Troop_Arandi_MP_Judgement_C": {
+"pic": "/static/game/cutouts/judgement.webp",
+"kind": "cutout",
+"w": 246,
+"h": 296,
+"r": 140
+},
+"Troop_Arandi_Mothership_C": {
+"kind": "render",
+"pw": 466,
+"pic": "/static/game/map/arandi-mothership.webp",
+"w": 620,
+"h": 293,
+"r": 200
+},
+"Troop_Arandi_PhoenixGuard_C": {
+"pic": "/static/game/cutouts/phoenix-guard.webp",
+"kind": "cutout",
+"w": 162,
+"h": 230,
+"r": 100
+},
+"Troop_Arandi_Prison_C": {
+"pic": "/static/game/cutouts/asterion.webp",
+"kind": "cutout",
+"w": 312,
+"h": 260,
+"r": 160
+},
+"Troop_BulkySpiderling_C": {
+"kind": "render",
+"pw": 139,
+"pic": "/static/game/map/bulkyspiderling.webp",
+"w": 149,
+"h": 111,
+"r": 60
+},
+"Troop_DreadHover_C": {
+"pic": "/static/game/cutouts/hovercraft.webp",
+"kind": "cutout",
+"w": 326,
+"h": 164,
+"r": 140
+},
+"Troop_DreadSniper_C": {
+"pic": "/static/game/cutouts/deadeye.webp",
+"kind": "cutout",
+"w": 160,
+"h": 218,
+"r": 90
+},
+"Troop_Dread_Demo_C": {
+"pic": "/static/game/cutouts/raider.webp",
+"kind": "cutout",
+"w": 107,
+"h": 161,
+"r": 80
+},
+"Troop_Dread_Flamer_C": {
+"pic": "/static/game/cutouts/flamer.webp",
+"kind": "cutout",
+"w": 354,
+"h": 165,
+"r": 144
+},
+"Troop_Dread_Rover_C": {
+"pic": "/static/game/cutouts/rover.webp",
+"kind": "cutout",
+"w": 240,
+"h": 240,
+"r": 120
+},
+"Troop_Empire_EmperorProjection_C": {
+"kind": "render",
+"pw": 387,
+"pic": "/static/game/map/empire-emperorprojection.webp",
+"w": 437,
+"h": 624,
+"r": 140
+},
+"Troop_Empire_Fanatic_C": {
+"pic": "/static/game/cutouts/dark-disciple.webp",
+"kind": "cutout",
+"w": 241,
+"h": 228,
+"r": 99
+},
+"Troop_Empire_Galavax_C": {
+"pic": "/static/game/cutouts/hero-galavax.webp",
+"kind": "cutout",
+"w": 275,
+"h": 264,
+"r": 100
+},
+"Troop_Empire_Inquisitress_C": {
+"pic": "/static/game/cutouts/hero-inquisitress.webp",
+"kind": "cutout",
+"w": 200,
+"h": 274,
+"r": 100
+},
+"Troop_Empire_Kraegar_C": {
+"pic": "/static/game/cutouts/hero-kraegar.webp",
+"kind": "cutout",
+"w": 427,
+"h": 237,
+"r": 100
+},
+"Troop_Empire_Mammoth_C": {
+"pic": "/static/game/cutouts/mammoth.webp",
+"kind": "cutout",
+"w": 748,
+"h": 515,
+"r": 245
+},
+"Troop_Empire_Rhino_C": {
+"pic": "/static/game/cutouts/rhino.webp",
+"kind": "cutout",
+"w": 394,
+"h": 180,
+"r": 111
+},
+"Troop_Empire_Sabretooth_C": {
+"pic": "/static/game/cutouts/hero-krag-vorn.webp",
+"kind": "cutout",
+"w": 305,
+"h": 178,
+"r": 100
+},
+"Troop_Empire_Steelsworn_C": {
+"pic": "/static/game/cutouts/steelsworn.webp",
+"kind": "cutout",
+"w": 203,
+"h": 199,
+"r": 104
+},
+"Troop_Empire_ThrallTotem_C": {
+"kind": "render",
+"pw": 121,
+"pic": "/static/game/map/empire-thralltotem.webp",
+"w": 137,
+"h": 262,
+"r": 30
+},
+"Troop_Empire_Thrall_C": {
+"pic": "/static/game/cutouts/thrall.webp",
+"kind": "cutout",
+"w": 96,
+"h": 162,
+"r": 71
+},
+"Troop_Endari_Devourer_C": {
+"pic": "/static/game/cutouts/devourer.webp",
+"kind": "cutout",
+"w": 850,
+"h": 596,
+"r": 200
+},
+"Troop_Endari_Drake_C": {
+"pic": "/static/game/cutouts/wyrm.webp",
+"kind": "cutout",
+"w": 730,
+"h": 443,
+"r": 134
+},
+"Troop_Endari_Needler_C": {
+"pic": "/static/game/cutouts/needler.webp",
+"kind": "cutout",
+"w": 320,
+"h": 190,
+"r": 100
+},
+"Troop_Endari_Shade_C": {
+"pic": "/static/game/cutouts/shade.webp",
+"kind": "cutout",
+"w": 179,
+"h": 244,
+"r": 94
+},
+"Troop_Endari_ShadowLeech_C": {
+"pic": "/static/game/cutouts/shadow-leech.webp",
+"kind": "cutout",
+"w": 322,
+"h": 154,
+"r": 90
+},
+"Troop_Endari_Tavern_C": {
+"kind": "render",
+"pw": 860,
+"pic": "/static/game/map/endari-tavern.webp",
+"w": 992,
+"h": 631,
+"r": 200
+},
+"Troop_GrellBehemoth_C": {
+"pic": "/static/game/cutouts/behemoth.webp",
+"kind": "cutout",
+"w": 601,
+"h": 193,
+"r": 196
+},
+"Troop_GrellHarbinger_C": {
+"pic": "/static/game/cutouts/harbinger.webp",
+"kind": "cutout",
+"w": 267,
+"h": 229,
+"r": 127
+},
+"Troop_GrellLasher_C": {
+"pic": "/static/game/cutouts/lasher.webp",
+"kind": "cutout",
+"w": 209,
+"h": 131,
+"r": 78
+},
+"Troop_GrellReaver_C": {
+"pic": "/static/game/cutouts/reaver.webp",
+"kind": "cutout",
+"w": 452,
+"h": 302,
+"r": 194
+},
+"Troop_GrellSkrelling_C": {
+"pic": "/static/game/cutouts/skrell.webp",
+"kind": "cutout",
+"w": 115,
+"h": 47,
+"r": 68
+},
+"Troop_GrellThresher_C": {
+"pic": "/static/game/cutouts/thresher.webp",
+"kind": "cutout",
+"w": 439,
+"h": 312,
+"r": 220
+},
+"Troop_GrellWeaver_C": {
+"pic": "/static/game/cutouts/weaver.webp",
+"kind": "cutout",
+"w": 230,
+"h": 131,
+"r": 139
+},
+"Troop_Grell_BroodGuard_C": {
+"pic": "/static/game/cutouts/keeper.webp",
+"kind": "cutout",
+"w": 232,
+"h": 173,
+"r": 106
+},
+"Troop_Grell_Extractor_C": {
+"kind": "render",
+"pw": 316,
+"pic": "/static/game/map/grell-extractor.webp",
+"w": 353,
+"h": 766,
+"r": 60
+},
+"Troop_Grell_Harvester_C": {
+"pic": "/static/game/cutouts/gatherer.webp",
+"kind": "cutout",
+"w": 187,
+"h": 117,
+"r": 75
+},
+"Troop_Grell_MP_Mandragora_C": {
+"pic": "/static/game/cutouts/mandragora.webp",
+"kind": "cutout",
+"w": 281,
+"h": 163,
+"r": 121
+},
+"Troop_Grell_Seedling_C": {
+"pic": "/static/game/cutouts/seedling.webp",
+"kind": "cutout",
+"w": 155,
+"h": 59,
+"r": 70
+},
+"Troop_Grell_Stinger_C": {
+"pic": "/static/game/cutouts/stinger.webp",
+"kind": "cutout",
+"w": 128,
+"h": 105,
+"r": 60
+},
+"Troop_Hero_MP_XolHero_C": {
+"pic": "/static/game/cutouts/hero-anrubic.webp",
+"kind": "cutout",
+"w": 196,
+"h": 321,
+"r": 100
+},
+"Troop_KingdomCrabSmall_C": {
+"kind": "render",
+"pw": 184,
+"pic": "/static/game/map/kingdomcrabsmall.webp",
+"w": 169,
+"h": 110,
+"r": 55
+},
+"Troop_KingdomCultist_C": {
+"pic": "/static/game/map/kingdomcultist.webp",
+"kind": "cutout",
+"w": 125,
+"h": 211,
+"r": 80
+},
+"Troop_Kingdom_CannibalShrimp_C": {
+"pic": "/static/game/cutouts/hat-un.webp",
+"kind": "cutout",
+"w": 440,
+"h": 303,
+"r": 186
+},
+"Troop_Kingdom_Crab_C": {
+"pic": "/static/game/cutouts/clakjaw.webp",
+"kind": "cutout",
+"w": 282,
+"h": 183,
+"r": 125
+},
+"Troop_Kingdom_Rageborn_C": {
+"pic": "/static/game/cutouts/saq-chi.webp",
+"kind": "cutout",
+"w": 225,
+"h": 290,
+"r": 110
+},
+"Troop_Kingdom_Warrior_C": {
+"pic": "/static/game/cutouts/chas-ki.webp",
+"kind": "cutout",
+"w": 170,
+"h": 206,
+"r": 75
+},
+"Troop_Leg_Dreadnaught_C": {
+"pic": "/static/game/cutouts/dreadnought.webp",
+"kind": "cutout",
+"w": 957,
+"h": 250,
+"r": 420
+},
+"Troop_Leg_Extractor_C": {
+"kind": "render",
+"pw": 198,
+"pic": "/static/game/map/leg-extractor.webp",
+"w": 219,
+"h": 445,
+"r": 60
+},
+"Troop_Leg_TerrorTank_C": {
+"pic": "/static/game/cutouts/terror-tank.webp",
+"kind": "cutout",
+"w": 801,
+"h": 363,
+"r": 330
+},
+"Troop_Legion_Harvester_C": {
+"pic": "/static/game/cutouts/legion-labourer.webp",
+"kind": "cutout",
+"w": 136,
+"h": 239,
+"r": 50
+},
+"Troop_Legion_MP_StormBringer_C": {
+"pic": "/static/game/cutouts/storm-bringer.webp",
+"kind": "cutout",
+"w": 289,
+"h": 232,
+"r": 99
+},
+"Troop_MPHero_Aster_C": {
+"pic": "/static/game/cutouts/hero-prefect-aster.webp",
+"kind": "cutout",
+"w": 121,
+"h": 224,
+"r": 100
+},
+"Troop_MPHero_Dread_C": {
+"pic": "/static/game/cutouts/hero-yearl.webp",
+"kind": "cutout",
+"w": 164,
+"h": 220,
+"r": 100
+},
+"Troop_MPHero_Endari_C": {
+"pic": "/static/game/cutouts/hero-umbra.webp",
+"kind": "cutout",
+"w": 212,
+"h": 284,
+"r": 100
+},
+"Troop_MPHero_Hel_C": {
+"pic": "/static/game/cutouts/hero-hel.webp",
+"kind": "cutout",
+"w": 237,
+"h": 271,
+"r": 100
+},
+"Troop_MPHero_Iolin_C": {
+"pic": "/static/game/cutouts/hero-i-olin.webp",
+"kind": "cutout",
+"w": 200,
+"h": 240,
+"r": 100
+},
+"Troop_MPHero_Mera_C": {
+"pic": "/static/game/cutouts/hero-mera.webp",
+"kind": "cutout",
+"w": 334,
+"h": 245,
+"r": 100
+},
+"Troop_MPHero_Mondar_C": {
+"kind": "render",
+"pw": 213,
+"pic": "/static/game/map/mphero-mondar.webp",
+"w": 238,
+"h": 297,
+"r": 100
+},
+"Troop_MPHero_Tech_C": {
+"pic": "/static/game/cutouts/hero-marv.webp",
+"kind": "cutout",
+"w": 230,
+"h": 213,
+"r": 100
+},
+"Troop_MPHero_Torq_C": {
+"kind": "render",
+"pw": 233,
+"pic": "/static/game/map/mphero-torq.webp",
+"w": 250,
+"h": 321,
+"r": 100
+},
+"Troop_MPHero_Vynthra_C": {
+"pic": "/static/game/cutouts/hero-vynthra.webp",
+"kind": "cutout",
+"w": 273,
+"h": 273,
+"r": 100
+},
+"Troop_MP_Boomer_C": {
+"kind": "render",
+"pw": 221,
+"pic": "/static/game/map/mp-boomer.webp",
+"w": 181,
+"h": 142,
+"r": 60
+},
+"Troop_MP_ChakruHero_C": {
+"pic": "/static/game/cutouts/hero-loi-kru.webp",
+"kind": "cutout",
+"w": 333,
+"h": 314,
+"r": 100
+},
+"Troop_MarranHoverTank_C": {
+"pic": "/static/game/cutouts/pulse-skimmer.webp",
+"kind": "cutout",
+"w": 232,
+"h": 99,
+"r": 100
+},
+"Troop_Marran_Badger_C": {
+"pic": "/static/game/cutouts/badger.webp",
+"kind": "cutout",
+"w": 283,
+"h": 160,
+"r": 130
+},
+"Troop_Marran_Halo_C": {
+"pic": "/static/game/cutouts/halo-tank.webp",
+"kind": "cutout",
+"w": 342,
+"h": 199,
+"r": 140
+},
+"Troop_Marran_MP_HeavyTrooper_C": {
+"kind": "render",
+"pw": 205,
+"pic": "/static/game/map/marran-heavytrooper.webp",
+"w": 242,
+"h": 269,
+"r": 104
+},
+"Troop_Marran_Mothership_C": {
+"kind": "render",
+"pw": 547,
+"pic": "/static/game/map/marran-mothership.webp",
+"w": 532,
+"h": 237,
+"r": 140
+},
+"Troop_Marran_Sharpshooter_C": {
+"pic": "/static/game/cutouts/sharpshooter.webp",
+"kind": "cutout",
+"w": 134,
+"h": 202,
+"r": 80
+},
+"Troop_Prot_Bastion_C": {
+"pic": "/static/game/cutouts/bastion.webp",
+"kind": "cutout",
+"w": 160,
+"h": 201,
+"r": 109
+},
+"Troop_Prot_BuilderDrone_C": {
+"pic": "/static/game/map/prot-builderdrone.webp",
+"kind": "cutout",
+"w": 83,
+"h": 98,
+"r": 40
+},
+"Troop_Prot_Commando_C": {
+"pic": "/static/game/cutouts/commando.webp",
+"kind": "cutout",
+"w": 100,
+"h": 184,
+"r": 85
+},
+"Troop_Prot_Disruptor_C": {
+"pic": "/static/game/cutouts/cyclops.webp",
+"kind": "cutout",
+"w": 303,
+"h": 166,
+"r": 145
+},
+"Troop_Prot_Extractor_C": {
+"kind": "render",
+"pw": 230,
+"pic": "/static/game/map/prot-extractor.webp",
+"w": 210,
+"h": 223,
+"r": 60
+},
+"Troop_Prot_Griffin_C": {
+"pic": "/static/game/cutouts/griffin.webp",
+"kind": "cutout",
+"w": 545,
+"h": 198,
+"r": 144
+},
+"Troop_Prot_Harvester_C": {
+"pic": "/static/game/cutouts/prospector.webp",
+"kind": "cutout",
+"w": 486,
+"h": 228,
+"r": 90
+},
+"Troop_Prot_Hellfire_C": {
+"pic": "/static/game/cutouts/hellfire.webp",
+"kind": "cutout",
+"w": 314,
+"h": 185,
+"r": 129
+},
+"Troop_Prot_Ironwing_C": {
+"pic": "/static/game/cutouts/ironwing.webp",
+"kind": "cutout",
+"w": 376,
+"h": 111,
+"r": 140
+},
+"Troop_Prot_Juggernaut_C": {
+"pic": "/static/game/cutouts/juggernaut.webp",
+"kind": "cutout",
+"w": 582,
+"h": 205,
+"r": 203
+},
+"Troop_Prot_MP_Hauler_C": {
+"pic": "/static/game/cutouts/hauler.webp",
+"kind": "cutout",
+"w": 650,
+"h": 153,
+"r": 180
+},
+"Troop_Prot_MP_HeavyRail_C": {
+"pic": "/static/game/cutouts/sentinel.webp",
+"kind": "cutout",
+"w": 169,
+"h": 197,
+"r": 86
+},
+"Troop_Prot_MP_PredatorMine_Immobile_C": {
+"kind": "render",
+"pw": 77,
+"pic": "/static/game/map/prot-predatormine-immobile.webp",
+"w": 77,
+"h": 59
+},
+"Troop_Prot_Predator_C": {
+"pic": "/static/game/cutouts/predator.webp",
+"kind": "cutout",
+"w": 286,
+"h": 114,
+"r": 110
+},
+"Troop_Prot_RepairDrone_C": {
+"pic": "/static/game/map/prot-repairdrone.webp",
+"kind": "cutout",
+"w": 83,
+"h": 98,
+"r": 40
+},
+"Troop_Prot_Strider_C": {
+"pic": "/static/game/cutouts/strider.webp",
+"kind": "cutout",
+"w": 984,
+"h": 429,
+"r": 490
+},
+"Troop_Prot_Titan_C": {
+"pic": "/static/game/cutouts/titan.webp",
+"kind": "cutout",
+"w": 456,
+"h": 326,
+"r": 132
+},
+"Troop_ScoutingDrone_C": {
+"kind": "render",
+"pw": 135,
+"pic": "/static/game/map/scoutingdrone.webp",
+"w": 122,
+"h": 112,
+"r": 60
+},
+"Troop_ScoutingDrone_Legion_C": {
+"kind": "render",
+"pw": 154,
+"pic": "/static/game/map/scoutingdrone-legion.webp",
+"w": 178,
+"h": 52,
+"r": 60
+},
+"Troop_Turret_ArtemisHealing_C": {
+"hidden": true,
+"why": "invisible heal beam carried by the Griffin, which has its own picture"
+},
+"Troop_Valk_Flamewalker_C": {
+"pic": "/static/game/cutouts/flame-walker.webp",
+"kind": "cutout",
+"w": 345,
+"h": 346,
+"r": 166
+},
+"Troop_Valk_Grabber_C": {
+"pic": "/static/game/cutouts/tow-bot.webp",
+"kind": "cutout",
+"w": 264,
+"h": 259,
+"r": 170
+},
+"Troop_Valk_Hound_C": {
+"pic": "/static/game/cutouts/hound.webp",
+"kind": "cutout",
+"w": 281,
+"h": 157,
+"r": 100
+},
+"Troop_Valk_ShockTrooper_C": {
+"pic": "/static/game/cutouts/shock-trooper.webp",
+"kind": "cutout",
+"w": 193,
+"h": 189,
+"r": 105
+},
+"Troop_Valkaru_Beast_C": {
+"pic": "/static/game/map/valkaru-beast.webp",
+"kind": "cutout",
+"w": 405,
+"h": 506,
+"r": 210
+},
+"Troop_Valkaru_MP_Cannoneer_C": {
+"kind": "render",
+"pw": 331,
+"pic": "/static/game/map/valkaru-cannoneer.webp",
+"w": 531,
+"h": 305,
+"r": 220
+},
+"Troop_WeaponX_C": {
+"kind": "render",
+"pw": 512,
+"pic": "/static/game/map/weaponx.webp",
+"w": 500,
+"h": 507,
+"r": 100
+},
+"Troop_Xol_Aegis_C": {
+"pic": "/static/game/cutouts/aegis.webp",
+"kind": "cutout",
+"w": 575,
+"h": 602,
+"r": 320
+},
+"Troop_Xol_Catalyst_C": {
+"pic": "/static/game/cutouts/cataclyst.webp",
+"kind": "cutout",
+"w": 1105,
+"h": 233,
+"r": 500
+},
+"Troop_Xol_Defiant_C": {
+"pic": "/static/game/cutouts/defiant.webp",
+"kind": "cutout",
+"w": 252,
+"h": 369,
+"r": 150
+},
+"Troop_Xol_Echo_C": {
+"pic": "/static/game/map/xol-echo.webp",
+"kind": "cutout",
+"w": 187,
+"h": 151,
+"r": 100
+},
+"Troop_Xol_Eradicator_C": {
+"pic": "/static/game/cutouts/eradicator.webp",
+"kind": "cutout",
+"w": 1031,
+"h": 363,
+"r": 275
+},
+"Troop_Xol_Extractor_C": {
+"kind": "render",
+"pw": 133,
+"pic": "/static/game/map/xol-extractor.webp",
+"w": 149,
+"h": 232,
+"r": 60
+},
+"Troop_Xol_Harvester_C": {
+"pic": "/static/game/cutouts/xol-harvester.webp",
+"kind": "cutout",
+"w": 362,
+"h": 186,
+"r": 115
+},
+"Troop_Xol_Havoc_C": {
+"pic": "/static/game/cutouts/havoc.webp",
+"kind": "cutout",
+"w": 414,
+"h": 414,
+"r": 120
+},
+"Troop_Xol_MP_OrbitalLaser_C": {
+"pic": "/static/game/map/xol-orbitallaser.webp",
+"kind": "icon",
+"w": 200,
+"h": 2000,
+"r": 100
+},
+"Troop_Xol_Ripple_C": {
+"pic": "/static/game/map/xol-ripple.webp",
+"kind": "cutout",
+"w": 439,
+"h": 378,
+"r": 160
+},
+"Troop_Xol_Rumbler_C": {
+"pic": "/static/game/cutouts/roller.webp",
+"kind": "cutout",
+"w": 193,
+"h": 126,
+"r": 68
+},
+"Troop_Xol_ScoutingDrone_C": {
+"kind": "render",
+"pw": 101,
+"pic": "/static/game/map/xol-scoutingdrone.webp",
+"w": 100,
+"h": 100,
+"r": 80
+},
+"Troop_Xol_Spectron_C": {
+"pic": "/static/game/cutouts/spectron.webp",
+"kind": "cutout",
+"w": 167,
+"h": 326,
+"r": 110
+},
+"Troop_Xol_Synapse_C": {
+"pic": "/static/game/cutouts/synapse.webp",
+"kind": "cutout",
+"w": 501,
+"h": 506,
+"r": 145
+},
+"Troop_Xol_TimeBender_C": {
+"pic": "/static/game/cutouts/paradox.webp",
+"kind": "cutout",
+"w": 545,
+"h": 677,
+"r": 220
+},
+"Troop_Xol_Xyther_C": {
+"pic": "/static/game/cutouts/xyther.webp",
+"kind": "cutout",
+"w": 210,
+"h": 226,
+"r": 115
+},
+"Turret_Legion_MP_GattlingGun_C": {
+"hidden": true,
+"why": "gun or module of the Dreadnought, which has its own picture"
+},
+"Turret_Xol_MP_PowerBeam_C": {
+"hidden": true,
+"why": "gun of the Resonator it stands on"
+},
+"Versus_Troop_GrellSpiderling_C": {
+"kind": "render",
+"pw": 104,
+"pic": "/static/game/map/grellspiderling.webp",
+"w": 112,
+"h": 83,
+"r": 50
+},
+"WO_DreadHeroMine_C": {
+"kind": "render",
+"pw": 46,
+"pic": "/static/game/map/dreadheromine.webp",
+"w": 46,
+"h": 36
+},
+"WO_DreadMine_C": {
+"kind": "render",
+"pw": 46,
+"pic": "/static/game/map/dreadmine.webp",
+"w": 46,
+"h": 36
+},
+"Xol_OT_Turret_C": {
+"hidden": true,
+"why": "gun of the control tower it stands on"
+}
+}

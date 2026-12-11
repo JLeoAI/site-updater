@@ -1,0 +1,207 @@
+{
+ "textures": [
+  {
+   "path": "/static/game/theatre/sky-aurora.webp",
+   "w": 2048,
+   "h": 2048,
+   "kb": 109,
+   "sideSeam": 2.2
+  },
+  {
+   "path": "/static/game/theatre/sky-blue-aurora.webp",
+   "w": 2048,
+   "h": 2048,
+   "kb": 118,
+   "sideSeam": 3.9
+  },
+  {
+   "path": "/static/game/theatre/sky-desert-dusk.webp",
+   "w": 2048,
+   "h": 2048,
+   "kb": 34,
+   "sideSeam": 1.7
+  },
+  {
+   "path": "/static/game/theatre/sky-galaxy.webp",
+   "w": 1600,
+   "h": 1600,
+   "kb": 203,
+   "sideSeam": 46.2
+  },
+  {
+   "path": "/static/game/theatre/planet-ocean.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 53,
+   "sideSeam": 4.8
+  },
+  {
+   "path": "/static/game/theatre/planet-rust.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 72,
+   "sideSeam": 7.3
+  },
+  {
+   "path": "/static/game/theatre/planet-violet.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 98,
+   "sideSeam": 5.3
+  },
+  {
+   "path": "/static/game/theatre/planet-jade.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 105,
+   "sideSeam": 9.0
+  },
+  {
+   "path": "/static/game/theatre/ground-violet-moss.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 121,
+   "sideSeam": 5.6
+  },
+  {
+   "path": "/static/game/theatre/ground-mars.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 147,
+   "sideSeam": 6.9
+  },
+  {
+   "path": "/static/game/theatre/ground-gravel-sand.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 207,
+   "sideSeam": 10.0
+  },
+  {
+   "path": "/static/game/theatre/ground-dunes-grey.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 36,
+   "sideSeam": 1.6
+  },
+  {
+   "path": "/static/game/theatre/ground-grell-creep.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 158,
+   "sideSeam": 12.4
+  },
+  {
+   "path": "/static/game/theatre/rock-canyon.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 141,
+   "sideSeam": 8.1
+  },
+  {
+   "path": "/static/game/theatre/rock-dark-cliff.webp",
+   "w": 1024,
+   "h": 1024,
+   "kb": 239,
+   "sideSeam": 7.4
+  }
+ ],
+ "models": [
+  {
+   "name": "grell-harbinger",
+   "tris0": 15736,
+   "tris": 4000,
+   "size_m": [
+    6.67,
+    5.62,
+    5.7
+   ],
+   "kb": 158,
+   "path": "/static/game/theatre/grell-harbinger.glb"
+  },
+  {
+   "name": "grell-thresher",
+   "tris0": 8446,
+   "tris": 4000,
+   "size_m": [
+    7.09,
+    8.28,
+    6.51
+   ],
+   "kb": 154,
+   "path": "/static/game/theatre/grell-thresher.glb"
+  },
+  {
+   "name": "legion-dark-disciple",
+   "tris0": 5250,
+   "tris": 4000,
+   "size_m": [
+    1.31,
+    1.6,
+    2.16
+   ],
+   "kb": 159,
+   "path": "/static/game/theatre/legion-dark-disciple.glb"
+  },
+  {
+   "name": "legion-rhino",
+   "tris0": 14636,
+   "tris": 3999,
+   "size_m": [
+    6.82,
+    16.39,
+    9.75
+   ],
+   "kb": 238,
+   "path": "/static/game/theatre/legion-rhino.glb"
+  },
+  {
+   "name": "protectorate-commando",
+   "tris0": 9069,
+   "tris": 4000,
+   "size_m": [
+    0.95,
+    0.65,
+    1.8
+   ],
+   "kb": 189,
+   "path": "/static/game/theatre/protectorate-commando.glb"
+  },
+  {
+   "name": "protectorate-bastion",
+   "tris0": 11288,
+   "tris": 4000,
+   "size_m": [
+    0.93,
+    1.56,
+    2.0
+   ],
+   "kb": 188,
+   "path": "/static/game/theatre/protectorate-bastion.glb"
+  },
+  {
+   "name": "xol-spectron",
+   "tris0": 8535,
+   "tris": 3999,
+   "size_m": [
+    1.39,
+    1.49,
+    2.74
+   ],
+   "kb": 150,
+   "path": "/static/game/theatre/xol-spectron.glb"
+  },
+  {
+   "name": "xol-xyther",
+   "tris0": 14394,
+   "tris": 3998,
+   "size_m": [
+    2.9,
+    2.77,
+    3.14
+   ],
+   "kb": 182,
+   "path": "/static/game/theatre/xol-xyther.glb"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# Minimal Linux Python dependencies for arrivalofthereplays.com cloud updater (Python 3.12+)
+# Every other script (build_site.py, build_data.py, build_profiles.py, build_h2h.py,
+# build_replay_facets.py, build_trends.py, build_updates.py, build_builds.py, build_maps.py,
+# build_cams.py, build_towers.py, build_coop_boards.py, build_seo.py, collect.py,
+# replays/*.py, stats_api/sync.py, stats_api/client.py, stats_api/assert_clean.py, scan.py)
+# uses Python stdlib only.
+
+duckdb>=1.1.0,<2.0.0     # stats_api/db.py, build_mercs, build_2v2, build_galactic_map, build_patch_impact, build_coop_data
+Pillow>=10.4.0,<12.0.0   # build_og_cards.py, build_stage.py
+numpy>=2.0.0,<3.0.0      # match_casts.py (--offline cast matching)

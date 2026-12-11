@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Super Zero Bros. — Speedrun Leaderboard</title>
+<style>
+  :root {
+    --bg: #070b12;
+    --card: rgba(11, 18, 30, 0.92);
+    --line: rgba(56, 189, 248, 0.28);
+    --cyan: #38bdf8;
+    --gold: #fbbf24;
+    --green: #4ade80;
+    --red: #f87171;
+    --text: #eef6ff;
+    --muted: #8ea4c2;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: var(--bg); color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+  .wrap {
+    display: flex; flex-direction: column; height: 100vh;
+    padding: 14px 18px 12px;
+    background: radial-gradient(circle at 50% 0%, rgba(56,189,248,0.14), transparent 60%), var(--bg);
+  }
+  .top {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+    gap: 8px 12px; padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .title { font-weight: 800; font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cyan); }
+  .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tab {
+    border: 1px solid rgba(148,163,184,0.28); background: rgba(15,23,42,0.7);
+    color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+    padding: 5px 10px; border-radius: 6px; cursor: pointer; text-transform: uppercase; white-space: nowrap;
+  }
+  .tab.on { border-color: var(--cyan); color: #fff; background: rgba(56,189,248,0.22); }
+  .runbar {
+    display: none; margin-top: 10px; padding: 10px 12px; border-radius: 8px;
+    background: linear-gradient(90deg, rgba(56,189,248,0.16), rgba(251,191,36,0.12));
+    border: 1px solid rgba(56,189,248,0.45);
+    align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+  .runbar.show { display: flex; }
+  .rtime { font-family: Consolas, monospace; font-size: 22px; font-weight: 800; color: var(--gold); }
+  .rsplits { font-family: Consolas, monospace; font-size: 11px; color: var(--muted); }
+  .form { display: flex; gap: 6px; align-items: center; }
+  input.name {
+    width: 148px; padding: 6px 9px; border-radius: 6px;
+    border: 1px solid rgba(56,189,248,0.45); background: rgba(7,11,18,0.9);
+    color: #fff; font-size: 13px; font-weight: 600; outline: none;
+  }
+  input.name:focus { border-color: var(--gold); }
+  button.go {
+    padding: 6px 13px; border-radius: 6px; border: 0;
+    background: var(--cyan); color: #04101c; font-weight: 800;
+    font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer;
+  }
+  button.go:disabled { opacity: 0.5; cursor: default; }
+  .msg { font-size: 12px; font-weight: 600; color: var(--green); margin-top: 6px; min-height: 16px; }
+  .msg.err { color: var(--red); }
+  .board {
+    flex: 1; overflow-y: auto; margin-top: 6px;
+    border: 1px solid rgba(148,163,184,0.16); border-radius: 8px;
+    background: rgba(10, 16, 28, 0.72);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th {
+    position: sticky; top: 0; background: #0c1424; color: var(--muted);
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em;
+    text-align: left; padding: 8px 12px; border-bottom: 1px solid rgba(148,163,184,0.2);
+  }
+  td { padding: 7px 12px; border-bottom: 1px solid rgba(148,163,184,0.09); }
+  tr.me td { background: rgba(56,189,248,0.14); color: #fff; font-weight: 700; }
+  .rk { width: 46px; font-family: Consolas, monospace; font-weight: 800; color: var(--muted); }
+  tr.r1 .rk { color: var(--gold); }
+  tr.r2 .rk { color: #e2e8f0; }
+  tr.r3 .rk { color: #f59e0b; }
+  .tm { text-align: right; font-family: Consolas, monospace; font-weight: 800; color: var(--cyan); }
+  .empty { padding: 28px 16px; text-align: center; color: var(--muted); font-size: 13px; }
+  .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; margin-top: 7px; font-size: 11px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <div class="title">Super Zero Bros. — Speedrun Board</div>
+      <div class="sub" id="status">Connecting to arrivalofthereplays.com...</div>
+    </div>
+    <div class="tabs">
+      <button class="tab on" data-k="a">All-Time</button>
+      <button class="tab" data-k="w">Weekly</button>
+      <button class="tab" data-k="d">Today</button>
+    </div>
+  </div>
+
+  <div class="runbar" id="runbar">
+    <div>
+      <div class="rtime" id="rtime">00:00.00</div>
+      <div class="rsplits" id="rsplits">1-1 --:--.-- · 1-2 --:--.-- · 1-3 --:--.--</div>
+    </div>
+    <form class="form" id="submitForm">
+      <input class="name" id="playerName" maxlength="14" placeholder="Your tag..." autocomplete="off">
+      <button class="go" id="submitBtn" type="submit">Submit Time</button>
+    </form>
+  </div>
+  <div class="msg" id="msg"></div>
+
+  <div class="board">
+    <table>
+      <thead><tr><th class="rk">#</th><th>Runner</th><th style="text-align:right">Time</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="3" class="empty">Loading runs...</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="foot">
+    <span>arrivalofthereplays.com/#mods/super-zero-bros</span>
+    <span id="mode">LIVE GLOBAL</span>
+  </div>
+</div>
+
+<script>
+(() => {
+  const MAX_S = 1000000;
+  const GAME = new URLSearchParams(location.search).get("game") || "szb";
+  const API = "/api/zsc";
+  const DEV_KEY = "zs_mod_dev_id", NAME_KEY = "zs_mod_player", LOCAL_KEY = "zs_mod_lb_" + GAME;
+  let tab = "a", token = null, pendingRun = null, board = { d: [], w: [], a: [] }, liveOk = false;
+
+  const $ = id => document.getElementById(id);
+  const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+
+  function devId() {
+    let d = lsGet(DEV_KEY);
+    if (!d || !/^[0-9a-f]{16}$/.test(d)) {
+      const b = new Uint8Array(8);
+      crypto.getRandomValues(b);
+      d = [...b].map(x => x.toString(16).padStart(2, "0")).join("");
+      lsSet(DEV_KEY, d);
+    }
+    return d;
+  }
+
+  function fmtCs(cs) {
+    cs = Math.max(0, Math.round(Number(cs) || 0));
+    const m = Math.floor(cs / 6000);
+    const s = Math.floor((cs % 6000) / 100);
+    const c = cs % 100;
+    return `${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}.${String(c).padStart(2,"0")}`;
+  }
+  const scoreToTime = sc => fmtCs(MAX_S - sc);
+
+  function loadLocal() {
+    try { return JSON.parse(lsGet(LOCAL_KEY) || "[]"); } catch (e) { return []; }
+  }
+  function saveLocal(name, sc) {
+    const arr = loadLocal().filter(r => r[0].toLowerCase() !== name.toLowerCase() || r[1] > sc);
+    if (!arr.some(r => r[0].toLowerCase() === name.toLowerCase())) arr.push([name, sc]);
+    arr.sort((a, b) => b[1] - a[1]);
+    arr.length = Math.min(arr.length, 20);
+    lsSet(LOCAL_KEY, JSON.stringify(arr));
+    return arr;
+  }
+
+  function render() {
+    const me = (lsGet(NAME_KEY) || "").trim().toLowerCase();
+    const list = liveOk ? (board[tab] || []) : loadLocal();
+    const tb = $("rows");
+    if (!list.length) {
+      tb.innerHTML = '<tr><td colspan="3" class="empty">No runs posted yet — finish Stage 1-3 to claim #1!</td></tr>';
+      return;
+    }
+    tb.innerHTML = list.map((r, i) => {
+      const cls = [i < 3 ? `r${i+1}` : "", me && r[0].toLowerCase() === me ? "me" : ""].filter(Boolean).join(" ");
+      const esc = String(r[0]).replace(/[&<>"']/g, ch => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[ch]));
+      return `<tr class="${cls}"><td class="rk">${i + 1}</td><td>${esc}</td><td class="tm">${scoreToTime(r[1])}</td></tr>`;
+    }).join("");
+  }
+
+  async function refresh() {
+    try {
+      const r = await fetch(`${API}?g=${encodeURIComponent(GAME)}`, { cache: "no-store", credentials: "omit" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      board = await r.json();
+      liveOk = true;
+      $("status").textContent = "Global speedrun board synced live";
+      $("mode").textContent = "LIVE GLOBAL";
+    } catch (e) {
+      liveOk = false;
+      $("status").innerHTML = 'Live leaderboard unavailable — showing local runs · <button type="button" onclick="window.zsRefresh()" style="background:none;border:1px solid rgba(56,189,248,0.45);color:#38bdf8;border-radius:4px;padding:1px 6px;font-size:10px;cursor:pointer">Retry</button>';
+      $("mode").textContent = "LOCAL PB";
+    }
+    render();
+  }
+
+  window.zsRefresh = refresh;
+
+  window.zsRunStart = async () => {
+    token = null;
+    pendingRun = null;
+    $("runbar").classList.remove("show");
+    $("msg").textContent = "";
+    try {
+      const r = await fetch(API, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ a: "start", g: GAME, d: devId() }),
+        credentials: "omit", cache: "no-store"
+      });
+      if (r.ok) {
+        const j = await r.json();
+        token = j && j.t || null;
+      }
+    } catch (e) {}
+  };
+
+  window.zsRunFinish = (totalCs, s1Cs, s2Cs, s3Cs, flux, deaths) => {
+    totalCs = Math.max(1, Math.round(Number(totalCs) || 0));
+    pendingRun = {
+      t: totalCs,
+      a: Math.max(0, Math.round(Number(s1Cs) || 0)),
+      b: Math.max(0, Math.round(Number(s2Cs) || 0)),
+      c: Math.max(0, Math.round(Number(s3Cs) || 0)),
+      f: Math.max(0, Math.round(Number(flux) || 0)),
+      d: Math.max(0, Math.round(Number(deaths) || 0)),
+    };
+    $("rtime").textContent = fmtCs(totalCs);
+    $("rsplits").textContent = `1-1 ${fmtCs(pendingRun.a)} · 1-2 ${fmtCs(pendingRun.b)} · 1-3 ${fmtCs(pendingRun.c)} · Flux ${pendingRun.f}`;
+    $("playerName").value = lsGet(NAME_KEY) || "";
+    $("submitBtn").disabled = false;
+    $("msg").textContent = "";
+    $("msg").className = "msg";
+    $("runbar").classList.add("show");
+    refresh();
+  };
+
+  $("submitForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!pendingRun) return;
+    const name = $("playerName").value.trim();
+    if (name.length < 2) {
+      $("msg").textContent = "Enter at least 2 characters for your tag.";
+      $("msg").className = "msg err";
+      return;
+    }
+    lsSet(NAME_KEY, name);
+    const sc = Math.max(1, MAX_S - pendingRun.t);
+    saveLocal(name, sc);
+    $("submitBtn").disabled = true;
+    if (token) {
+      try {
+        const r = await fetch(API, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ a: "end", t: token, s: sc, x: pendingRun, n: name, d: devId() }),
+          credentials: "omit", cache: "no-store"
+        });
+        const j = await r.json().catch(() => null);
+        if (r.ok && j) {
+          board = j; liveOk = true;
+          const rk = j.rank || {};
+          $("msg").textContent = `Posted! All-Time #${rk.a || "-"} · Weekly #${rk.w || "-"} · Today #${rk.d || "-"}`;
+          $("msg").className = "msg";
+          render();
+          return;
+        }
+        $("msg").textContent = (j && j.why === "name") ? "Pick a different player tag." : "Saved locally (live server did not accept this run).";
+        $("msg").className = "msg err";
+        $("submitBtn").disabled = false;
+        render();
+        return;
+      } catch (e) {}
+    }
+    $("msg").textContent = "Saved to your local speedrun board!";
+    $("msg").className = "msg";
+    render();
+  });
+
+  document.querySelectorAll(".tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("on"));
+      btn.classList.add("on");
+      tab = btn.dataset.k;
+      render();
+    });
+  });
+
+  $("playerName").value = lsGet(NAME_KEY) || "";
+  refresh();
+})();
+</script>
+</body>
+</html>

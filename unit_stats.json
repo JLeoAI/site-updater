@@ -1,0 +1,2610 @@
+{
+ "sol-invictus": {
+  "faction": "protectorate",
+  "type": "unit",
+  "tier": "T4",
+  "hp": 3000.0,
+  "armorType": "heavy",
+  "speed": 300.0,
+  "name": "Sol Invictus",
+  "createdBy": [],
+  "tags": [
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Unit.Light.Mech",
+   "Attackable.Unit.Massive",
+   "Attackable.Unit.Troop",
+   "Logic.MapBoss",
+   "Logic.NoVeterancy",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Temporary"
+  ]
+ },
+ "bastion": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 25.0,
+  "buildTime": 30.0,
+  "tier": "T1.5",
+  "hp": 275.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "medium",
+  "speed": 540.0,
+  "supply": 3.0,
+  "name": "Bastion",
+  "description": "Infantry with short range and splash damage.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Prot.Bastion"
+  ]
+ },
+ "sentinel": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 75.0,
+  "buildTime": 36.0,
+  "buildCount": 1.0,
+  "tier": "T1.5",
+  "hp": 180.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 550.0,
+  "supply": 3.0,
+  "name": "Sentinel",
+  "description": "Ranged infantry equipped with an anti-heavy cannon.",
+  "createdBy": [
+   "faction/protectorate/building/prot-barracks"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ]
+ },
+ "ironwing": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 100.0,
+  "buildTime": 50.0,
+  "tier": "T2",
+  "hp": 175.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 650.0,
+  "supply": 5.0,
+  "name": "Ironwing",
+  "description": "Combat aircraft.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "hauler": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 100.0,
+  "buildTime": 40.0,
+  "buildCount": 1.0,
+  "tier": "T2",
+  "hp": 500.0,
+  "shields": 0.0,
+  "armor": 2.0,
+  "armorType": "heavy",
+  "speed": 600.0,
+  "supply": 4.0,
+  "name": "Hauler",
+  "description": "Air transport. Heals biological units inside. \nCan land to heal biological units nearby. \nMust be landed to load units.",
+  "createdBy": [
+   "faction/protectorate/building/skydock"
+  ],
+  "tags": [
+   "Attackable.ArmorType.Heavy",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.Troop"
+  ]
+ },
+ "recon-drone": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 25.0,
+  "tier": "T0",
+  "hp": 75.0,
+  "speed": 650.0,
+  "supply": 0.0,
+  "name": "Recon Drone",
+  "description": "Light flying scouting drone. Limit of 3.",
+  "createdBy": [
+   "faction/protectorate/building/operating-tower"
+  ],
+  "tags": [
+   "Attackable.ArmorType.Light",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.Light",
+   "Attackable.Unit.ScoutingDrone",
+   "Attackable.Unit.Troop",
+   "Logic.NoVeterancy",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.IgnoreAllArmySelect"
+  ]
+ },
+ "cyclops": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 150.0,
+  "buildTime": 45.0,
+  "tier": "T3",
+  "hp": 350.0,
+  "armorType": "medium",
+  "speed": 600.0,
+  "supply": 6.0,
+  "name": "Cyclops",
+  "description": "Vehicle equipped with a long range laser which increases in damage over time.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "juggernaut": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 175.0,
+  "fluxCost": 125.0,
+  "buildTime": 70.0,
+  "tier": "T3",
+  "hp": 1000.0,
+  "armor": 2.0,
+  "armorType": "heavy",
+  "speed": 450.0,
+  "supply": 8.0,
+  "name": "Juggernaut",
+  "description": "Tank which gains thermal charge as it attacks. Can be discharged to deal area damage.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Prot.Juggernaut",
+   "Logic.ABES"
+  ]
+ },
+ "marv": {
+  "faction": "protectorate",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "hp": 130.0,
+  "shields": 130.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "name": "Marv",
+  "description": "Can slow and damage enemies in line, teleport or swap with other units, and grant a shield to friendly units.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "titan": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 125.0,
+  "fluxCost": 75.0,
+  "buildTime": 40.0,
+  "tier": "T2.5",
+  "hp": 425.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 550.0,
+  "supply": 5.0,
+  "name": "Titan",
+  "description": "Mobile mech that can use Jetpack. Equipped with a secondary anti-air weapon.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "griffin": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 125.0,
+  "fluxCost": 175.0,
+  "buildTime": 53.0,
+  "tier": "T3",
+  "hp": 200.0,
+  "armor": 1.0,
+  "armorType": "medium",
+  "speed": 650.0,
+  "supply": 6.0,
+  "name": "Griffin",
+  "description": "Repairs friendly vehicles, can cast EMP.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "strider": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 225.0,
+  "fluxCost": 225.0,
+  "buildTime": 60.0,
+  "tier": "T3",
+  "hp": 1000.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 400.0,
+  "supply": 6.0,
+  "name": "Strider",
+  "description": "Walker capable of loading infantry, allowing them to attack with increased range. \nHeals units inside.",
+  "createdBy": [
+   "faction/protectorate/unit/prot-build-drone"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Massive",
+   "Attackable.ArmorType.Heavy",
+   "Local.Prot.Strider"
+  ]
+ },
+ "commando": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 0.0,
+  "buildTime": 24.0,
+  "tier": "T1",
+  "hp": 125.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 550.0,
+  "supply": 2.0,
+  "name": "Commando",
+  "description": "Ranged infantry equipped with a jetpack",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ]
+ },
+ "mera": {
+  "faction": "protectorate",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "hp": 175.0,
+  "shields": 175.0,
+  "speed": 500.0,
+  "name": "Mera",
+  "description": "Hero that can switch between melee and raned weapons. \nCan dash through enemies and create an armor field around her.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "predator": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 125.0,
+  "fluxCost": 25.0,
+  "buildTime": 36.0,
+  "buildCount": 2.0,
+  "tier": "T2",
+  "hp": 140.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 800.0,
+  "supply": 3.0,
+  "name": "Predator",
+  "description": "Fast vehicle that can lay mines.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light"
+  ]
+ },
+ "hellfire": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 150.0,
+  "fluxCost": 100.0,
+  "buildTime": 65.0,
+  "tier": "T2.5",
+  "hp": 300.0,
+  "armorType": "medium",
+  "speed": 400.0,
+  "supply": 6.0,
+  "name": "Hellfire",
+  "description": "Long range artillery",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "prospector": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 0.0,
+  "buildTime": 18.0,
+  "tier": "T0",
+  "hp": 275.0,
+  "speed": 500.0,
+  "name": "Prospector",
+  "description": "Harvests flux. Can release a healing wave. \nHarvesters respawn 60 seconds after being destroyed.",
+  "createdBy": [
+   "faction/protectorate/building/operating-tower"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Scavenger",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "prot-build-drone": {
+  "faction": "protectorate",
+  "type": "unit",
+  "hexiteCost": 0.0,
+  "fluxCost": 0.0,
+  "buildTime": 15.0,
+  "tier": "T0",
+  "hp": 25.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 2000.0,
+  "supply": 0.0,
+  "name": "Protectorate Build Drone",
+  "description": "Automated construction unit capable of building all Protectorate structures and infrastructure.",
+  "createdBy": [
+   "faction/protectorate/building/operating-tower"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Unit.ExcludeFromStats",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Local.General.Drone"
+  ]
+ },
+ "prefect-aster": {
+  "faction": "protectorate",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "hp": 130.0,
+  "shields": 130.0,
+  "armorType": "hero",
+  "speed": 550.0,
+  "name": "Prefect Aster",
+  "description": "CAn stun enemy units, use Jetpack, and deploy a turret on the battlefield.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero.Aster",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "seedling": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 0.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "buildCount": 1.0,
+  "tier": "T0",
+  "hp": 20.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 225.0,
+  "supply": 0.0,
+  "name": "Seedling",
+  "description": "Can build structures. \nWhen infused, becomes a fast flying scout unit, still capable of building structures. \nCan only build on biomass.",
+  "createdBy": [
+   "faction/grell/building/bloomwell"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.Temporary",
+   "Attackable.ArmorType.Light",
+   "Unit.Builder",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.Biological"
+  ]
+ },
+ "lasher": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 25.0,
+  "buildTime": 26.0,
+  "buildCount": 1.0,
+  "tier": "T1",
+  "hp": 150.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 550.0,
+  "supply": 2.0,
+  "name": "Lasher",
+  "description": "Ranged combat unit.",
+  "createdBy": [
+   "faction/grell/building/broodwomb"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ]
+ },
+ "gatherer": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 0.0,
+  "buildTime": 18.0,
+  "buildCount": 1.0,
+  "tier": "T0",
+  "hp": 275.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "speed": 500.0,
+  "supply": 0.0,
+  "name": "Gatherer",
+  "description": "Gathers flux. Has the ability to spawn Cultivators. \nGatherers respawn 60 seconds after being destroyed.",
+  "createdBy": [
+   "faction/grell/building/bloomwell"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Scavenger",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.Biological",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "grell-marv": {
+  "faction": "grell",
+  "type": "hero",
+  "createdBy": [],
+  "tags": []
+ },
+ "grell-mera": {
+  "faction": "grell",
+  "type": "hero",
+  "createdBy": [],
+  "tags": []
+ },
+ "reaver": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 200.0,
+  "fluxCost": 100.0,
+  "buildTime": 80.0,
+  "buildCount": 1.0,
+  "tier": "T3",
+  "hp": 900.0,
+  "shields": 0.0,
+  "armor": 3.0,
+  "armorType": "heavy",
+  "speed": 525.0,
+  "supply": 8.0,
+  "name": "Reaver",
+  "description": "Tanky melee unit with Ravage.",
+  "createdBy": [
+   "faction/grell/building/elderwomb"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABES",
+   "Attackable.Biological"
+  ]
+ },
+ "skrell": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 75.0,
+  "buildTime": 30.0,
+  "buildCount": 3.0,
+  "tier": "T2.5",
+  "hp": 60.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 800.0,
+  "supply": 1.0,
+  "name": "Skrell",
+  "description": "Light skirmish flier that poisons enemies on attack.",
+  "createdBy": [
+   "faction/grell/building/broodwomb"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Light",
+   "Attackable.Unit.Light",
+   "Attackable.Biological"
+  ]
+ },
+ "thresher": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 175.0,
+  "buildTime": 65.0,
+  "buildCount": 1.0,
+  "tier": "T2.5",
+  "hp": 350.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 450.0,
+  "supply": 6.0,
+  "name": "Thresher",
+  "description": "Long range siege unit with splash damage.",
+  "createdBy": [
+   "faction/grell/building/incubator"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Local.Grell.Thresher"
+  ]
+ },
+ "behemoth": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 200.0,
+  "buildTime": 70.0,
+  "buildCount": 1.0,
+  "tier": "T3",
+  "hp": 700.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 475.0,
+  "supply": 8.0,
+  "name": "Behemoth",
+  "description": "Powerful flying brawler. \nPeriodically deals area damage over time on attacks.",
+  "createdBy": [
+   "faction/grell/building/elderwomb"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABES",
+   "Attackable.Biological",
+   "Attackable.FlyingUnit"
+  ]
+ },
+ "harbinger": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 50.0,
+  "buildTime": 35.0,
+  "buildCount": 1.0,
+  "tier": "T2",
+  "hp": 400.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 525.0,
+  "supply": 4.0,
+  "name": "Harbinger",
+  "description": "Durable ranged unit that can cause damaging eruptions.",
+  "createdBy": [
+   "faction/grell/building/incubator"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological"
+  ]
+ },
+ "mandragora": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 25.0,
+  "buildTime": 35.0,
+  "buildCount": 1.0,
+  "tier": "T1.5",
+  "hp": 350.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 550.0,
+  "supply": 3.0,
+  "name": "Mandragora",
+  "description": "Short ranged tanky unit that deals area damage.",
+  "createdBy": [
+   "faction/grell/building/broodwomb"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological"
+  ]
+ },
+ "boomer": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 0.0,
+  "fluxCost": 0.0,
+  "buildTime": 0.0,
+  "buildCount": 1.0,
+  "tier": "",
+  "hp": 150.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 300.0,
+  "supply": 0.0,
+  "name": "Boomer",
+  "description": "Timed-life explosive unit.",
+  "createdBy": [
+   "faction/grell/building/deep-nest"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Unit.Temporary"
+  ]
+ },
+ "stinger": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 0.0,
+  "buildTime": 30.0,
+  "buildCount": 3.0,
+  "tier": "T1",
+  "hp": 100.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 600.0,
+  "supply": 1.0,
+  "name": "Stinger",
+  "description": "Fast small melee unit.",
+  "createdBy": [
+   "faction/grell/building/broodwomb"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological"
+  ]
+ },
+ "arkanid": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 0.0,
+  "fluxCost": 0.0,
+  "buildTime": 16.0,
+  "buildCount": 1.0,
+  "tier": "T0",
+  "hp": 5.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 725.0,
+  "supply": 0.0,
+  "name": "Arkanid",
+  "description": "Small and weak unit spawned by other Grell units. \nTemporary unit with timed life.",
+  "createdBy": [
+   "faction/grell/unit/keeper",
+   "faction/grell/unit/reaver",
+   "faction/grell/building/deep-nest"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Unit.Temporary"
+  ]
+ },
+ "vynthra": {
+  "faction": "grell",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "hp": 280.0,
+  "armorType": "hero",
+  "speed": 525.0,
+  "name": "Vynthra",
+  "description": "Can slow and damage enemy units, burrow to biomass, or consume itself or friendly units to grant health and movement speed.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "weaver": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 150.0,
+  "buildTime": 40.0,
+  "buildCount": 1.0,
+  "tier": "T3.5",
+  "hp": 200.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 650.0,
+  "supply": 4.0,
+  "name": "Weaver",
+  "description": "Grell caster. \nDeals bonus damage against air.",
+  "createdBy": [
+   "faction/grell/building/elderwomb"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Logic.ConstantMaxEnergy",
+   "Attackable.Biological"
+  ]
+ },
+ "keeper": {
+  "faction": "grell",
+  "type": "unit",
+  "hexiteCost": 150.0,
+  "fluxCost": 50.0,
+  "buildTime": 40.0,
+  "buildCount": 2.0,
+  "tier": "T2",
+  "hp": 225.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "medium",
+  "speed": 550.0,
+  "supply": 2.0,
+  "name": "Keeper",
+  "description": "Tanky melee unit which spawns Arkanids upon taking damage.",
+  "createdBy": [
+   "faction/grell/building/incubator"
+  ],
+  "tags": [
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Attackable.Unit.Troop"
+  ]
+ },
+ "legion-labourer": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 0.0,
+  "buildTime": 12.0,
+  "buildCount": 1.0,
+  "tier": "T0",
+  "hp": 150.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "speed": 500.0,
+  "supply": 0.0,
+  "name": "Legion Labourer",
+  "description": "Harvests flux. \nCan build and repair mechanical units and structures.",
+  "createdBy": [
+   "faction/legion/building/garrison-tower"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.Biological",
+   "Attackable.Unit.Scavenger",
+   "Unit.Builder",
+   "Attackable.SecondaryType.Infantry",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "steelsworn": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 0.0,
+  "buildTime": 24.0,
+  "buildCount": 1.0,
+  "tier": "T1",
+  "hp": 200.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "medium",
+  "speed": 550.0,
+  "supply": 2.0,
+  "name": "Steelsworn",
+  "description": "Tanky melee infantry. Attacks ground units.",
+  "createdBy": [
+   "faction/legion/building/legion-barracks"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Thrall.Armored"
+  ]
+ },
+ "kragvorn": {
+  "faction": "legion",
+  "type": "hero",
+  "hexiteCost": 250.0,
+  "fluxCost": 150.0,
+  "buildTime": 5.0,
+  "tier": "T2",
+  "hp": 200.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 525.0,
+  "supply": 0.0,
+  "name": "Krag'vorn",
+  "createdBy": [
+   "faction/legion/hero/kraegar"
+  ],
+  "tags": [
+   "Attackable.Biological",
+   "Attackable.Unit.Hero",
+   "Logic.NoVeterancy",
+   "Logic.SpawnAtOldestSpawner"
+  ]
+ },
+ "galavax": {
+  "faction": "legion",
+  "type": "hero",
+  "hexiteCost": 150.0,
+  "fluxCost": 150.0,
+  "buildTime": 45.0,
+  "buildCount": 1.0,
+  "hp": 260.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 525.0,
+  "name": "Galavax",
+  "description": "Ranged caster hero with Fireball and Sacrificial Spear abilities.",
+  "createdBy": [
+   "faction/legion/building/altar"
+  ],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "sacrificial-site": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 0.0,
+  "fluxCost": 0.0,
+  "buildCount": 1.0,
+  "hp": 150.0,
+  "armor": 2.0,
+  "armorType": "building",
+  "speed": 0.0,
+  "supply": 0.0,
+  "name": "Sacrificial Site",
+  "createdBy": [
+   "faction/legion/hero/galavax"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.IgnoreAllArmySelect",
+   "Local.Legion.Infantry.ThrallTotem",
+   "Attackable.Biological"
+  ]
+ },
+ "legion-scout-drone": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 25.0,
+  "fluxCost": 0.0,
+  "buildTime": 10.0,
+  "buildCount": 1.0,
+  "tier": "T0",
+  "hp": 75.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 650.0,
+  "supply": 0.0,
+  "name": "Scouting Drone",
+  "description": "Light flying scouting drone.",
+  "createdBy": [
+   "faction/legion/building/garrison-tower"
+  ],
+  "tags": [
+   "Attackable.ArmorType.Light",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.Light",
+   "Attackable.Unit.ScoutingDrone",
+   "Attackable.Unit.Troop",
+   "Logic.NoVeterancy",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.IgnoreAllArmySelect"
+  ]
+ },
+ "exalted": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 0.0,
+  "buildTime": 30.0,
+  "buildCount": 1.0,
+  "tier": "T1",
+  "hp": 200.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 650.0,
+  "supply": 2.0,
+  "name": "Exalted",
+  "description": "Fast moving raider. Can jump down cliffs. Attacks ground and air units.",
+  "createdBy": [
+   "faction/legion/building/beastiary"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Rhino",
+   "Attackable.Beast"
+  ]
+ },
+ "inquisitress": {
+  "faction": "legion",
+  "type": "hero",
+  "hexiteCost": 150.0,
+  "fluxCost": 150.0,
+  "buildTime": 45.0,
+  "buildCount": 1.0,
+  "hp": 350.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "name": "Inquisitress",
+  "description": "Melee hero with Charge and Cleave abilities",
+  "createdBy": [
+   "faction/legion/building/altar"
+  ],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "dreadnought": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 150.0,
+  "fluxCost": 250.0,
+  "buildTime": 80.0,
+  "buildCount": 1.0,
+  "tier": "T3",
+  "hp": 800.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 500.0,
+  "supply": 15.0,
+  "name": "Dreadnought",
+  "description": "Heavy aircraft with installable turrets.",
+  "createdBy": [
+   "faction/legion/unit/legion-build-drone"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Unit.Massive",
+   "Local.Legion.Dreadnought"
+  ]
+ },
+ "storm-bringer": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 125.0,
+  "buildTime": 48.0,
+  "buildCount": 1.0,
+  "tier": "T3",
+  "hp": 150.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 450.0,
+  "supply": 4.0,
+  "name": "Storm Bringer",
+  "description": "Light ranged infantry that can create a Tempest. \nAttacking generates energy.",
+  "createdBy": [
+   "faction/legion/building/legion-barracks"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.StormBringer"
+  ]
+ },
+ "dark-disciple": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 100.0,
+  "buildTime": 48.0,
+  "buildCount": 1.0,
+  "tier": "T2",
+  "hp": 180.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 450.0,
+  "supply": 4.0,
+  "name": "Dark Disciple",
+  "description": "Light ranged infantry. \nIts damage increases the longer it attacks.",
+  "createdBy": [
+   "faction/legion/building/legion-barracks"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.DarkDisciple"
+  ]
+ },
+ "kraegar": {
+  "faction": "legion",
+  "type": "hero",
+  "hexiteCost": 150.0,
+  "fluxCost": 150.0,
+  "buildTime": 45.0,
+  "buildCount": 1.0,
+  "hp": 260.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "supply": 10.0,
+  "name": "Kraegar",
+  "description": "Ranged hero with Peircing Shot and Speedburst abilities. \nSpawns with his pet Krag'vorn, which gains power by consuming the carcasses of fallen allies.",
+  "createdBy": [
+   "faction/legion/building/altar"
+  ],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "thrall": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 0.0,
+  "buildTime": 30.0,
+  "buildCount": 3.0,
+  "tier": "T1",
+  "hp": 70.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 525.0,
+  "supply": 1.0,
+  "name": "Thrall",
+  "description": "Light ranged infantry. Attacks ground and air units.",
+  "createdBy": [
+   "faction/legion/building/legion-barracks",
+   "faction/legion/building/summoning-obelisk"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Thrall.Ranged"
+  ]
+ },
+ "emperor-projection": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 0.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "buildCount": 1.0,
+  "tier": "ultimate",
+  "hp": 5000.0,
+  "shields": 0.0,
+  "armor": 2.0,
+  "armorType": "medium",
+  "speed": 600.0,
+  "supply": 0.0,
+  "name": "Emperor Projection",
+  "createdBy": [
+   "faction/legion/building/ritual-site"
+  ],
+  "tags": [
+   "Attackable.ArmorType.Medium",
+   "Attackable.Unit.Massive",
+   "Attackable.Unit.Troop",
+   "Local.Legion.Emperor",
+   "Logic.MapBoss",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "mammoth": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 175.0,
+  "fluxCost": 100.0,
+  "buildTime": 48.0,
+  "buildCount": 1.0,
+  "tier": "T2",
+  "hp": 1000.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 400.0,
+  "supply": 6.0,
+  "name": "Mammoth",
+  "description": "Heavy beast that can be mounted by Legion infantry units. \nCan walk over allied infantry. Deals 50 damage in a line upon killing a unit. Deals bonus damage to Buildings. \n\nThrall provides +125 movement speed. \nSteelsworn adds +3 Armor. \nDark Disciple or Storm Bringer causes it to trample nearby enemies for 60 damage per second while moving, and also grants the Thrall movement speed bonus.",
+  "createdBy": [
+   "faction/legion/building/beastiary"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Biological",
+   "Local.Legion.Infantry.Mammoth",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Beast"
+  ]
+ },
+ "terror-tank": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 200.0,
+  "fluxCost": 200.0,
+  "buildTime": 90.0,
+  "buildCount": 1.0,
+  "tier": "T3",
+  "hp": 1000.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 400.0,
+  "supply": 15.0,
+  "name": "Terror Tank",
+  "description": "Heavy tank with installable turrets.",
+  "createdBy": [
+   "faction/legion/unit/legion-build-drone"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Ability.Imperium.TerrorTank.Repair",
+   "Local.Legion.TerrorTank",
+   "Attackable.Unit.Massive"
+  ]
+ },
+ "legion-build-drone": {
+  "faction": "legion",
+  "type": "unit",
+  "hexiteCost": 0.0,
+  "fluxCost": 0.0,
+  "buildTime": 25.0,
+  "buildCount": 1.0,
+  "tier": "T0",
+  "hp": 25.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 2000.0,
+  "supply": 0.0,
+  "name": "Legion Build Drone",
+  "createdBy": [
+   "faction/legion/building/garrison-tower"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Unit.ExcludeFromStats",
+   "Unit.IgnoreAllArmySelect",
+   "Unit.AutoControlGroup.Ignore",
+   "Local.General.Drone"
+  ]
+ },
+ "roller": {
+  "faction": "xol",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 0.0,
+  "buildTime": 24.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 80.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 375.0,
+  "supply": 1.0,
+  "name": "Roller",
+  "description": "Short-range unit. \nWhen not firing, transforms into spherical form and rolls, doubling its movement speed.",
+  "createdBy": [
+   "faction/xol/building/gyroforge"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Local.Xol.Rumbler",
+   "Troop.Xol.Tier1"
+  ]
+ },
+ "xyther": {
+  "faction": "xol",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 0.0,
+  "buildTime": 30.0,
+  "tier": "T1",
+  "hp": 150.0,
+  "shields": 100.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 540.0,
+  "supply": 2.0,
+  "name": "Xyther",
+  "description": "Melee unit. Its shield takes reduced damage from attacks over a certain amount. Can attack ground units.",
+  "createdBy": [
+   "faction/xol/building/xyther-assembler"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Local.Xol.Xyther",
+   "Troop.Xol.Tier1"
+  ]
+ },
+ "cataclyst": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 50.0,
+  "tier": "T3",
+  "hp": 1000.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 350.0,
+  "supply": 15.0,
+  "name": "Cataclyst",
+  "description": "Heavy capital ship that deals Area of Effect damage in a line against ground targets and can use Entropy Bloom.\nEntropy Bloom: Deal damage directly under the Cataclyst, then the effect spreads out dealing 50 damage in a large radius instantly, then 50 more damage to HP and shields over 10 seconds; stuns structures.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Local.Xol.Catalyst",
+   "Troop.Xol.Tier4",
+   "Attackable.Unit.Massive",
+   "Attackable.ArmorType.Heavy"
+  ]
+ },
+ "anrubic": {
+  "faction": "xol",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "buildTime": 5.0,
+  "hp": 175.0,
+  "shields": 175.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "supply": 10.0,
+  "name": "Anrubic",
+  "description": "Powerful hero that can grapple enemies and merge with other Xol units to augment its abilities.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Troop.Xol.Hero"
+  ]
+ },
+ "defiant": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 16.0,
+  "tier": "T2",
+  "hp": 500.0,
+  "shields": 0.0,
+  "armor": 2.0,
+  "armorType": "heavy",
+  "speed": 575.0,
+  "supply": 4.0,
+  "name": "Defiant",
+  "description": "Melee unit which gains energy when enemies attack it, and upon reaching full energy spins, dealing its attack damage to every enemy unit surrounding it in melee range.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Defiant",
+   "Attackable.ArmorType.Heavy",
+   "Logic.ABESAttacked",
+   "Troop.Xol.Tier2"
+  ]
+ },
+ "aegis": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 5.0,
+  "tier": "T3",
+  "hp": 600.0,
+  "shields": 100.0,
+  "armor": 2.0,
+  "armorType": "heavy",
+  "speed": 540.0,
+  "supply": 6.0,
+  "name": "Aegis",
+  "description": "Nearby units take reduced damage as long as its shield holds.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Aegis",
+   "Attackable.ArmorType.Heavy",
+   "Troop.Xol.Tier2"
+  ]
+ },
+ "eradicator": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 24.0,
+  "tier": "T3",
+  "hp": 1000.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 400.0,
+  "supply": 6.0,
+  "name": "Eradicator",
+  "description": "Heavy artillery unit which hits up to four targets at once. May grab 5 nearby Rollers and throw them at a target location, Overclocking them on landing. Overclock grants +35% damage and movement speed for 5 seconds.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Xol.Eradicator",
+   "Troop.Xol.Tier3"
+  ]
+ },
+ "xol-harvester": {
+  "faction": "xol",
+  "type": "unit",
+  "hexiteCost": 175.0,
+  "fluxCost": 0.0,
+  "buildTime": 30.0,
+  "tier": "T0",
+  "hp": 400.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "speed": 400.0,
+  "supply": 0.0,
+  "name": "Xol Harvester",
+  "description": "Harvests Flux. Harvesters respawn 60 seconds after being destroyed.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.Scavenger",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.IgnoreAllArmySelect",
+   "Attackable.ArmorType.Medium"
+  ]
+ },
+ "echo": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 16.0,
+  "tier": "T2",
+  "hp": 125.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 800.0,
+  "supply": 2.0,
+  "name": "Echo",
+  "description": "Light harassment air unit. When attacking, makes weaker echoes of itself. Deals bonus damage to harvesters and extractors.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Echo",
+   "Attackable.ArmorType.Medium",
+   "Attackable.FlyingUnit",
+   "Troop.Xol.Tier1"
+  ]
+ },
+ "synapse": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 16.0,
+  "tier": "T2",
+  "hp": 250.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 675.0,
+  "supply": 4.0,
+  "name": "Synapse",
+  "description": "Flying unit which heals nearby units that it touches for 8 hit points each second. May use the Overclock ability on nearby allied units.\nOverclock: Grants nearby units +35% damage and movement speed for 5 seconds.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Synapse",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Light",
+   "Troop.Xol.Tier3"
+  ]
+ },
+ "gravitron": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 24.0,
+  "tier": "T3",
+  "hp": 200.0,
+  "shields": 200.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 400.0,
+  "supply": 3.0,
+  "name": "Gravitron",
+  "description": "Slow unit which can use Reverberate to land and slow nearby enemy movement and attack speed.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Ripple",
+   "Attackable.ArmorType.Medium",
+   "Troop.Xol.Tier3"
+  ]
+ },
+ "havoc": {
+  "faction": "xol",
+  "type": "unit",
+  "hexiteCost": 200.0,
+  "fluxCost": 200.0,
+  "tier": "T2",
+  "hp": 400.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "medium",
+  "speed": 900.0,
+  "supply": 4.0,
+  "name": "Havoc",
+  "description": "Large rolling unit. Can load up to 8 Rollers as cargo.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Havoc",
+   "Attackable.SecondaryType.Vehicle",
+   "Attackable.ArmorType.Medium",
+   "Troop.Xol.Tier2"
+  ]
+ },
+ "spectron": {
+  "faction": "xol",
+  "type": "unit",
+  "hexiteCost": 25.0,
+  "fluxCost": 50.0,
+  "buildTime": 5.0,
+  "tier": "T1",
+  "hp": 120.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 600.0,
+  "supply": 2.0,
+  "name": "Spectron",
+  "description": "Ranged unit that charges up its projectile to deal more damage. Can attack ground and air units. \nCharges up to double its attack damage while out of combat, losing the charge once it attacks.",
+  "createdBy": [
+   "faction/xol/building/spectral-foundry"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Local.Xol.Spectron",
+   "Troop.Xol.Tier1"
+  ]
+ },
+ "paradox": {
+  "faction": "xol",
+  "type": "unit",
+  "buildTime": 50.0,
+  "tier": "T4",
+  "hp": 750.0,
+  "shields": 750.0,
+  "armor": 0.0,
+  "armorType": "heavy",
+  "speed": 450.0,
+  "supply": 10.0,
+  "name": "Paradox",
+  "description": "A large caster that can manipulate time, offering potentially game-changing effects.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Local.Xol.Paradox",
+   "Troop.Xol.Tier4",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Unit.Massive"
+  ]
+ },
+ "scouting-drone": {
+  "faction": "xol",
+  "type": "unit",
+  "hexiteCost": 25.0,
+  "fluxCost": 0.0,
+  "buildTime": 10.0,
+  "tier": "",
+  "hp": 75.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 650.0,
+  "supply": 0.0,
+  "name": "Scouting Drone",
+  "description": "Light flying scouting drone. Limit of 3.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Unit.AutoControlGroup.Ignore",
+   "Attackable.ArmorType.Light",
+   "Unit.IgnoreAllArmySelect",
+   "Logic.NoVeterancy",
+   "Attackable.FlyingUnit",
+   "Attackable.Unit.ScoutingDrone",
+   "Local.Xol.ScoutingDrone"
+  ]
+ },
+ "marran-sharpshooter": {
+  "faction": "marran",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 200.0,
+  "buildCount": 3.0,
+  "tier": "T1",
+  "hp": 80.0,
+  "shields": 80.0,
+  "armorType": "light",
+  "speed": 450.0,
+  "supply": 3.0,
+  "name": "Marran Sharpshooter",
+  "description": "Infantry which can deploy to attack with extra range in a limited area.",
+  "createdBy": [
+   "mercenary/marran/building/marran-bulwark"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Marran.Trooper"
+  ]
+ },
+ "hel": {
+  "faction": "marran",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "hp": 130.0,
+  "shields": 130.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "name": "Hel",
+  "description": "A long range hero. Can throw units away with the Shockwave Grenade, become cloakes, and Snipe enemies.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "marran-badger": {
+  "faction": "marran",
+  "type": "unit",
+  "hexiteCost": 200.0,
+  "fluxCost": 150.0,
+  "buildCount": 3.0,
+  "tier": "T2",
+  "hp": 150.0,
+  "shields": 150.0,
+  "armorType": "heavy",
+  "speed": 450.0,
+  "supply": 3.0,
+  "name": "Marran Badger",
+  "description": "Tank whose attacks stack a debuff on the target. Every Badger's attack adds a stack, so several attacking together reach it faster, and the sixth deals area damage and slows.",
+  "createdBy": [
+   "mercenary/marran/building/marran-bulwark"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Marran.Cruicible"
+  ]
+ },
+ "marran-halo-tank": {
+  "faction": "marran",
+  "type": "unit",
+  "hexiteCost": 150.0,
+  "fluxCost": 225.0,
+  "buildCount": 1.0,
+  "tier": "T3",
+  "hp": 350.0,
+  "shields": 350.0,
+  "armorType": "heavy",
+  "speed": 400.0,
+  "supply": 7.0,
+  "name": "Marran Halo Tank",
+  "description": "Tank that can attack while moving. \nEach attack charges up a powerful laser, dealing damage in a line after 4 attacks.",
+  "createdBy": [
+   "mercenary/marran/building/marran-bulwark"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Marran.HaloTank",
+   "Logic.ABES"
+  ]
+ },
+ "marran-pulse-skimmer": {
+  "faction": "marran",
+  "type": "unit",
+  "hexiteCost": 225.0,
+  "fluxCost": 0.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 100.0,
+  "shields": 200.0,
+  "armorType": "medium",
+  "speed": 750.0,
+  "supply": 3.0,
+  "name": "Marran Pulse Skimmer",
+  "description": "Fast moving hovertank with fast recharging shields.",
+  "createdBy": [
+   "mercenary/marran/building/marran-bulwark"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Local.Marran.HoverTank"
+  ]
+ },
+ "marran-heavy-trooper": {
+  "faction": "marran",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 200.0,
+  "tier": "T2",
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": 1.0,
+  "armorType": "light",
+  "speed": 450.0,
+  "supply": 8.0,
+  "name": "Marran Heavy Trooper",
+  "description": "Infantry unit that deals massive damage to heavy enemies.",
+  "createdBy": [
+   "mercenary/marran/building/marran-bulwark"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Marran"
+  ]
+ },
+ "valkaru-beast": {
+  "faction": "valkaru",
+  "type": "unit",
+  "hexiteCost": 200.0,
+  "fluxCost": 150.0,
+  "hp": 1000.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 575.0,
+  "supply": 6.0,
+  "name": "Valkaru Beast",
+  "description": "Tanky melee unit.",
+  "createdBy": [
+   "mercenary/valkaru/topbar/valkaru-beast"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Biological",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Unit.Massive",
+   "Logic.ABES",
+   "Attackable.Beast"
+  ]
+ },
+ "valkaru-tow-bot": {
+  "faction": "valkaru",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 150.0,
+  "tier": "T3",
+  "hp": 425.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "heavy",
+  "speed": 600.0,
+  "supply": 6.0,
+  "name": "Valkaru Tow Bot",
+  "description": "Heavy ranged walker which can pull units towards itself.",
+  "createdBy": [
+   "mercenary/valkaru/building/valkaru-war-vault"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Valkaru"
+  ]
+ },
+ "valkaru-mortar-brute": {
+  "faction": "valkaru",
+  "type": "unit",
+  "hexiteCost": 150.0,
+  "fluxCost": 150.0,
+  "tier": "T2",
+  "hp": 500.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 500.0,
+  "supply": 4.0,
+  "name": "Valkaru Mortar Brute",
+  "description": "Heavy long-range artillery with powerful splash damage.",
+  "createdBy": [
+   "mercenary/valkaru/building/valkaru-war-vault"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.Biological",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Beast"
+  ]
+ },
+ "valkaru-shock-trooper": {
+  "faction": "valkaru",
+  "type": "unit",
+  "hexiteCost": 175.0,
+  "fluxCost": 75.0,
+  "buildCount": 2.0,
+  "tier": "T2",
+  "hp": 375.0,
+  "shields": 0.0,
+  "armor": 5.0,
+  "armorType": "medium",
+  "speed": 450.0,
+  "supply": 4.0,
+  "name": "Valkaru Shock Trooper",
+  "description": "Medium ranged infantry with splash damage.",
+  "createdBy": [
+   "mercenary/valkaru/building/valkaru-war-vault"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Valkaru"
+  ]
+ },
+ "torq": {
+  "faction": "valkaru",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "buildCount": 1.0,
+  "hp": 280.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 600.0,
+  "supply": 5.0,
+  "name": "Torq",
+  "description": "Mondar and Torq can pass each other their hammer, and become enraged when the other dies.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Local.Valkaru"
+  ]
+ },
+ "valkaru-hound": {
+  "faction": "valkaru",
+  "type": "unit",
+  "hexiteCost": 250.0,
+  "fluxCost": 0.0,
+  "buildCount": 4.0,
+  "tier": "T1",
+  "hp": 325.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "medium",
+  "speed": 500.0,
+  "supply": 2.0,
+  "name": "Valkaru Hound",
+  "description": "Tanky melee unit.",
+  "createdBy": [
+   "mercenary/valkaru/building/valkaru-war-vault"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Valkaru",
+   "Attackable.Beast"
+  ]
+ },
+ "mondar": {
+  "faction": "valkaru",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "buildCount": 1.0,
+  "hp": 280.0,
+  "shields": 0.0,
+  "armorType": "hero",
+  "speed": 600.0,
+  "supply": 5.0,
+  "name": "Mondar",
+  "description": "Mondar and Torq can pass each other their hammer, and become enraged when the other dies.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Local.Valkaru"
+  ]
+ },
+ "valkaru-flame-walker": {
+  "faction": "valkaru",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 200.0,
+  "tier": "T3",
+  "hp": 800.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 400.0,
+  "supply": 6.0,
+  "name": "Valkaru Flame Walker",
+  "description": "Heavy ranged infantry which deals damage in a line. \nDeals bonus damage vs light units.",
+  "createdBy": [
+   "mercenary/valkaru/building/valkaru-war-vault"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Heavy",
+   "Local.Valkaru"
+  ]
+ },
+ "yearl": {
+  "faction": "free-corsairs",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "fluxCost": 0.0,
+  "buildTime": 5.0,
+  "hp": 150.0,
+  "shields": 150.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "name": "Yearl",
+  "description": "Can cliffwalk, throw Sticky bombs, and become invisible while leaving a mine behind.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "corsair-deadeye": {
+  "faction": "free-corsairs",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 175.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 100.0,
+  "shields": 100.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 425.0,
+  "supply": 4.0,
+  "name": "Corsair Deadeye",
+  "description": "Long range infantry that deals bonus damage vs light units.",
+  "createdBy": [
+   "mercenary/free-corsairs/building/free-corsair-merc-outpost"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Dread.Sniper"
+  ]
+ },
+ "corsair-hovercraft": {
+  "faction": "free-corsairs",
+  "type": "unit",
+  "hexiteCost": 200.0,
+  "fluxCost": 125.0,
+  "buildCount": 2.0,
+  "tier": "T2",
+  "hp": 375.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 550.0,
+  "supply": 4.0,
+  "name": "Corsair Hovercraft",
+  "description": "Medium hovercraft which can lay mines which explode upon contact with enemies.",
+  "createdBy": [
+   "mercenary/free-corsairs/building/free-corsair-merc-outpost"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Local.Dread.Craft"
+  ]
+ },
+ "corsair-rover": {
+  "faction": "free-corsairs",
+  "type": "unit",
+  "hexiteCost": 200.0,
+  "fluxCost": 50.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 340.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 700.0,
+  "supply": 3.0,
+  "name": "Corsair Rover",
+  "description": "Light vehicle which can shoot while moving. \nGains bonus attack speed vs nearby units.",
+  "createdBy": [
+   "mercenary/free-corsairs/building/free-corsair-merc-outpost"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Local.Dread.Rover"
+  ]
+ },
+ "corsair-flamer": {
+  "faction": "free-corsairs",
+  "type": "unit",
+  "hexiteCost": 125.0,
+  "fluxCost": 175.0,
+  "tier": "T3",
+  "hp": 1000.0,
+  "shields": 0.0,
+  "armor": 2.0,
+  "armorType": "heavy",
+  "speed": 450.0,
+  "supply": 6.0,
+  "name": "Corsair Flamer",
+  "description": "Heavy tank with short range area damage. \nDeals bonus damage vs light units.",
+  "createdBy": [
+   "mercenary/free-corsairs/building/free-corsair-merc-outpost"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Dread.Flamer"
+  ]
+ },
+ "corsair-raider": {
+  "faction": "free-corsairs",
+  "type": "unit",
+  "hexiteCost": 175.0,
+  "fluxCost": 0.0,
+  "buildCount": 3.0,
+  "tier": "T1",
+  "hp": 150.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 650.0,
+  "supply": 2.0,
+  "name": "Corsair Raider",
+  "description": "Light infantry which can steal Hexite from enemies. \nCan jump up and down cliffs.",
+  "createdBy": [
+   "mercenary/free-corsairs/building/free-corsair-merc-outpost"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Dread.Raider"
+  ]
+ },
+ "arandi-asterion": {
+  "faction": "arandi",
+  "type": "unit",
+  "hexiteCost": 125.0,
+  "fluxCost": 125.0,
+  "buildCount": 1.0,
+  "tier": "T1",
+  "hp": 300.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 500.0,
+  "supply": 4.0,
+  "name": "Arandi Asterion",
+  "description": "Weapon projectiles are slow but pass through enemies damaging all on its way.",
+  "createdBy": [
+   "mercenary/arandi/building/arandi-penumbra"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Local.Arandi"
+  ]
+ },
+ "iolin": {
+  "faction": "arandi",
+  "type": "hero",
+  "buildTime": 5.0,
+  "hp": 120.0,
+  "shields": 120.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "name": "I'olin",
+  "description": "Can create Singularity and Teleport herself over short distances.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "arandi-phoenix-guard": {
+  "faction": "arandi",
+  "type": "unit",
+  "hexiteCost": 225.0,
+  "fluxCost": 50.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 160.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 600.0,
+  "supply": 2.0,
+  "name": "Arandi Phoenix Guard",
+  "description": "Mobile ranged infantry whose attacks slows targets.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Medium",
+   "Attackable.Biological",
+   "Local.Arandi"
+  ]
+ },
+ "arandi-judgement": {
+  "faction": "arandi",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 200.0,
+  "buildTime": 20.0,
+  "buildCount": 1.0,
+  "tier": "T2",
+  "hp": 500.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 550.0,
+  "supply": 6.0,
+  "name": "Arandi Judgement",
+  "description": "Killed friendly units nearby spawn hallucination on death.",
+  "createdBy": [
+   "mercenary/arandi/building/arandi-penumbra"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Heavy",
+   "Local.Arandi.Judgement"
+  ]
+ },
+ "arandi-ethermancer": {
+  "faction": "arandi",
+  "type": "unit",
+  "hexiteCost": 50.0,
+  "fluxCost": 175.0,
+  "tier": "T2",
+  "hp": 200.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 500.0,
+  "supply": 5.0,
+  "name": "Arandi Ethermancer",
+  "description": "Can mind-control enemy units.",
+  "createdBy": [
+   "mercenary/arandi/building/arandi-penumbra"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Arandi.Nullseer"
+  ]
+ },
+ "arandi-chronowarper": {
+  "faction": "arandi",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 175.0,
+  "tier": "T3",
+  "hp": 350.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 500.0,
+  "supply": 6.0,
+  "name": "Arandi Chronowarper",
+  "description": "Flying unit that can enter phase mode, slowing enemy units in an area.",
+  "createdBy": [
+   "mercenary/arandi/building/arandi-penumbra"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Local.Arandi"
+  ]
+ },
+ "loikru": {
+  "faction": "chakru",
+  "type": "hero",
+  "buildTime": 5.0,
+  "hp": 300.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "name": "Loi'Kru",
+  "description": "Melee hero who transforms between a shielding Earth form and Healing water form.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy"
+  ]
+ },
+ "chakru-hatun": {
+  "faction": "chakru",
+  "type": "unit",
+  "hexiteCost": 125.0,
+  "fluxCost": 200.0,
+  "tier": "T3",
+  "hp": 1000.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 625.0,
+  "supply": 7.0,
+  "name": "Cha'Kru Hat'un",
+  "description": "Large melee unit that can create a Rift preventing unit movement.",
+  "createdBy": [
+   "mercenary/chakru/building/chakru-temple-of-stars"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.B",
+   "Attackable.Beast"
+  ]
+ },
+ "chakru-pako": {
+  "faction": "chakru",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 200.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 200.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 500.0,
+  "supply": 3.0,
+  "name": "Cha'Kru Pak'o",
+  "description": "Light infantry that heals allied biological units.",
+  "createdBy": [
+   "mercenary/chakru/building/chakru-temple-of-anqas"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.A"
+  ]
+ },
+ "chakru-ghost-crab": {
+  "faction": "chakru",
+  "type": "unit",
+  "hexiteCost": 75.0,
+  "fluxCost": 100.0,
+  "buildCount": 5.0,
+  "tier": "T1",
+  "hp": 60.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 650.0,
+  "supply": 1.0,
+  "name": "Cha'Kru Ghost Crab",
+  "description": "Light melee unit which explodes, dealing AoE damage.",
+  "createdBy": [
+   "mercenary/chakru/building/chakru-temple-of-stars"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.B",
+   "Attackable.Unit.Chakru.GhostCrab"
+  ]
+ },
+ "chakru-saqchi": {
+  "faction": "chakru",
+  "type": "unit",
+  "hexiteCost": 225.0,
+  "fluxCost": 125.0,
+  "buildCount": 2.0,
+  "tier": "T2",
+  "hp": 625.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 550.0,
+  "supply": 4.0,
+  "name": "Cha'Kru Saq'chi",
+  "description": "Slams ground every 4th attack - damaging and slowing nearby enemy units.",
+  "createdBy": [
+   "mercenary/chakru/building/chakru-temple-of-anqas"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Medium",
+   "Logic.ABES",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.A"
+  ]
+ },
+ "chakru-clakjaw": {
+  "faction": "chakru",
+  "type": "unit",
+  "hexiteCost": 225.0,
+  "fluxCost": 0.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 275.0,
+  "shields": 0.0,
+  "armor": 5.0,
+  "armorType": "heavy",
+  "speed": 500.0,
+  "supply": 3.0,
+  "name": "Cha'Kru Clakjaw",
+  "description": "Tanky armored unit which reduces incoming damage by 5.",
+  "createdBy": [
+   "mercenary/chakru/building/chakru-temple-of-stars"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.B",
+   "Attackable.Beast"
+  ]
+ },
+ "chakru-chaski": {
+  "faction": "chakru",
+  "type": "unit",
+  "hexiteCost": 250.0,
+  "fluxCost": 0.0,
+  "buildCount": 3.0,
+  "tier": "T1",
+  "hp": 200.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 575.0,
+  "supply": 3.0,
+  "name": "Cha'Kru Chas'ki",
+  "description": "Ranged warrior which moves faster out of combat. Attacks ground and air units.",
+  "createdBy": [
+   "mercenary/chakru/building/chakru-temple-of-anqas"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Attackable.Unit.Chakru.A"
+  ]
+ },
+ "endari-shade": {
+  "faction": "endari",
+  "type": "unit",
+  "hexiteCost": 225.0,
+  "fluxCost": 0.0,
+  "buildCount": 3.0,
+  "tier": "T1",
+  "hp": 225.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 700.0,
+  "supply": 2.0,
+  "name": "Endari Shade",
+  "description": "Fast melee unit which can phase through other units.",
+  "createdBy": [
+   "mercenary/endari/building/silent-hollow",
+   "mercenary/endari/unit/awoken-hollow"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari"
+  ]
+ },
+ "endari-needler": {
+  "faction": "endari",
+  "type": "unit",
+  "hexiteCost": 175.0,
+  "fluxCost": 25.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 225.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 650.0,
+  "supply": 2.0,
+  "name": "Endari Needler",
+  "description": "Ranged medium unit which pulls the spines out of itself to throw at the enemy. Attack speed slows down when out of spines. \nSpines recharge every 1.25 seconds.",
+  "createdBy": [
+   "mercenary/endari/building/silent-hollow",
+   "mercenary/endari/unit/awoken-hollow"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari"
+  ]
+ },
+ "endari-impaler": {
+  "faction": "endari",
+  "type": "unit",
+  "tier": "",
+  "hp": 500.0,
+  "shields": 0.0,
+  "armor": 2.0,
+  "armorType": "hero",
+  "speed": 500.0,
+  "name": "Endari Impaler",
+  "description": "Alternate form of Umbra. Lasts 20 seconds.",
+  "createdBy": [],
+  "tags": []
+ },
+ "endari-devourer": {
+  "faction": "endari",
+  "type": "unit",
+  "hexiteCost": 150.0,
+  "fluxCost": 200.0,
+  "tier": "T3",
+  "hp": 1200.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "heavy",
+  "speed": 400.0,
+  "supply": 8.0,
+  "name": "Endari Devourer",
+  "description": "Heavy unit with an area of effect attack. May use Devour.\nDevour: Eat a non-massive ground unit. While it digests, the Devourer does not attack and trails slime, dealing damage to any enemy it touches. The more hit points the devoured enemy has, the longer it takes to digest. If the Devourer is killed early the unit lives.",
+  "createdBy": [
+   "mercenary/endari/building/silent-hollow",
+   "mercenary/endari/unit/awoken-hollow"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Heavy",
+   "Attackable.Biological",
+   "Local.Endari"
+  ]
+ },
+ "awoken-hollow": {
+  "faction": "endari",
+  "type": "unit",
+  "tier": "T1",
+  "hp": 2000.0,
+  "shields": 0.0,
+  "armor": 1.0,
+  "armorType": "building",
+  "speed": 750.0,
+  "name": "Awoken Hollow",
+  "description": "Mobile flying form of Silent Hollow during Night.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Biological",
+   "Attackable.Building",
+   "Local.Endari",
+   "Research.Production.ShareLocation.Merc",
+   "Research.Requirements.Manager",
+   "Research.Requirements.Merc",
+   "Research.Requirements.Researcher",
+   "Unit.AutoControlGroup.Ignore",
+   "Unit.IgnoreAllArmySelect"
+  ]
+ },
+ "umbra": {
+  "faction": "endari",
+  "type": "hero",
+  "hexiteCost": 220.0,
+  "buildTime": 5.0,
+  "hp": 250.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "speed": 500.0,
+  "supply": 10.0,
+  "name": "Umbra",
+  "description": "Mobile hero who can cloak and jump to ambush enemies. Can temporarily transform into an Impaler, which deals devastating melee damage.",
+  "createdBy": [],
+  "tags": [
+   "Attackable.Unit.Hero",
+   "Logic.SpawnAtOldestSpawner",
+   "Attackable.Biological",
+   "Logic.NoVeterancy",
+   "Local.Endari"
+  ]
+ },
+ "endari-shadow-leech": {
+  "faction": "endari",
+  "type": "unit",
+  "hexiteCost": 100.0,
+  "fluxCost": 100.0,
+  "buildCount": 2.0,
+  "tier": "T1",
+  "hp": 120.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "light",
+  "speed": 600.0,
+  "supply": 1.0,
+  "name": "Endari Shadow Leech",
+  "description": "Attaches to one target at a time. On an enemy, slows it by 30% and deals 8 damage per second for 12 seconds. On an ally, grants 30% lifesteal and attack speed while still dealing 8 damage per second, lasting until the ally dies. If the target dies while attached, the Endari Shadow Leech detaches and can attack again.",
+  "createdBy": [
+   "mercenary/endari/building/silent-hollow",
+   "mercenary/endari/unit/awoken-hollow"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.Unit.Light",
+   "Attackable.ArmorType.Light",
+   "Attackable.Biological",
+   "Local.Endari.ShadowLeech"
+  ]
+ },
+ "endari-wyrm": {
+  "faction": "endari",
+  "type": "unit",
+  "hexiteCost": 125.0,
+  "fluxCost": 125.0,
+  "tier": "T2",
+  "hp": 300.0,
+  "shields": 0.0,
+  "armor": 0.0,
+  "armorType": "medium",
+  "speed": 650.0,
+  "supply": 5.0,
+  "name": "Endari Wyrm",
+  "description": "Endari flyer which can attack air and ground and cast Line Attack.",
+  "createdBy": [
+   "mercenary/endari/building/silent-hollow",
+   "mercenary/endari/unit/awoken-hollow"
+  ],
+  "tags": [
+   "Attackable.Unit.Troop",
+   "Attackable.FlyingUnit",
+   "Attackable.ArmorType.Medium",
+   "Local.Endari",
+   "Attackable.Biological"
+  ]
+ }
+}

@@ -1,0 +1,4884 @@
+{
+  "capturedAt": "2026-12-10T12:58:42.322428+00:00",
+  "buildId": "27273718",
+  "source": "live_ingame_public_s1",
+  "complete": false,
+  "overviewImage": "formation_proof/galmap_capture/overview/galaxy_full_stitched.png",
+  "overviewImages": [
+    "formation_proof/galmap_capture/overview/galaxy_center_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_east_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_eden_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_north_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_nw_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_se_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_south_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_sw_partial.png",
+    "formation_proof/galmap_capture/overview/galaxy_west_partial.png",
+    "formation_proof/galmap_capture/overview/overview_learn.png",
+    "formation_proof/galmap_capture/overview/overview_war.png",
+    "formation_proof/galmap_capture/overview/war_score.png",
+    "formation_proof/galmap_capture/overview/zoom_obsidian_homeworld.png",
+    "formation_proof/galmap_capture/overview/zoom_keeper_homeworld.png",
+    "formation_proof/galmap_capture/overview/zoom_eden_homeworld.png",
+    "formation_proof/galmap_capture/overview/overview_war_20261210.png",
+    "formation_proof/galmap_capture/overview/sweep_20261210_ne.png",
+    "formation_proof/galmap_capture/overview/sweep_20261210_east.png",
+    "formation_proof/galmap_capture/overview/sweep_20261210_nw_gamma.png",
+    "formation_proof/galmap_capture/overview/sweep_20261210_nw_neb.png",
+    "formation_proof/galmap_capture/overview/sweep_20261210_nw_crucible.png"
+  ],
+  "alliances": [
+    {
+      "name": "The Eden Accord",
+      "homeworld": "Eden's Heart",
+      "rank": 1,
+      "score": 170,
+      "planets": 24
+    },
+    {
+      "name": "The Keeper Council",
+      "homeworld": "The High Council",
+      "rank": 2,
+      "score": 130,
+      "planets": 16
+    },
+    {
+      "name": "The Obsidian Order",
+      "homeworld": "Obsidian Palace",
+      "rank": 3,
+      "score": 110,
+      "planets": 12
+    }
+  ],
+  "systems": [
+    {
+      "name": "Typhon's Call",
+      "nx": 0.24609929078014184,
+      "ny": 0.5923469387755103,
+      "px": 347,
+      "py": 1161,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_west_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 1149,
+        "py": 414,
+        "nx": 0.5984375,
+        "ny": 0.38333333333333336
+      },
+      "alliance": "The Keeper Council",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 10716084,
+        "The Eden Accord": 3675477,
+        "The Obsidian Order": 1397217,
+        "Pirate Warlords": 0
+      },
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv1_4_per_level": {
+          "1": "+1% Unit health and shields",
+          "2": "+1% Unit health and shields",
+          "3": "+1% Unit health and shields",
+          "4": "+1% Unit health and shields"
+        },
+        "lv5_text": "+1 unit health and shields regeneration rate",
+        "summary_category": "Unit health and shields",
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate",
+        "category": "Unit health and shields"
+      },
+      "planetBonus": "+10% unit max energy and regeneration",
+      "missions": null,
+      "connections": [
+        "Crimson Expanse",
+        "Nexus Prime",
+        "Nucleic Redux",
+        "The High Council"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/typhons-call.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate"
+    },
+    {
+      "name": "Devil's Trident",
+      "nx": 0.33617021276595743,
+      "ny": 0.6178571428571429,
+      "px": 474,
+      "py": 1211,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_center_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 974,
+        "py": 531,
+        "nx": 0.5072916666666667,
+        "ny": 0.49166666666666664
+      },
+      "alliance": "The Keeper Council",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 7139353,
+        "The Eden Accord": 3036323,
+        "The Obsidian Order": 943740,
+        "Neutral": 10000
+      },
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv1_4_per_level": {
+          "1": "+3% hero damage",
+          "2": "+3% hero damage",
+          "3": "+3% hero damage",
+          "4": "+3% hero damage"
+        },
+        "lv5_text": "-5% cooldown on heroes abilities",
+        "summary_category": "Hero damage",
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities",
+        "category": "Hero damage"
+      },
+      "planetBonus": "+15% cooldown reduction on Topbar abilities",
+      "missions": null,
+      "connections": [
+        "Crimson Expanse",
+        "Nucleic Redux",
+        "Void Star",
+        "Xenon Abyss"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/devils-trident.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate"
+    },
+    {
+      "name": "Void Star",
+      "nx": 0.38368794326241135,
+      "ny": 0.6602040816326531,
+      "px": 541,
+      "py": 1294,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_south_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 948,
+        "py": 526,
+        "nx": 0.49375,
+        "ny": 0.48703703703703705
+      },
+      "alliance": "The Keeper Council",
+      "occupationPointsDisplayed": {
+        "Alliance": 15679400,
+        "Xol": 5071926
+      },
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv1_4_per_level": {
+          "1": "+1% Unit health and shields",
+          "2": "+1% Unit health and shields",
+          "3": "+1% Unit health and shields",
+          "4": "+1% Unit health and shields"
+        },
+        "lv5_text": "+1 unit health and shields regeneration rate",
+        "summary_category": "Unit health and shields",
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate",
+        "category": "Unit health and shields"
+      },
+      "planetBonus": "+20 Topbar maximum energy",
+      "missions": null,
+      "connections": [
+        "Aquila Rift",
+        "Devil's Trident",
+        "Inferno's Edge Stronghold",
+        "Nucleic Redux",
+        "Tartarus Expanse",
+        "Xenon Abyss"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/void-star.png",
+      "logical_node_id": 24,
+      "position_id": "System_124",
+      "coordinateStatus": "registered_estimate",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Inferno's Edge Stronghold",
+      "nx": 0.4269503546099291,
+      "ny": 0.6112244897959184,
+      "px": 602,
+      "py": 1198,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_south_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 1010,
+        "py": 431,
+        "nx": 0.5260416666666666,
+        "ny": 0.3990740740740741
+      },
+      "alliance": "Xol",
+      "occupationPointsDisplayed": {
+        "Alliance": 7416154,
+        "Xol": 15000000
+      },
+      "role": "stronghold",
+      "markers": [
+        "stronghold",
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv1_4_per_level": {
+          "1": "+5% turret damage.",
+          "2": "+5% turret damage.",
+          "3": "+5% turret damage.",
+          "4": "+5% turret damage."
+        },
+        "lv5_text": "+10% Attack speed.",
+        "summary_category": "Turret damage",
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed.",
+        "category": "Turret damage"
+      },
+      "planetBonus": "+75 Starting Flux",
+      "missions": null,
+      "connections": [
+        "Leviathan's Wake",
+        "Shattered Light",
+        "Tartarus Expanse",
+        "Void Star",
+        "Xenon Abyss"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/infernos-edge-stronghold.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate"
+    },
+    {
+      "name": "The High Council",
+      "nx": 0.19787234042553192,
+      "ny": 0.6301020408163265,
+      "px": 279,
+      "py": 1235,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_center_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 779,
+        "py": 555,
+        "nx": 0.40572916666666664,
+        "ny": 0.5138888888888888
+      },
+      "alliance": "The Keeper Council",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 53899052,
+        "The Eden Accord": 6788603,
+        "The Obsidian Order": 3023894,
+        "Neutral": 10000
+      },
+      "role": "homeworld",
+      "markers": [
+        "homeworld",
+        "shop",
+        "shipyard"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv1_4_per_level": {
+          "1": "+1 Topbar starting energy",
+          "2": "+1 Topbar starting energy",
+          "3": "+1 Topbar starting energy",
+          "4": "+1 Topbar starting energy"
+        },
+        "lv5_text": "+2 Topbar starting and +5 Topbar maximum energy",
+        "summary_category": "Topbar energy",
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+12% hero damage, health and shields",
+      "missions": {
+        "modeDisplayed": "PLAY CO-OP",
+        "difficultyDisplayed": "BRUTAL +100%",
+        "mapDisplayed": "RANDOM MAP +25%",
+        "totalXpBonusDisplayed": "+150%",
+        "firstWinOfDayDisplayed": "+1,500 XP READY"
+      },
+      "connections": [
+        "Artemis Grotto",
+        "Glittering Hope",
+        "Neera's Gift",
+        "Nexus Prime",
+        "Typhon's Call"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/the-high-council.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate"
+    },
+    {
+      "name": "Stronghold Tau",
+      "nx": 0.19645390070921986,
+      "ny": 0.48775510204081635,
+      "px": 277,
+      "py": 956,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_nw_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 955,
+        "py": 563,
+        "nx": 0.4973958333333333,
+        "ny": 0.5212962962962963
+      },
+      "alliance": "The Keeper Council",
+      "occupationPointsDisplayed": {
+        "Alliance": 8267451,
+        "Xol": 4675672
+      },
+      "role": "stronghold",
+      "markers": [
+        "stronghold"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv1_4_per_level": {
+          "1": "+5% turret damage.",
+          "2": "+5% turret damage.",
+          "3": "+5% turret damage.",
+          "4": "+5% turret damage."
+        },
+        "lv5_text": "+10% Attack speed.",
+        "summary_category": "Turret damage",
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed.",
+        "category": "Turret damage"
+      },
+      "planetBonus": "+50 Starting Flux",
+      "missions": null,
+      "connections": [
+        "Nexus Prime",
+        "Occam's Abode",
+        "Raider's Reef"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/stronghold-tau.png",
+      "logical_node_id": 5,
+      "position_id": "System_105",
+      "coordinateStatus": "registered_estimate",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Raider's Reef",
+      "nx": 0.23333333333333334,
+      "ny": 0.4188775510204082,
+      "px": 329,
+      "py": 821,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_north_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 936,
+        "py": 545,
+        "nx": 0.4875,
+        "ny": 0.5046296296296297
+      },
+      "alliance": "The Eden Accord",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 4556365,
+        "The Eden Accord": 5017069,
+        "The Obsidian Order": 555828,
+        "Neutral": 10000
+      },
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv1_4_per_level": {
+          "1": "+2% building health and shields",
+          "2": "+2% building health and shields",
+          "3": "+2% building health and shields",
+          "4": "+2% building health and shields"
+        },
+        "lv5_text": "+5% building health and shields",
+        "summary_category": "Building health and shields",
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields",
+        "category": "Building health and shields"
+      },
+      "planetBonus": "+5 Topbar maximum energy",
+      "missions": null,
+      "connections": [
+        "Gamma Swarm",
+        "Stronghold Tau"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/raiders-reef.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate"
+    },
+    {
+      "name": "Eden's Heart",
+      "nx": 0.5219858156028369,
+      "ny": 0.25357142857142856,
+      "px": 736,
+      "py": 497,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_eden_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 960,
+        "py": 540,
+        "nx": 0.5,
+        "ny": 0.5
+      },
+      "alliance": "The Eden Accord",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 767784,
+        "The Eden Accord": 55767268,
+        "The Obsidian Order": 685129,
+        "Neutral": 10000
+      },
+      "role": "homeworld",
+      "markers": [
+        "homeworld",
+        "shop",
+        "shipyard"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv1_4_per_level": {
+          "1": "+5% unit max energy and regeneration",
+          "2": "-3% unit ability cooldown (does not affect heroes)",
+          "3": "+5% unit max energy and regeneration",
+          "4": "-3% unit ability cooldown (does not affect heroes)"
+        },
+        "lv5_text": null,
+        "summary_category": "Unit energy and ability cooldown",
+        "lv5_visible_prefix": "+10% unit max energy and regeneration, -5% unit ability",
+        "notes": "Second line is clipped in the client; full text was not verified.",
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+9% hero damage, health and shields",
+      "missions": null,
+      "connections": [
+        "Ashes of Revenge",
+        "Proxima Prime",
+        "Yellow Dawn"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/edens-heart.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate",
+      "recaptureScreenshot": "formation_proof/galmap_capture/planets/edens-heart-live.jpg"
+    },
+    {
+      "name": "Stronghold Nova Centauri",
+      "nx": 0.4049645390070922,
+      "ny": 0.2714285714285714,
+      "px": 571,
+      "py": 532,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_eden_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 776,
+        "py": 589,
+        "nx": 0.4041666666666667,
+        "ny": 0.5453703703703704
+      },
+      "alliance": "The Eden Accord",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 2554621,
+        "The Eden Accord": 20101692,
+        "The Obsidian Order": 835085,
+        "Neutral": 10000
+      },
+      "role": "stronghold",
+      "markers": [
+        "stronghold",
+        "shop"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv1_4_per_level": {
+          "1": "+1 Topbar starting energy",
+          "2": "+1 Topbar starting energy",
+          "3": "+1 Topbar starting energy",
+          "4": "+1 Topbar starting energy"
+        },
+        "lv5_text": "+2 Topbar starting and +5 Topbar maximum energy",
+        "summary_category": "Topbar energy",
+        "systemTypeText": "Homeworld System - The Eden Accord.",
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+0.1 Topbar regeneration rate",
+      "missions": null,
+      "connections": [
+        "Aurora Vale",
+        "Proxima Prime",
+        "Solaris Reach",
+        "Yellow Dawn"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/stronghold-nova-centauri.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate"
+    },
+    {
+      "name": "Endless Wastes",
+      "nx": 0.2524822695035461,
+      "ny": 0.2903061224489796,
+      "px": 356,
+      "py": 569,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/extra/black-dust-blocked-northeast.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 943,
+        "py": 545,
+        "nx": 0.49114583333333334,
+        "ny": 0.5046296296296297
+      },
+      "alliance": "The Eden Accord",
+      "occupationPointsDisplayed": {
+        "Alliance": 15218954,
+        "Xol": 4747831
+      },
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv1_4_per_level": {
+          "1": "+1% Production speed for buildings",
+          "2": "+1% Production speed for buildings",
+          "3": "+1% Production speed for buildings",
+          "4": "+1% Production speed for buildings"
+        },
+        "lv5_text": "+5% Production speed for buildings",
+        "summary_category": "Building production speed",
+        "lv1_4": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv5": "+5% Production speed for buildings",
+        "category": "Building production speed"
+      },
+      "planetBonus": "+50 Starting Hexite",
+      "missions": null,
+      "connections": [
+        "Aurora Vale",
+        "Gamma Swarm",
+        "Nebulon Drift",
+        "Uanachian Whirlpool"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/endless-wastes.png",
+      "logical_node_id": 13,
+      "position_id": "System_113",
+      "coordinateStatus": "registered_estimate",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Stellar Forge",
+      "nx": 0.5148936170212766,
+      "ny": 0.5239795918367347,
+      "px": 726,
+      "py": 1027,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_east_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 949,
+        "py": 526,
+        "nx": 0.4942708333333333,
+        "ny": 0.48703703703703705
+      },
+      "alliance": "The Eden Accord",
+      "occupationPointsDisplayed": {
+        "Alliance": 7045346,
+        "Xol": 3849871
+      },
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv1_4_per_level": {
+          "1": "+2 max supply",
+          "2": "+2 max supply",
+          "3": "+2 max supply",
+          "4": "+2 max supply"
+        },
+        "lv5_text": "+5 Starting and Max Supply.",
+        "summary_category": "Supply",
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply.",
+        "category": "Supply"
+      },
+      "planetBonus": "+75 Starting Flux",
+      "missions": null,
+      "connections": [
+        "Galactic Zenith",
+        "Lambda Gateway",
+        "Stronghold Cronus"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/stellar-forge.png",
+      "logical_node_id": 22,
+      "position_id": "System_122",
+      "coordinateStatus": "registered_estimate",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Obsidian Palace",
+      "nx": 0.6907801418439716,
+      "ny": 0.7056122448979592,
+      "px": 974,
+      "py": 1383,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_se_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 959,
+        "py": 523,
+        "nx": 0.49947916666666664,
+        "ny": 0.4842592592592593
+      },
+      "alliance": "The Obsidian Order",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 334251,
+        "The Eden Accord": 1848705,
+        "The Obsidian Order": 18742428,
+        "Neutral": 10000
+      },
+      "role": "homeworld",
+      "markers": [
+        "homeworld",
+        "shop",
+        "shipyard"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv1_4_per_level": {
+          "1": "+2% building health and shields",
+          "2": "+2% building health and shields",
+          "3": "+2% building health and shields",
+          "4": "+2% building health and shields"
+        },
+        "lv5_text": "+5% building health and shields",
+        "summary_category": "Building health and shields",
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields",
+        "category": "Building health and shields"
+      },
+      "planetBonus": "+10% cooldown reduction on Topbar abilities",
+      "missions": null,
+      "connections": [
+        "Forge of Souls",
+        "Ivory Fields",
+        "Starless Sky",
+        "Steel Depths",
+        "Wild's End"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/obsidian-palace.png",
+      "logical_node_id": 68,
+      "position_id": "TemplateNode_68",
+      "coordinateStatus": "registered_estimate",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Ivory Fields",
+      "nx": 0.6851063829787234,
+      "ny": 0.7658163265306123,
+      "px": 966,
+      "py": 1501,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_sw_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 959,
+        "py": 523,
+        "nx": 0.49947916666666664,
+        "ny": 0.4842592592592593
+      },
+      "alliance": "The Obsidian Order",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 741834,
+        "The Eden Accord": 2531825,
+        "The Obsidian Order": 13249305,
+        "Neutral": 10000
+      },
+      "role": "homeworld system",
+      "markers": [
+        "shop"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv1_4_per_level": {
+          "1": "+5% unit max energy and regeneration",
+          "2": "-3% unit ability cooldown (does not affect heroes)",
+          "3": "+5% unit max energy and regeneration",
+          "4": "-3% unit ability cooldown (does not affect heroes)"
+        },
+        "lv5_text": null,
+        "summary_category": "Unit energy and ability cooldown",
+        "lv5_visible_prefix": "+10% unit max energy and regeneration, -5% unit ability",
+        "notes": "Second line is clipped in the client; full text was not verified.",
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+50 Starting Flux",
+      "missions": null,
+      "connections": [
+        "Obsidian Palace",
+        "Starless Sky"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/ivory-fields.png",
+      "logical_node_id": 69,
+      "position_id": "TemplateNode_69",
+      "coordinateStatus": "registered_estimate",
+      "recaptureScreenshot": "formation_proof/galmap_capture/planets/ivory-fields-live.jpg",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Noxious Energy",
+      "nx": 0.4432624113475177,
+      "ny": 0.8510204081632653,
+      "px": 625,
+      "py": 1668,
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/galaxy_sw_partial.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 620,
+        "py": 684,
+        "nx": 0.3229166666666667,
+        "ny": 0.6333333333333333
+      },
+      "alliance": "The Obsidian Order",
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 13777295,
+        "The Eden Accord": 2754040,
+        "The Obsidian Order": 27813026,
+        "Neutral": 10000
+      },
+      "role": "side",
+      "markers": [
+        "shop"
+      ],
+      "systemMastery": {
+        "lv1_4_text": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv1_4_per_level": {
+          "1": "+0.5 unit vision range",
+          "2": "+0.5 unit vision range",
+          "3": "+0.5 unit vision range",
+          "4": "+0.5 unit vision range"
+        },
+        "lv5_text": "+0.1 unit attack range",
+        "summary_category": "Unit vision and range",
+        "lv1_4": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv5": "+0.1 unit attack range",
+        "category": "Unit vision and range"
+      },
+      "planetBonus": "+6% hero damage, health and shields",
+      "missions": null,
+      "connections": [
+        "Draconis Reach",
+        "Gelid Storm",
+        "Xenthic Fields"
+      ],
+      "screenshot": "formation_proof/galmap_capture/planets/noxious-energy.png",
+      "logical_node_id": null,
+      "position_id": null,
+      "coordinateStatus": "registered_estimate"
+    },
+    {
+      "name": "Stronghold Atlas",
+      "alliance": "The Obsidian Order",
+      "role": "homeworld_system",
+      "markers": [
+        "stronghold"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities",
+        "category": "Hero damage"
+      },
+      "planetBonus": "+5 Topbar starting energy",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 49552,
+        "The Eden Accord": 87838,
+        "The Obsidian Order": 617473,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/stronghold-atlas.jpg",
+      "px": 1064,
+      "py": 1222,
+      "nx": 0.7546099290780142,
+      "ny": 0.6234693877551021,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Heigen Stream",
+        "Idal's Word",
+        "Steel Depths",
+        "Wild's End"
+      ],
+      "logical_node_id": 16,
+      "position_id": "System_116",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Heigen Stream",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+5% unit max energy and regeneration",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 1255600,
+        "Xol": 4870774
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/heigen-stream.jpg",
+      "px": 1182,
+      "py": 1127,
+      "nx": 0.8382978723404255,
+      "ny": 0.575,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Stronghold Atlas"
+      ],
+      "logical_node_id": 30,
+      "position_id": "TemplateNode_30",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Idal's Word",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate",
+        "category": "Hero health and shields"
+      },
+      "planetBonus": "+6% hero damage, health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 3699953,
+        "Xol": 3934394
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/idals-word.jpg",
+      "px": 1042,
+      "py": 1018,
+      "nx": 0.7390070921985815,
+      "ny": 0.5193877551020408,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Corundum Dream",
+        "Stronghold Atlas",
+        "Sullen Dwarf"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "The Undergrowth",
+      "alliance": "The Eden Accord",
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply.",
+        "category": "Supply"
+      },
+      "planetBonus": "+50 Starting Flux",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 5790787,
+        "Xol": 4306202
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/the-undergrowth.jpg",
+      "px": 764,
+      "py": 675,
+      "nx": 0.5418439716312057,
+      "ny": 0.34438775510204084,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Lights Bounty",
+        "Negative Ion",
+        "Orion's Gate",
+        "Proxima Prime"
+      ],
+      "logical_node_id": 62,
+      "position_id": "TemplateNode_62",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Ashes of Revenge",
+      "alliance": "The Eden Accord",
+      "role": null,
+      "markers": [
+        "shop"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate",
+        "category": "Unit health and shields"
+      },
+      "planetBonus": "+100 Starting Hexite",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 1586992,
+        "The Eden Accord": 17711540,
+        "The Obsidian Order": 1080856,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/ashes-of-revenge.jpg",
+      "px": 840,
+      "py": 484,
+      "nx": 0.5957446808510638,
+      "ny": 0.24693877551020407,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Eden's Heart",
+        "Lights Bounty"
+      ],
+      "logical_node_id": 11,
+      "position_id": "System_111",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Lights Bounty",
+      "alliance": "The Eden Accord",
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+5 Topbar starting energy",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 1662963,
+        "The Eden Accord": 8863697,
+        "The Obsidian Order": 1250673,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/lights-bounty.jpg",
+      "px": 871,
+      "py": 615,
+      "nx": 0.6177304964539007,
+      "ny": 0.3137755102040816,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Ashes of Revenge",
+        "Stronghold Orion",
+        "The Undergrowth"
+      ],
+      "logical_node_id": 49,
+      "position_id": "TemplateNode_49",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Proxima Prime",
+      "alliance": "The Eden Accord",
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed.",
+        "category": "Turret damage"
+      },
+      "planetBonus": "+0.5 unit vision and attack range",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 1852882,
+        "The Eden Accord": 12855678,
+        "The Obsidian Order": 927259,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/proxima-prime.jpg",
+      "px": 682,
+      "py": 595,
+      "nx": 0.4836879432624113,
+      "ny": 0.30357142857142855,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Eden's Heart",
+        "Stronghold Nova Centauri",
+        "The Undergrowth",
+        "Yellow Dawn"
+      ],
+      "logical_node_id": 63,
+      "position_id": "TemplateNode_63",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Yellow Dawn",
+      "alliance": "The Eden Accord",
+      "role": "homeworld_system",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate",
+        "category": "Hero health and shields"
+      },
+      "planetBonus": "+10 max supply",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 632401,
+        "The Eden Accord": 4085618,
+        "The Obsidian Order": 680890,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/yellow-dawn.jpg",
+      "px": 636,
+      "py": 504,
+      "nx": 0.451063829787234,
+      "ny": 0.2571428571428571,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Eden's Heart",
+        "Proxima Prime",
+        "Stronghold Nova Centauri"
+      ],
+      "logical_node_id": 64,
+      "position_id": "TemplateNode_64",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Aurora Vale",
+      "alliance": "The Eden Accord",
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply.",
+        "category": "Supply"
+      },
+      "planetBonus": "+2% Unit health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 6298450,
+        "Xol": 4654301
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/aurora-vale.jpg",
+      "px": 460,
+      "py": 507,
+      "nx": 0.3262411347517731,
+      "ny": 0.2586734693877551,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Beta Clarity",
+        "Endless Wastes",
+        "Stronghold Nova Centauri"
+      ],
+      "logical_node_id": 50,
+      "position_id": "TemplateNode_50",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Uanachian Whirlpool",
+      "alliance": "The Eden Accord",
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+3 Topbar starting energy",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 2321133,
+        "The Eden Accord": 7313334,
+        "The Obsidian Order": 1022715,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/uanachian-whirlpool.jpg",
+      "px": 269,
+      "py": 669,
+      "nx": 0.19078014184397163,
+      "ny": 0.3413265306122449,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Endless Wastes",
+        "Gamma Swarm",
+        "Occam's Abode"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Gamma Swarm",
+      "alliance": "The Eden Accord",
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+5% cooldown reduction on Topbar abilities",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 76933,
+        "The Eden Accord": 891228,
+        "The Obsidian Order": 110607,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/gamma-swarm.jpg",
+      "px": 335,
+      "py": 711,
+      "nx": 0.2375886524822695,
+      "ny": 0.36275510204081635,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Endless Wastes",
+        "Hyperion Nebula",
+        "Nebulon Drift",
+        "Occam's Abode",
+        "Raider's Reef",
+        "Uanachian Whirlpool"
+      ],
+      "logical_node_id": 12,
+      "position_id": "System_112",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Hyperion Nebula",
+      "alliance": "The Eden Accord",
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities",
+        "category": "Hero damage"
+      },
+      "planetBonus": "+25 Starting Flux",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 2512484,
+        "The Eden Accord": 9899752,
+        "The Obsidian Order": 968200,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/hyperion-nebula.jpg",
+      "px": 431,
+      "py": 749,
+      "nx": 0.3056737588652482,
+      "ny": 0.3821428571428571,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Epsilon Arc",
+        "Gamma Swarm",
+        "Nebulon Drift",
+        "The Crucible"
+      ],
+      "logical_node_id": 9,
+      "position_id": "System_109",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Epsilon Arc",
+      "alliance": "The Eden Accord",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+20% unit max energy and regeneration",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 14335802,
+        "Xol": 8193201
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/epsilon-arc.jpg",
+      "px": 464,
+      "py": 860,
+      "nx": 0.32907801418439714,
+      "ny": 0.4387755102040816,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Celestial Forge Stronghold",
+        "Hyperion Nebula",
+        "Magnetic Folly",
+        "Scarlett Ire"
+      ],
+      "logical_node_id": 81,
+      "position_id": "TemplateNode_81",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Occam's Abode",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate",
+        "category": "Hero health and shields"
+      },
+      "planetBonus": "+5 max supply",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 3356984,
+        "Xol": 3424412
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/occams-abode.jpg",
+      "px": 265,
+      "py": 824,
+      "nx": 0.1879432624113475,
+      "ny": 0.4204081632653061,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Gamma Swarm",
+        "Stronghold Tau",
+        "Uanachian Whirlpool"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Nexus Prime",
+      "alliance": "The Keeper Council",
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields",
+        "category": "Building health and shields"
+      },
+      "planetBonus": "+0.5 unit vision and attack range",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 9517031,
+        "Xol": 4434388
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/nexus-prime.jpg",
+      "px": 278,
+      "py": 1076,
+      "nx": 0.1971631205673759,
+      "ny": 0.5489795918367347,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Artemis Grotto",
+        "Stronghold Tau",
+        "The High Council",
+        "Typhon's Call"
+      ],
+      "logical_node_id": 6,
+      "position_id": "System_106",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Neera's Gift",
+      "alliance": "The Keeper Council",
+      "role": "homeworld_system",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate",
+        "category": "Unit health and shields"
+      },
+      "planetBonus": "+5 Topbar starting energy",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 9532715,
+        "The Eden Accord": 3142377,
+        "The Obsidian Order": 1390148,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/neeras-gift.jpg",
+      "px": 244,
+      "py": 1342,
+      "nx": 0.17304964539007092,
+      "ny": 0.6846938775510204,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Glittering Hope",
+        "Stronghold Leo",
+        "The High Council"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Glittering Hope",
+      "alliance": "The Keeper Council",
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv5": "+5% Production speed for buildings",
+        "category": "Building production speed"
+      },
+      "planetBonus": "+10 max supply",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 7431789,
+        "The Eden Accord": 1714971,
+        "The Obsidian Order": 1391150,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/glittering-hope.jpg",
+      "px": 315,
+      "py": 1345,
+      "nx": 0.22340425531914893,
+      "ny": 0.6862244897959183,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Neera's Gift",
+        "Stronghold Leo",
+        "The High Council"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Stronghold Leo",
+      "alliance": "The Keeper Council",
+      "role": "stronghold",
+      "markers": [
+        "stronghold"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities",
+        "category": "Hero damage"
+      },
+      "planetBonus": "+100 Starting Hexite",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 8324782,
+        "The Eden Accord": 3497711,
+        "The Obsidian Order": 1058104,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/stronghold-leo.jpg",
+      "px": 278,
+      "py": 1447,
+      "nx": 0.1971631205673759,
+      "ny": 0.738265306122449,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Glittering Hope",
+        "Neera's Gift",
+        "Pleiades Cluster"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Pleiades Cluster",
+      "alliance": "The Keeper Council",
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+5 max supply",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 6163326,
+        "Xol": 2151536
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/pleiades-cluster.jpg",
+      "px": 404,
+      "py": 1475,
+      "nx": 0.2865248226950355,
+      "ny": 0.7525510204081632,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Aquila Rift",
+        "Magenta Bloom",
+        "Stronghold Leo"
+      ],
+      "logical_node_id": 43,
+      "position_id": "TemplateNode_43",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Calm Belt",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+2% Unit health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 880771,
+        "Xol": 4479508
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/calm-belt.jpg",
+      "px": 633,
+      "py": 1453,
+      "nx": 0.44893617021276594,
+      "ny": 0.7413265306122448,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Aquila Rift",
+        "Burning Cairn",
+        "Draconis Reach",
+        "Stronghold Vega"
+      ],
+      "logical_node_id": 34,
+      "position_id": "TemplateNode_34",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Stronghold Vega",
+      "alliance": "The Obsidian Order",
+      "role": "stronghold",
+      "markers": [
+        "stronghold"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed.",
+        "category": "Turret damage"
+      },
+      "planetBonus": "+9% hero damage, health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 14558471,
+        "Xol": 3497888
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/stronghold-vega.jpg",
+      "px": 753,
+      "py": 1458,
+      "nx": 0.5340425531914894,
+      "ny": 0.7438775510204082,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Calm Belt",
+        "Gelid Storm",
+        "Starless Sky"
+      ],
+      "logical_node_id": 29,
+      "position_id": "TemplateNode_29",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Starless Sky",
+      "alliance": "The Obsidian Order",
+      "role": "homeworld_system",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv5": "+5% Production speed for buildings",
+        "category": "Building production speed"
+      },
+      "planetBonus": "+100 Starting Hexite",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 6163905,
+        "Xol": 3870799
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/starless-sky.jpg",
+      "px": 864,
+      "py": 1444,
+      "nx": 0.6127659574468085,
+      "ny": 0.736734693877551,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Forge of Souls",
+        "Ivory Fields",
+        "Obsidian Palace",
+        "Stronghold Vega"
+      ],
+      "logical_node_id": 28,
+      "position_id": "TemplateNode_28",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Wild's End",
+      "alliance": "The Obsidian Order",
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply.",
+        "category": "Supply"
+      },
+      "planetBonus": "+10 max supply",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 4620702,
+        "Xol": 158573
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/wilds-end.jpg",
+      "px": 964,
+      "py": 1275,
+      "nx": 0.6836879432624113,
+      "ny": 0.6505102040816326,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Forge of Souls",
+        "Obsidian Palace",
+        "Steel Depths",
+        "Stronghold Atlas"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Steel Depths",
+      "alliance": "Xol",
+      "role": "homeworld_system",
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv5": "+5% Production speed for buildings",
+        "category": "Building production speed"
+      },
+      "planetBonus": "+10% unit max energy and regeneration",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 523530,
+        "Xol": 656825
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/steel-depths.jpg",
+      "px": 1067,
+      "py": 1325,
+      "nx": 0.7567375886524823,
+      "ny": 0.6760204081632653,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Obsidian Palace",
+        "Stronghold Atlas",
+        "Wild's End"
+      ],
+      "logical_node_id": 48,
+      "position_id": "TemplateNode_48",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Ebony Keep",
+      "alliance": "Xol",
+      "role": null,
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv5": "+5% Production speed for buildings",
+        "category": "Building production speed"
+      },
+      "planetBonus": "+0.15 Topbar regeneration rate",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 2687431,
+        "Xol": 2693590
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/ebony-keep.jpg",
+      "px": 880,
+      "py": 1189,
+      "nx": 0.624113475177305,
+      "ny": 0.6066326530612245,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Erebus Deep",
+        "Forge of Souls",
+        "Helios Crossing",
+        "Vulcan's Breath"
+      ],
+      "logical_node_id": 70,
+      "position_id": "TemplateNode_70",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Vulcan's Breath",
+      "alliance": "Xol",
+      "role": "core",
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+20% unit max energy and regeneration",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 873863,
+        "Xol": 3067056
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/vulcans-breath.jpg",
+      "px": 820,
+      "py": 1113,
+      "nx": 0.5815602836879432,
+      "ny": 0.5678571428571428,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Ebony Keep",
+        "Erebus Deep",
+        "Helios Crossing",
+        "Stronghold Cronus"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Helios Crossing",
+      "alliance": "Xol",
+      "role": "core",
+      "markers": [
+        "xol"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+6% Unit health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 261487,
+        "Xol": 1880332
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/helios-crossing.jpg",
+      "px": 829,
+      "py": 1227,
+      "nx": 0.5879432624113475,
+      "ny": 0.6260204081632653,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Ebony Keep",
+        "Forge of Souls",
+        "Vulcan's Breath"
+      ],
+      "logical_node_id": 44,
+      "position_id": "TemplateNode_44",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Tartarus Expanse",
+      "alliance": "Xol",
+      "role": "core",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities",
+        "category": "Hero damage"
+      },
+      "planetBonus": "+12% hero damage, health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 12999510,
+        "Xol": 15156472
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/tartarus-expanse.jpg",
+      "px": 687,
+      "py": 1262,
+      "nx": 0.48723404255319147,
+      "ny": 0.6438775510204081,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Aquila Rift",
+        "Inferno's Edge Stronghold",
+        "Leviathan's Wake",
+        "Void Star"
+      ],
+      "logical_node_id": 72,
+      "position_id": "TemplateNode_72",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Xenon Abyss",
+      "alliance": "The Keeper Council",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+10 Topbar starting energy",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 10906594,
+        "Xol": 241466
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/xenon-abyss.jpg",
+      "px": 529,
+      "py": 1184,
+      "nx": 0.375177304964539,
+      "ny": 0.6040816326530613,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Devil's Trident",
+        "Inferno's Edge Stronghold",
+        "Shattered Light",
+        "Void Star"
+      ],
+      "logical_node_id": 45,
+      "position_id": "TemplateNode_45",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Aquila Rift",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields",
+        "category": "Building health and shields"
+      },
+      "planetBonus": "+0.05 Topbar regeneration rate",
+      "missions": {
+        "options": [
+          "Play With AI",
+          "Play Co-op"
+        ],
+        "difficulty": "Brutal +100%",
+        "map": "Random Map +25%",
+        "totalXpBonus": "+150%",
+        "screenshot": "formation_proof/galmap_capture/planets/aquila-rift-arrived.jpg"
+      },
+      "occupationPointsDisplayed": {
+        "Alliance": 6102723,
+        "Xol": 15000000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/aquila-rift.jpg",
+      "px": 513,
+      "py": 1395,
+      "nx": 0.3638297872340426,
+      "ny": 0.7117346938775511,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Burning Cairn",
+        "Calm Belt",
+        "Pleiades Cluster",
+        "Tartarus Expanse",
+        "Void Star"
+      ],
+      "logical_node_id": 40,
+      "position_id": "TemplateNode_40",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Nucleic Redux",
+      "alliance": "The Keeper Council",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy",
+          "+1 Topbar starting energy"
+        ],
+        "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+        "category": "Topbar energy"
+      },
+      "planetBonus": "+20 max supply",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 9282846,
+        "The Eden Accord": 2815595,
+        "The Obsidian Order": 1356088,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/nucleic-redux.jpg",
+      "px": 389,
+      "py": 1227,
+      "nx": 0.27588652482269505,
+      "ny": 0.6260204081632653,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Crimson Expanse",
+        "Devil's Trident",
+        "Typhon's Call",
+        "Void Star"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Crimson Expanse",
+      "alliance": "The Keeper Council",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate",
+        "category": "Hero health and shields"
+      },
+      "planetBonus": "+20 Topbar maximum energy",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 3885496,
+        "The Eden Accord": 1778796,
+        "The Obsidian Order": 405135,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/crimson-expanse.jpg",
+      "px": 404,
+      "py": 1162,
+      "nx": 0.2865248226950355,
+      "ny": 0.5928571428571429,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Devil's Trident",
+        "Nucleic Redux",
+        "Typhon's Call"
+      ],
+      "logical_node_id": 23,
+      "position_id": "System_123",
+      "parquetNameEvidence": "unique_historical"
+    },
+    {
+      "name": "Artemis Grotto",
+      "alliance": "The Keeper Council",
+      "role": "homeworld_system",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv5": "+0.1 unit attack range",
+        "category": "Unit vision and range"
+      },
+      "planetBonus": "+4% Unit health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 13074955,
+        "The Eden Accord": 2973032,
+        "The Obsidian Order": 1619086,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/artemis-grotto.jpg",
+      "px": 204,
+      "py": 1160,
+      "nx": 0.14468085106382977,
+      "ny": 0.5918367346938775,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Nexus Prime",
+        "The High Council"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Solaris Reach",
+      "alliance": "The Eden Accord",
+      "role": "side",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed.",
+        "category": "Turret damage"
+      },
+      "planetBonus": "+5% unit max energy and regeneration",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 1095726,
+        "The Eden Accord": 7439373,
+        "The Obsidian Order": 764085,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/solaris-reach.jpg",
+      "px": 545,
+      "py": 615,
+      "nx": 0.38652482269503546,
+      "ny": 0.3137755102040816,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Beta Clarity",
+        "Stronghold Nova Centauri"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Orion's Gate",
+      "alliance": "The Eden Accord",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)",
+          "+5% unit max energy and regeneration",
+          "-3% unit ability cooldown (does not affect heroes)"
+        ],
+        "lv5": null,
+        "category": "Unit energy and ability cooldown",
+        "lv5Status": "clipped_in_client",
+        "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+        "lv5_clipped": true
+      },
+      "planetBonus": "+12% hero damage, health and shields",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 46654,
+        "The Eden Accord": 905561,
+        "The Obsidian Order": 146201,
+        "Neutral": 10000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/orions-gate.jpg",
+      "px": 657,
+      "py": 706,
+      "nx": 0.46595744680851064,
+      "ny": 0.36020408163265305,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Negative Ion",
+        "Sigma Vortex",
+        "The Crucible",
+        "The Undergrowth"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Negative Ion",
+      "alliance": "The Eden Accord",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate",
+        "category": "Hero health and shields"
+      },
+      "planetBonus": "+0.15 Topbar regeneration rate",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 4892499,
+        "Xol": 3156783
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/negative-ion.jpg",
+      "px": 727,
+      "py": 764,
+      "nx": 0.5156028368794326,
+      "ny": 0.38979591836734695,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Orion's Gate",
+        "Sigma Vortex",
+        "The Undergrowth"
+      ],
+      "logical_node_id": 75,
+      "position_id": "TemplateNode_75",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Burning Cairn",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate",
+        "category": "Unit health and shields"
+      },
+      "planetBonus": "+5% cooldown reduction on Topbar abilities",
+      "missions": {
+        "options": [
+          "Play With AI",
+          "Play Co-op"
+        ],
+        "difficulty": "Brutal +100%",
+        "map": "Random Map +25%",
+        "totalXpBonus": "+150%",
+        "screenshot": "formation_proof/galmap_capture/planets/burning-cairn-arrived.jpg"
+      },
+      "occupationPointsDisplayed": {
+        "Alliance": 16683569,
+        "Xol": 18651056
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/burning-cairn.jpg",
+      "px": 553,
+      "py": 1491,
+      "nx": 0.3921985815602837,
+      "ny": 0.7607142857142857,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Aquila Rift",
+        "Calm Belt",
+        "Zeta Horizon"
+      ],
+      "logical_node_id": 39,
+      "position_id": "TemplateNode_39",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Zeta Horizon",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv5": "+0.1 unit attack range",
+        "category": "Unit vision and range"
+      },
+      "planetBonus": "+0.25 unit vision and attack range",
+      "missions": {
+        "options": [
+          "Play With AI",
+          "Play Co-op"
+        ],
+        "difficulty": "Brutal +100%",
+        "map": "Random Map +25%",
+        "totalXpBonus": "+150%",
+        "screenshot": "formation_proof/galmap_capture/planets/zeta-horizon-arrived.jpg"
+      },
+      "occupationPointsDisplayed": {
+        "Alliance": 8346758,
+        "Xol": 15000000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/zeta-horizon.jpg",
+      "px": 464,
+      "py": 1564,
+      "nx": 0.32907801418439714,
+      "ny": 0.7979591836734694,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Burning Cairn",
+        "Magenta Bloom",
+        "Xenthic Fields"
+      ],
+      "logical_node_id": 36,
+      "position_id": "TemplateNode_36",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Magenta Bloom",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields",
+        "category": "Building health and shields"
+      },
+      "planetBonus": "+3 Topbar starting energy",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 1194793,
+        "Xol": 15000000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/magenta-bloom.jpg",
+      "px": 396,
+      "py": 1604,
+      "nx": 0.28085106382978725,
+      "ny": 0.8183673469387756,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Pleiades Cluster",
+        "Xenthic Fields",
+        "Zeta Horizon"
+      ],
+      "logical_node_id": 37,
+      "position_id": "TemplateNode_37",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Xenthic Fields",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed.",
+        "category": "Turret damage"
+      },
+      "planetBonus": "+50 Starting Hexite",
+      "missions": {
+        "options": [
+          "Play With AI",
+          "Play Co-op"
+        ],
+        "difficulty": "Brutal +100%",
+        "map": "Random Map +25%",
+        "totalXpBonus": "+150%",
+        "screenshot": "formation_proof/galmap_capture/planets/xenthic-fields-arrived.jpg"
+      },
+      "occupationPointsDisplayed": {
+        "Alliance": 4849780,
+        "Xol": 15000000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/xenthic-fields.jpg",
+      "px": 505,
+      "py": 1660,
+      "nx": 0.35815602836879434,
+      "ny": 0.8469387755102041,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Draconis Reach",
+        "Magenta Bloom",
+        "Noxious Energy",
+        "Zeta Horizon"
+      ],
+      "logical_node_id": 38,
+      "position_id": "TemplateNode_38",
+      "occupationPercent": {
+        "Xol": 76,
+        "The Obsidian Order": 12,
+        "The Keeper Council": 8,
+        "The Eden Accord": 5
+      },
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Draconis Reach",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply.",
+        "category": "Supply"
+      },
+      "planetBonus": "+5% unit max energy and regeneration",
+      "missions": null,
+      "occupationPointsDisplayed": {
+        "Alliance": 6448616,
+        "Xol": 15000000
+      },
+      "screenshot": "formation_proof/galmap_capture/planets/draconis-reach.jpg",
+      "px": 615,
+      "py": 1564,
+      "nx": 0.43617021276595747,
+      "ny": 0.7979591836734694,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Calm Belt",
+        "Gelid Storm",
+        "Noxious Energy",
+        "Xenthic Fields"
+      ],
+      "logical_node_id": 41,
+      "position_id": "TemplateNode_41",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Gelid Storm",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Hero health and shields",
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate"
+      },
+      "planetBonus": "+5 Topbar maximum energy",
+      "screenshot": "formation_proof/galmap_capture/planets/gelid-storm.png",
+      "px": 746,
+      "py": 1599,
+      "nx": 0.5290780141843971,
+      "ny": 0.8158163265306122,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Draconis Reach",
+        "Noxious Energy",
+        "Stronghold Vega"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 8263674,
+        "Xol": 15000000
+      },
+      "logical_node_id": 35,
+      "position_id": "TemplateNode_35",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Shattered Light",
+      "alliance": "The Keeper Council",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "category": "Hero damage",
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities"
+      },
+      "planetBonus": "+15% cooldown reduction on Topbar abilities",
+      "screenshot": "formation_proof/galmap_capture/planets/shattered-light.png",
+      "px": 576,
+      "py": 1120,
+      "nx": 0.4085106382978723,
+      "ny": 0.5714285714285714,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Galactic Zenith",
+        "Inferno's Edge Stronghold",
+        "Leviathan's Wake",
+        "Xenon Abyss"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Leviathan's Wake",
+      "alliance": "Xol",
+      "role": null,
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Unit vision and range",
+        "lv1_4": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv5": "+0.1 unit attack range"
+      },
+      "planetBonus": "+150 Starting Hexite",
+      "screenshot": "formation_proof/galmap_capture/planets/leviathans-wake.png",
+      "px": 670,
+      "py": 1119,
+      "nx": 0.475177304964539,
+      "ny": 0.5709183673469388,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Galactic Zenith",
+        "Inferno's Edge Stronghold",
+        "Shattered Light",
+        "Tartarus Expanse"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 5109954,
+        "Xol": 15000000
+      },
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Galactic Zenith",
+      "alliance": "Xol",
+      "role": null,
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Unit vision and range",
+        "lv1_4": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv5": "+0.1 unit attack range"
+      },
+      "planetBonus": "+0.5 unit vision and attack range",
+      "screenshot": "formation_proof/galmap_capture/planets/galactic-zenith.png",
+      "px": 594,
+      "py": 999,
+      "nx": 0.42127659574468085,
+      "ny": 0.5096938775510204,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Lambda Gateway",
+        "Leviathan's Wake",
+        "Magnetic Folly",
+        "Scarlett Ire",
+        "Shattered Light",
+        "Stellar Forge",
+        "Titan's Fall"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 22244837,
+        "Xol": 24776534
+      },
+      "logical_node_id": 19,
+      "position_id": "System_119",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Magnetic Folly",
+      "alliance": "Xol",
+      "role": null,
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Supply",
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply."
+      },
+      "planetBonus": "+150 Starting Hexite",
+      "screenshot": "formation_proof/galmap_capture/planets/magnetic-folly.png",
+      "px": 494,
+      "py": 1008,
+      "nx": 0.350354609929078,
+      "ny": 0.5142857142857142,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Epsilon Arc",
+        "Galactic Zenith",
+        "Scarlett Ire"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 1502397,
+        "Xol": 15000000
+      },
+      "logical_node_id": 80,
+      "position_id": "TemplateNode_80",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Scarlett Ire",
+      "alliance": "Xol",
+      "role": "core",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Hero health and shields",
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate"
+      },
+      "planetBonus": "+75 Starting Flux",
+      "screenshot": "formation_proof/galmap_capture/planets/scarlett-ire.png",
+      "px": 559,
+      "py": 911,
+      "nx": 0.3964539007092199,
+      "ny": 0.46479591836734696,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Celestial Forge Stronghold",
+        "Epsilon Arc",
+        "Galactic Zenith",
+        "Magnetic Folly"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 4471056,
+        "Xol": 15000000
+      },
+      "logical_node_id": 79,
+      "position_id": "TemplateNode_79",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Lambda Gateway",
+      "alliance": "The Eden Accord",
+      "role": null,
+      "markers": [
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Hero damage",
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities"
+      },
+      "planetBonus": "+10 Topbar starting energy",
+      "screenshot": "formation_proof/galmap_capture/planets/lambda-gateway.png",
+      "px": 733,
+      "py": 955,
+      "nx": 0.5198581560283688,
+      "ny": 0.4872448979591837,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Galactic Zenith",
+        "Mercury Forge",
+        "Stellar Forge",
+        "Stronghold Cronus",
+        "Titan's Fall"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 2742443,
+        "Xol": 2250000
+      },
+      "logical_node_id": 31,
+      "position_id": "TemplateNode_31",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Titan's Fall",
+      "alliance": "The Eden Accord",
+      "role": "core",
+      "markers": [],
+      "systemMastery": {
+        "category": "Turret damage",
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed."
+      },
+      "planetBonus": "+20 Topbar maximum energy",
+      "screenshot": "formation_proof/galmap_capture/planets/titans-fall.png",
+      "px": 698,
+      "py": 902,
+      "nx": 0.4950354609929078,
+      "ny": 0.4602040816326531,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Galactic Zenith",
+        "Ivory Steel",
+        "Lambda Gateway"
+      ],
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 5107599,
+        "The Eden Accord": 20918056,
+        "The Obsidian Order": 1717434,
+        "Neutral": 10000
+      },
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Ivory Steel",
+      "alliance": "Xol",
+      "role": null,
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Unit health and shields",
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate"
+      },
+      "planetBonus": "+6% Unit health and shields",
+      "screenshot": "formation_proof/galmap_capture/planets/ivory-steel.png",
+      "px": 806,
+      "py": 878,
+      "nx": 0.5716312056737589,
+      "ny": 0.4479591836734694,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Mercury Forge",
+        "Sullen Dwarf",
+        "Titan's Fall"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 11205090,
+        "Xol": 15000000
+      },
+      "logical_node_id": 33,
+      "position_id": "TemplateNode_33",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Mercury Forge",
+      "alliance": "The Eden Accord",
+      "role": null,
+      "markers": [],
+      "systemMastery": {
+        "category": "Supply",
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply."
+      },
+      "planetBonus": "+0.5 unit vision and attack range",
+      "screenshot": "formation_proof/galmap_capture/planets/mercury-forge.png",
+      "px": 870,
+      "py": 939,
+      "nx": 0.6170212765957447,
+      "ny": 0.47908163265306125,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Erebus Deep",
+        "Ivory Steel",
+        "Lambda Gateway",
+        "Stronghold Cronus",
+        "Sullen Dwarf"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 6625775,
+        "Xol": 1356067
+      },
+      "logical_node_id": 32,
+      "position_id": "TemplateNode_32",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Sullen Dwarf",
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol",
+        "xol_catalyst"
+      ],
+      "systemMastery": {
+        "category": "Building production speed",
+        "lv1_4": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv5": "+5% Production speed for buildings"
+      },
+      "planetBonus": "+3 Topbar starting energy",
+      "screenshot": "formation_proof/galmap_capture/planets/sullen-dwarf.png",
+      "px": 966,
+      "py": 876,
+      "nx": 0.6851063829787234,
+      "ny": 0.44693877551020406,
+      "coordinateStatus": "registered_estimate",
+      "connections": [
+        "Andus Reach",
+        "Corundum Dream",
+        "Idal's Word",
+        "Ivory Steel",
+        "Mercury Forge",
+        "Quartzalian Berth"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 2347718,
+        "Xol": 15000000
+      },
+      "logical_node_id": 59,
+      "position_id": "TemplateNode_59",
+      "recaptureScreenshot": "formation_proof/galmap_capture/scratch/sullen-dwarf-arrived.jpg",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Quartzalian Berth",
+      "px": 970,
+      "py": 745,
+      "nx": 0.6879432624113475,
+      "ny": 0.38010204081632654,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/scratch/sullen-dwarf-reveal.jpg",
+        "width": 1920,
+        "height": 1080,
+        "px": 956,
+        "py": 400,
+        "nx": 0.4979166666666667,
+        "ny": 0.37037037037037035
+      },
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 6865369,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Unit vision and range",
+        "lv1_4": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv5": "+0.1 unit attack range"
+      },
+      "planetBonus": "+5 Topbar maximum energy",
+      "screenshot": "formation_proof/galmap_capture/planets/quartzalian-berth.png",
+      "connections": [
+        "Andus Reach",
+        "Stronghold Orion",
+        "Sullen Dwarf"
+      ],
+      "logical_node_id": 55,
+      "position_id": "TemplateNode_55",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Andus Reach",
+      "px": 1040,
+      "py": 804,
+      "nx": 0.7375886524822695,
+      "ny": 0.41020408163265304,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/scratch/sullen-dwarf-reveal.jpg",
+        "width": 1920,
+        "height": 1080,
+        "px": 1027,
+        "py": 464,
+        "nx": 0.5348958333333333,
+        "ny": 0.42962962962962964
+      },
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 10394381,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Unit health and shields",
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate"
+      },
+      "planetBonus": "+50 Starting Hexite",
+      "screenshot": "formation_proof/galmap_capture/planets/andus-reach.png",
+      "connections": [
+        "Corundum Dream",
+        "Quartzalian Berth",
+        "Sullen Dwarf"
+      ],
+      "logical_node_id": 56,
+      "position_id": "TemplateNode_56",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Corundum Dream",
+      "px": 1072,
+      "py": 913,
+      "nx": 0.7602836879432624,
+      "ny": 0.4658163265306122,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/scratch/sullen-dwarf-reveal.jpg",
+        "width": 1920,
+        "height": 1080,
+        "px": 1033,
+        "py": 591,
+        "nx": 0.5380208333333333,
+        "ny": 0.5472222222222223
+      },
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 2236296,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Supply",
+        "lv1_4": [
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply",
+          "+2 max supply"
+        ],
+        "lv5": "+5 Starting and Max Supply."
+      },
+      "planetBonus": "+25 Starting Flux",
+      "screenshot": "formation_proof/galmap_capture/planets/corundum-dream.png",
+      "connections": [
+        "Andus Reach",
+        "Idal's Word",
+        "Sullen Dwarf"
+      ],
+      "logical_node_id": 27,
+      "position_id": "System_127",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Forge of Souls",
+      "px": 864,
+      "py": 1325,
+      "nx": 0.6127659574468085,
+      "ny": 0.6760204081632653,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/zoom_obsidian_homeworld.png",
+        "width": 1920,
+        "height": 1080,
+        "px": 918,
+        "py": 505,
+        "nx": 0.478125,
+        "ny": 0.4675925925925926
+      },
+      "alliance": "The Obsidian Order",
+      "role": null,
+      "markers": [],
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 2520236,
+        "The Eden Accord": 4475182,
+        "The Obsidian Order": 5382534,
+        "Neutral": 10000
+      },
+      "systemMastery": {
+        "category": "Unit health and shields",
+        "lv1_4": [
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields",
+          "+1% Unit health and shields"
+        ],
+        "lv5": "+1 unit health and shields regeneration rate",
+        "progressDisplayed": {
+          "earned": 602,
+          "target": 18000
+        }
+      },
+      "planetBonus": "+4% Unit health and shields",
+      "screenshot": "formation_proof/galmap_capture/planets/forge-of-souls.png",
+      "liveFleetMarker": "[3][NPC] Obsidian Order Homeworld Fleet Strike",
+      "connections": [
+        "Ebony Keep",
+        "Helios Crossing",
+        "Obsidian Palace",
+        "Starless Sky",
+        "Wild's End"
+      ],
+      "logical_node_id": null,
+      "position_id": null,
+      "parquetHistoricalCandidate": {
+        "logical_node_id": 20,
+        "position_id": "System_120",
+        "status": "unconfirmed_in_season_window",
+        "historicalNames": [
+          "Astral Haven",
+          "Forge of Souls"
+        ]
+      }
+    },
+    {
+      "name": "Stronghold Orion",
+      "px": 937,
+      "py": 669,
+      "nx": 0.6645390070921986,
+      "ny": 0.3413265306122449,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_ne.png",
+        "width": 1455,
+        "height": 818,
+        "px": 726,
+        "py": 421,
+        "nx": 0.49896907216494846,
+        "ny": 0.5146699266503667
+      },
+      "alliance": "Xol",
+      "role": "stronghold",
+      "markers": [
+        "stronghold",
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 4508396,
+        "Xol": 4783362
+      },
+      "systemMastery": {
+        "category": "Building health and shields",
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields"
+      },
+      "planetBonus": "+9% hero damage, health and shields",
+      "screenshot": "formation_proof/galmap_capture/planets/stronghold-orion.png",
+      "connections": [
+        "Lights Bounty",
+        "Quartzalian Berth"
+      ],
+      "logical_node_id": 4,
+      "position_id": "System_104",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Stronghold Cronus",
+      "px": 799,
+      "py": 983,
+      "nx": 0.5666666666666667,
+      "ny": 0.5015306122448979,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_east.png",
+        "width": 1455,
+        "height": 818,
+        "px": 648,
+        "py": 476,
+        "nx": 0.44536082474226807,
+        "ny": 0.5819070904645477
+      },
+      "alliance": "Xol",
+      "role": "stronghold",
+      "markers": [
+        "stronghold",
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 8985471,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Building production speed",
+        "lv1_4": [
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings",
+          "+1% Production speed for buildings"
+        ],
+        "lv5": "+5% Production speed for buildings"
+      },
+      "planetBonus": "+15% cooldown reduction on Topbar abilities",
+      "screenshot": "formation_proof/galmap_capture/planets/stronghold-cronus.png",
+      "connections": [
+        "Erebus Deep",
+        "Lambda Gateway",
+        "Mercury Forge",
+        "Stellar Forge",
+        "Vulcan's Breath"
+      ],
+      "logical_node_id": 51,
+      "position_id": "TemplateNode_51",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Erebus Deep",
+      "px": 882,
+      "py": 1081,
+      "nx": 0.625531914893617,
+      "ny": 0.551530612244898,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_east.png",
+        "width": 1455,
+        "height": 818,
+        "px": 807,
+        "py": 558,
+        "nx": 0.554639175257732,
+        "ny": 0.6821515892420538
+      },
+      "alliance": "Xol",
+      "role": "core",
+      "markers": [
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 1056089,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Building health and shields",
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields"
+      },
+      "planetBonus": "+12% hero damage, health and shields",
+      "screenshot": "formation_proof/galmap_capture/planets/erebus-deep.png",
+      "connections": [
+        "Ebony Keep",
+        "Mercury Forge",
+        "Stronghold Cronus",
+        "Vulcan's Breath"
+      ],
+      "logical_node_id": 60,
+      "position_id": "TemplateNode_60",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Nebulon Drift",
+      "px": 438,
+      "py": 676,
+      "nx": 0.31063829787234043,
+      "ny": 0.3448979591836735,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_nw_gamma.png",
+        "width": 1455,
+        "height": 818,
+        "px": 774,
+        "py": 351,
+        "nx": 0.5319587628865979,
+        "ny": 0.4290953545232274
+      },
+      "alliance": "The Eden Accord",
+      "role": "side",
+      "markers": [],
+      "occupationPointsDisplayed": {
+        "The Keeper Council": 1589430,
+        "The Eden Accord": 9571636,
+        "The Obsidian Order": 1044755,
+        "Neutral": 10000
+      },
+      "systemMastery": {
+        "category": "Turret damage",
+        "lv1_4": [
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage.",
+          "+5% turret damage."
+        ],
+        "lv5": "+10% Attack speed."
+      },
+      "planetBonus": "+0.05 Topbar regeneration rate",
+      "screenshot": "formation_proof/galmap_capture/planets/nebulon-drift.png",
+      "connections": [
+        "Beta Clarity",
+        "Endless Wastes",
+        "Gamma Swarm",
+        "Hyperion Nebula",
+        "The Crucible"
+      ],
+      "logical_node_id": null,
+      "position_id": null
+    },
+    {
+      "name": "Beta Clarity",
+      "px": 486,
+      "py": 604,
+      "nx": 0.3446808510638298,
+      "ny": 0.3081632653061224,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_nw_neb.png",
+        "width": 1455,
+        "height": 818,
+        "px": 711,
+        "py": 304,
+        "nx": 0.488659793814433,
+        "ny": 0.37163814180929094
+      },
+      "alliance": "Xol",
+      "role": "side",
+      "markers": [
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 9503711,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Hero damage",
+        "lv1_4": [
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage",
+          "+3% hero damage"
+        ],
+        "lv5": "-5% cooldown on heroes abilities"
+      },
+      "planetBonus": "+0.25 unit vision and attack range",
+      "screenshot": "formation_proof/galmap_capture/planets/beta-clarity.png",
+      "connections": [
+        "Aurora Vale",
+        "Nebulon Drift",
+        "Solaris Reach"
+      ],
+      "logical_node_id": 17,
+      "position_id": "System_117",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "The Crucible",
+      "px": 549,
+      "py": 739,
+      "nx": 0.3893617021276596,
+      "ny": 0.37704081632653064,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_nw_neb.png",
+        "width": 1455,
+        "height": 818,
+        "px": 918,
+        "py": 439,
+        "nx": 0.6309278350515464,
+        "ny": 0.5366748166259169
+      },
+      "alliance": "Xol",
+      "role": null,
+      "markers": [
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 6401800,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Hero health and shields",
+        "lv1_4": [
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields",
+          "+3% hero health and shields"
+        ],
+        "lv5": "+4 to heroes health and shields regeneration rate"
+      },
+      "planetBonus": "+15% cooldown reduction on Topbar abilities",
+      "screenshot": "formation_proof/galmap_capture/planets/the-crucible.png",
+      "connections": [
+        "Celestial Forge Stronghold",
+        "Hyperion Nebula",
+        "Nebulon Drift",
+        "Orion's Gate",
+        "Sigma Vortex"
+      ],
+      "logical_node_id": 77,
+      "position_id": "TemplateNode_77",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Sigma Vortex",
+      "px": 638,
+      "py": 793,
+      "nx": 0.4524822695035461,
+      "ny": 0.4045918367346939,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_nw_crucible.png",
+        "width": 1455,
+        "height": 818,
+        "px": 926,
+        "py": 396,
+        "nx": 0.6364261168384879,
+        "ny": 0.4841075794621027
+      },
+      "alliance": "Xol",
+      "role": "core",
+      "markers": [
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 8515117,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Unit vision and range",
+        "lv1_4": [
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range",
+          "+0.5 unit vision range"
+        ],
+        "lv5": "+0.1 unit attack range"
+      },
+      "planetBonus": "+20 max supply",
+      "screenshot": "formation_proof/galmap_capture/planets/sigma-vortex.png",
+      "connections": [
+        "Celestial Forge Stronghold",
+        "Negative Ion",
+        "Orion's Gate",
+        "The Crucible"
+      ],
+      "logical_node_id": 76,
+      "position_id": "TemplateNode_76",
+      "parquetNameEvidence": "season_window"
+    },
+    {
+      "name": "Celestial Forge Stronghold",
+      "px": 558,
+      "py": 830,
+      "nx": 0.39574468085106385,
+      "ny": 0.42346938775510207,
+      "coordinateStatus": "registered_estimate",
+      "localFrame": {
+        "screenshot": "formation_proof/galmap_capture/overview/sweep_20261210_nw_crucible.png",
+        "width": 1455,
+        "height": 818,
+        "px": 842,
+        "py": 504,
+        "nx": 0.5786941580756014,
+        "ny": 0.6161369193154034
+      },
+      "alliance": "Xol",
+      "role": "stronghold",
+      "markers": [
+        "stronghold",
+        "xol"
+      ],
+      "occupationPointsDisplayed": {
+        "Alliance": 5790084,
+        "Xol": 15000000
+      },
+      "systemMastery": {
+        "category": "Building health and shields",
+        "lv1_4": [
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields",
+          "+2% building health and shields"
+        ],
+        "lv5": "+5% building health and shields"
+      },
+      "planetBonus": "+0.15 Topbar regeneration rate",
+      "screenshot": "formation_proof/galmap_capture/planets/celestial-forge-stronghold.png",
+      "connections": [
+        "Epsilon Arc",
+        "Scarlett Ire",
+        "Sigma Vortex",
+        "The Crucible"
+      ],
+      "logical_node_id": 78,
+      "position_id": "TemplateNode_78",
+      "parquetNameEvidence": "season_window"
+    }
+  ],
+  "edges": [
+    [
+      "Andus Reach",
+      "Corundum Dream"
+    ],
+    [
+      "Andus Reach",
+      "Quartzalian Berth"
+    ],
+    [
+      "Andus Reach",
+      "Sullen Dwarf"
+    ],
+    [
+      "Aquila Rift",
+      "Burning Cairn"
+    ],
+    [
+      "Aquila Rift",
+      "Calm Belt"
+    ],
+    [
+      "Aquila Rift",
+      "Pleiades Cluster"
+    ],
+    [
+      "Aquila Rift",
+      "Tartarus Expanse"
+    ],
+    [
+      "Aquila Rift",
+      "Void Star"
+    ],
+    [
+      "Artemis Grotto",
+      "Nexus Prime"
+    ],
+    [
+      "Artemis Grotto",
+      "The High Council"
+    ],
+    [
+      "Ashes of Revenge",
+      "Eden's Heart"
+    ],
+    [
+      "Ashes of Revenge",
+      "Lights Bounty"
+    ],
+    [
+      "Aurora Vale",
+      "Beta Clarity"
+    ],
+    [
+      "Aurora Vale",
+      "Endless Wastes"
+    ],
+    [
+      "Aurora Vale",
+      "Stronghold Nova Centauri"
+    ],
+    [
+      "Beta Clarity",
+      "Nebulon Drift"
+    ],
+    [
+      "Beta Clarity",
+      "Solaris Reach"
+    ],
+    [
+      "Burning Cairn",
+      "Calm Belt"
+    ],
+    [
+      "Burning Cairn",
+      "Zeta Horizon"
+    ],
+    [
+      "Calm Belt",
+      "Draconis Reach"
+    ],
+    [
+      "Calm Belt",
+      "Stronghold Vega"
+    ],
+    [
+      "Celestial Forge Stronghold",
+      "Epsilon Arc"
+    ],
+    [
+      "Celestial Forge Stronghold",
+      "Scarlett Ire"
+    ],
+    [
+      "Celestial Forge Stronghold",
+      "Sigma Vortex"
+    ],
+    [
+      "Celestial Forge Stronghold",
+      "The Crucible"
+    ],
+    [
+      "Corundum Dream",
+      "Idal's Word"
+    ],
+    [
+      "Corundum Dream",
+      "Sullen Dwarf"
+    ],
+    [
+      "Crimson Expanse",
+      "Devil's Trident"
+    ],
+    [
+      "Crimson Expanse",
+      "Nucleic Redux"
+    ],
+    [
+      "Crimson Expanse",
+      "Typhon's Call"
+    ],
+    [
+      "Devil's Trident",
+      "Nucleic Redux"
+    ],
+    [
+      "Devil's Trident",
+      "Void Star"
+    ],
+    [
+      "Devil's Trident",
+      "Xenon Abyss"
+    ],
+    [
+      "Draconis Reach",
+      "Gelid Storm"
+    ],
+    [
+      "Draconis Reach",
+      "Noxious Energy"
+    ],
+    [
+      "Draconis Reach",
+      "Xenthic Fields"
+    ],
+    [
+      "Ebony Keep",
+      "Erebus Deep"
+    ],
+    [
+      "Ebony Keep",
+      "Forge of Souls"
+    ],
+    [
+      "Ebony Keep",
+      "Helios Crossing"
+    ],
+    [
+      "Ebony Keep",
+      "Vulcan's Breath"
+    ],
+    [
+      "Eden's Heart",
+      "Proxima Prime"
+    ],
+    [
+      "Eden's Heart",
+      "Yellow Dawn"
+    ],
+    [
+      "Endless Wastes",
+      "Gamma Swarm"
+    ],
+    [
+      "Endless Wastes",
+      "Nebulon Drift"
+    ],
+    [
+      "Endless Wastes",
+      "Uanachian Whirlpool"
+    ],
+    [
+      "Epsilon Arc",
+      "Hyperion Nebula"
+    ],
+    [
+      "Epsilon Arc",
+      "Magnetic Folly"
+    ],
+    [
+      "Epsilon Arc",
+      "Scarlett Ire"
+    ],
+    [
+      "Erebus Deep",
+      "Mercury Forge"
+    ],
+    [
+      "Erebus Deep",
+      "Stronghold Cronus"
+    ],
+    [
+      "Erebus Deep",
+      "Vulcan's Breath"
+    ],
+    [
+      "Forge of Souls",
+      "Helios Crossing"
+    ],
+    [
+      "Forge of Souls",
+      "Obsidian Palace"
+    ],
+    [
+      "Forge of Souls",
+      "Starless Sky"
+    ],
+    [
+      "Forge of Souls",
+      "Wild's End"
+    ],
+    [
+      "Galactic Zenith",
+      "Lambda Gateway"
+    ],
+    [
+      "Galactic Zenith",
+      "Leviathan's Wake"
+    ],
+    [
+      "Galactic Zenith",
+      "Magnetic Folly"
+    ],
+    [
+      "Galactic Zenith",
+      "Scarlett Ire"
+    ],
+    [
+      "Galactic Zenith",
+      "Shattered Light"
+    ],
+    [
+      "Galactic Zenith",
+      "Stellar Forge"
+    ],
+    [
+      "Galactic Zenith",
+      "Titan's Fall"
+    ],
+    [
+      "Gamma Swarm",
+      "Hyperion Nebula"
+    ],
+    [
+      "Gamma Swarm",
+      "Nebulon Drift"
+    ],
+    [
+      "Gamma Swarm",
+      "Occam's Abode"
+    ],
+    [
+      "Gamma Swarm",
+      "Raider's Reef"
+    ],
+    [
+      "Gamma Swarm",
+      "Uanachian Whirlpool"
+    ],
+    [
+      "Gelid Storm",
+      "Noxious Energy"
+    ],
+    [
+      "Gelid Storm",
+      "Stronghold Vega"
+    ],
+    [
+      "Glittering Hope",
+      "Neera's Gift"
+    ],
+    [
+      "Glittering Hope",
+      "Stronghold Leo"
+    ],
+    [
+      "Glittering Hope",
+      "The High Council"
+    ],
+    [
+      "Heigen Stream",
+      "Stronghold Atlas"
+    ],
+    [
+      "Helios Crossing",
+      "Vulcan's Breath"
+    ],
+    [
+      "Hyperion Nebula",
+      "Nebulon Drift"
+    ],
+    [
+      "Hyperion Nebula",
+      "The Crucible"
+    ],
+    [
+      "Idal's Word",
+      "Stronghold Atlas"
+    ],
+    [
+      "Idal's Word",
+      "Sullen Dwarf"
+    ],
+    [
+      "Inferno's Edge Stronghold",
+      "Leviathan's Wake"
+    ],
+    [
+      "Inferno's Edge Stronghold",
+      "Shattered Light"
+    ],
+    [
+      "Inferno's Edge Stronghold",
+      "Tartarus Expanse"
+    ],
+    [
+      "Inferno's Edge Stronghold",
+      "Void Star"
+    ],
+    [
+      "Inferno's Edge Stronghold",
+      "Xenon Abyss"
+    ],
+    [
+      "Ivory Fields",
+      "Obsidian Palace"
+    ],
+    [
+      "Ivory Fields",
+      "Starless Sky"
+    ],
+    [
+      "Ivory Steel",
+      "Mercury Forge"
+    ],
+    [
+      "Ivory Steel",
+      "Sullen Dwarf"
+    ],
+    [
+      "Ivory Steel",
+      "Titan's Fall"
+    ],
+    [
+      "Lambda Gateway",
+      "Mercury Forge"
+    ],
+    [
+      "Lambda Gateway",
+      "Stellar Forge"
+    ],
+    [
+      "Lambda Gateway",
+      "Stronghold Cronus"
+    ],
+    [
+      "Lambda Gateway",
+      "Titan's Fall"
+    ],
+    [
+      "Leviathan's Wake",
+      "Shattered Light"
+    ],
+    [
+      "Leviathan's Wake",
+      "Tartarus Expanse"
+    ],
+    [
+      "Lights Bounty",
+      "Stronghold Orion"
+    ],
+    [
+      "Lights Bounty",
+      "The Undergrowth"
+    ],
+    [
+      "Magenta Bloom",
+      "Pleiades Cluster"
+    ],
+    [
+      "Magenta Bloom",
+      "Xenthic Fields"
+    ],
+    [
+      "Magenta Bloom",
+      "Zeta Horizon"
+    ],
+    [
+      "Magnetic Folly",
+      "Scarlett Ire"
+    ],
+    [
+      "Mercury Forge",
+      "Stronghold Cronus"
+    ],
+    [
+      "Mercury Forge",
+      "Sullen Dwarf"
+    ],
+    [
+      "Nebulon Drift",
+      "The Crucible"
+    ],
+    [
+      "Neera's Gift",
+      "Stronghold Leo"
+    ],
+    [
+      "Neera's Gift",
+      "The High Council"
+    ],
+    [
+      "Negative Ion",
+      "Orion's Gate"
+    ],
+    [
+      "Negative Ion",
+      "Sigma Vortex"
+    ],
+    [
+      "Negative Ion",
+      "The Undergrowth"
+    ],
+    [
+      "Nexus Prime",
+      "Stronghold Tau"
+    ],
+    [
+      "Nexus Prime",
+      "The High Council"
+    ],
+    [
+      "Nexus Prime",
+      "Typhon's Call"
+    ],
+    [
+      "Noxious Energy",
+      "Xenthic Fields"
+    ],
+    [
+      "Nucleic Redux",
+      "Typhon's Call"
+    ],
+    [
+      "Nucleic Redux",
+      "Void Star"
+    ],
+    [
+      "Obsidian Palace",
+      "Starless Sky"
+    ],
+    [
+      "Obsidian Palace",
+      "Steel Depths"
+    ],
+    [
+      "Obsidian Palace",
+      "Wild's End"
+    ],
+    [
+      "Occam's Abode",
+      "Stronghold Tau"
+    ],
+    [
+      "Occam's Abode",
+      "Uanachian Whirlpool"
+    ],
+    [
+      "Orion's Gate",
+      "Sigma Vortex"
+    ],
+    [
+      "Orion's Gate",
+      "The Crucible"
+    ],
+    [
+      "Orion's Gate",
+      "The Undergrowth"
+    ],
+    [
+      "Pleiades Cluster",
+      "Stronghold Leo"
+    ],
+    [
+      "Proxima Prime",
+      "Stronghold Nova Centauri"
+    ],
+    [
+      "Proxima Prime",
+      "The Undergrowth"
+    ],
+    [
+      "Proxima Prime",
+      "Yellow Dawn"
+    ],
+    [
+      "Quartzalian Berth",
+      "Stronghold Orion"
+    ],
+    [
+      "Quartzalian Berth",
+      "Sullen Dwarf"
+    ],
+    [
+      "Raider's Reef",
+      "Stronghold Tau"
+    ],
+    [
+      "Shattered Light",
+      "Xenon Abyss"
+    ],
+    [
+      "Sigma Vortex",
+      "The Crucible"
+    ],
+    [
+      "Solaris Reach",
+      "Stronghold Nova Centauri"
+    ],
+    [
+      "Starless Sky",
+      "Stronghold Vega"
+    ],
+    [
+      "Steel Depths",
+      "Stronghold Atlas"
+    ],
+    [
+      "Steel Depths",
+      "Wild's End"
+    ],
+    [
+      "Stellar Forge",
+      "Stronghold Cronus"
+    ],
+    [
+      "Stronghold Atlas",
+      "Wild's End"
+    ],
+    [
+      "Stronghold Cronus",
+      "Vulcan's Breath"
+    ],
+    [
+      "Stronghold Nova Centauri",
+      "Yellow Dawn"
+    ],
+    [
+      "Tartarus Expanse",
+      "Void Star"
+    ],
+    [
+      "The High Council",
+      "Typhon's Call"
+    ],
+    [
+      "Void Star",
+      "Xenon Abyss"
+    ],
+    [
+      "Xenthic Fields",
+      "Zeta Horizon"
+    ]
+  ],
+  "masteryCatalog": [
+    {
+      "category": "Building health and shields",
+      "lv1_4": [
+        "+2% building health and shields",
+        "+2% building health and shields",
+        "+2% building health and shields",
+        "+2% building health and shields"
+      ],
+      "lv5": "+5% building health and shields",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 8,
+      "systems": [
+        "Aquila Rift",
+        "Celestial Forge Stronghold",
+        "Erebus Deep",
+        "Magenta Bloom",
+        "Nexus Prime",
+        "Obsidian Palace",
+        "Raider's Reef",
+        "Stronghold Orion"
+      ]
+    },
+    {
+      "category": "Building production speed",
+      "lv1_4": [
+        "+1% Production speed for buildings",
+        "+1% Production speed for buildings",
+        "+1% Production speed for buildings",
+        "+1% Production speed for buildings"
+      ],
+      "lv5": "+5% Production speed for buildings",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 7,
+      "systems": [
+        "Ebony Keep",
+        "Endless Wastes",
+        "Glittering Hope",
+        "Starless Sky",
+        "Steel Depths",
+        "Stronghold Cronus",
+        "Sullen Dwarf"
+      ]
+    },
+    {
+      "category": "Hero damage",
+      "lv1_4": [
+        "+3% hero damage",
+        "+3% hero damage",
+        "+3% hero damage",
+        "+3% hero damage"
+      ],
+      "lv5": "-5% cooldown on heroes abilities",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 8,
+      "systems": [
+        "Beta Clarity",
+        "Devil's Trident",
+        "Hyperion Nebula",
+        "Lambda Gateway",
+        "Shattered Light",
+        "Stronghold Atlas",
+        "Stronghold Leo",
+        "Tartarus Expanse"
+      ]
+    },
+    {
+      "category": "Hero health and shields",
+      "lv1_4": [
+        "+3% hero health and shields",
+        "+3% hero health and shields",
+        "+3% hero health and shields",
+        "+3% hero health and shields"
+      ],
+      "lv5": "+4 to heroes health and shields regeneration rate",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 8,
+      "systems": [
+        "Crimson Expanse",
+        "Gelid Storm",
+        "Idal's Word",
+        "Negative Ion",
+        "Occam's Abode",
+        "Scarlett Ire",
+        "The Crucible",
+        "Yellow Dawn"
+      ]
+    },
+    {
+      "category": "Supply",
+      "lv1_4": [
+        "+2 max supply",
+        "+2 max supply",
+        "+2 max supply",
+        "+2 max supply"
+      ],
+      "lv5": "+5 Starting and Max Supply.",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 8,
+      "systems": [
+        "Aurora Vale",
+        "Corundum Dream",
+        "Draconis Reach",
+        "Magnetic Folly",
+        "Mercury Forge",
+        "Stellar Forge",
+        "The Undergrowth",
+        "Wild's End"
+      ]
+    },
+    {
+      "category": "Topbar energy",
+      "lv1_4": [
+        "+1 Topbar starting energy",
+        "+1 Topbar starting energy",
+        "+1 Topbar starting energy",
+        "+1 Topbar starting energy"
+      ],
+      "lv5": "+2 Topbar starting and +5 Topbar maximum energy",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 8,
+      "systems": [
+        "Calm Belt",
+        "Lights Bounty",
+        "Nucleic Redux",
+        "Stronghold Nova Centauri",
+        "The High Council",
+        "Uanachian Whirlpool",
+        "Vulcan's Breath",
+        "Xenon Abyss"
+      ]
+    },
+    {
+      "category": "Turret damage",
+      "lv1_4": [
+        "+5% turret damage.",
+        "+5% turret damage.",
+        "+5% turret damage.",
+        "+5% turret damage."
+      ],
+      "lv5": "+10% Attack speed.",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 8,
+      "systems": [
+        "Inferno's Edge Stronghold",
+        "Nebulon Drift",
+        "Proxima Prime",
+        "Solaris Reach",
+        "Stronghold Tau",
+        "Stronghold Vega",
+        "Titan's Fall",
+        "Xenthic Fields"
+      ]
+    },
+    {
+      "category": "Unit energy and ability cooldown",
+      "lv1_4": [
+        "+5% unit max energy and regeneration",
+        "-3% unit ability cooldown (does not affect heroes)",
+        "+5% unit max energy and regeneration",
+        "-3% unit ability cooldown (does not affect heroes)"
+      ],
+      "lv5": null,
+      "lv5_clipped": true,
+      "lv5VisibleText": "+10% unit max energy and regeneration, -5% unit ability",
+      "systemCount": 8,
+      "systems": [
+        "Eden's Heart",
+        "Epsilon Arc",
+        "Gamma Swarm",
+        "Heigen Stream",
+        "Helios Crossing",
+        "Ivory Fields",
+        "Orion's Gate",
+        "Pleiades Cluster"
+      ]
+    },
+    {
+      "category": "Unit health and shields",
+      "lv1_4": [
+        "+1% Unit health and shields",
+        "+1% Unit health and shields",
+        "+1% Unit health and shields",
+        "+1% Unit health and shields"
+      ],
+      "lv5": "+1 unit health and shields regeneration rate",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 8,
+      "systems": [
+        "Andus Reach",
+        "Ashes of Revenge",
+        "Burning Cairn",
+        "Forge of Souls",
+        "Ivory Steel",
+        "Neera's Gift",
+        "Typhon's Call",
+        "Void Star"
+      ]
+    },
+    {
+      "category": "Unit vision and range",
+      "lv1_4": [
+        "+0.5 unit vision range",
+        "+0.5 unit vision range",
+        "+0.5 unit vision range",
+        "+0.5 unit vision range"
+      ],
+      "lv5": "+0.1 unit attack range",
+      "lv5_clipped": false,
+      "lv5VisibleText": null,
+      "systemCount": 7,
+      "systems": [
+        "Artemis Grotto",
+        "Galactic Zenith",
+        "Leviathan's Wake",
+        "Noxious Energy",
+        "Quartzalian Berth",
+        "Sigma Vortex",
+        "Zeta Horizon"
+      ]
+    }
+  ],
+  "xolInvasion": {
+    "catalystsDisplayed": 26,
+    "ringWorldPowerDisplayed": 28160957,
+    "targetNames": [
+      "Leviathan's Wake",
+      "Inferno's Edge Stronghold",
+      "Burning Cairn",
+      "Igneous Cascade",
+      "Iotan Tears",
+      "Corundum Dream",
+      "Draconis Reach",
+      "Lambda Gateway",
+      "Sullen Dwarf",
+      "The Crucible",
+      "Tartarus Expanse",
+      "Andus Reach",
+      "Aquila Rift",
+      "Xenthic Fields",
+      "Astral Haven",
+      "Zeta Horizon",
+      "Magnetic Folly",
+      "Erebus Deep",
+      "Galactic Zenith",
+      "Magenta Bloom",
+      "Quartzalian Berth",
+      "Gelid Storm",
+      "Ivory Steel",
+      "Scarlett Ire",
+      "Stronghold Cronus",
+      "Crystallic Genesis",
+      "Sigma Vortex",
+      "Stronghold Orion",
+      "Celestial Forge Stronghold",
+      "Beta Clarity"
+    ],
+    "screenshots": [
+      "formation_proof/galmap_capture/extra/xol-invasion-1.png",
+      "formation_proof/galmap_capture/extra/xol-invasion-2.png",
+      "formation_proof/galmap_capture/extra/xol-invasion-3.png",
+      "formation_proof/galmap_capture/extra/xol-invasion-4.png"
+    ],
+    "catalystsCount": 26,
+    "ringWorldPower": 28160957,
+    "ringWorldPowerLatest": 28153224,
+    "ringWorldPowerEvidence": "formation_proof/galmap_capture/overview/overview_war_20261210.png",
+    "ringWorldParquetReference": {
+      "logical_node_id": 831268763,
+      "position_id": null,
+      "mapPanelVerified": false
+    }
+  },
+  "audit": {
+    "totalVisibleSystems": 82,
+    "capturedCount": 78,
+    "completeMasteryCount": 70,
+    "fuelUsed": 144,
+    "fuelRemaining": 56,
+    "fuelRoute": [
+      {
+        "from": "Sullen Dwarf",
+        "to": "Mercury Forge",
+        "cost": 25
+      },
+      {
+        "from": "Mercury Forge",
+        "to": "Stronghold Cronus",
+        "cost": 25
+      },
+      {
+        "from": "Stronghold Cronus",
+        "to": "Stronghold Tau",
+        "cost": 17
+      },
+      {
+        "from": "Stronghold Tau",
+        "to": "Gamma Swarm",
+        "cost": 27
+      },
+      {
+        "from": "Gamma Swarm",
+        "to": "Nebulon Drift",
+        "cost": 25
+      },
+      {
+        "from": "Nebulon Drift",
+        "to": "The Crucible",
+        "cost": 25
+      }
+    ],
+    "remainingUnvisitedNodes": [
+      {
+        "id": "dust-1054-645",
+        "name": null,
+        "region": "Northeast dust",
+        "status": "panel_not_captured",
+        "overviewEvidence": "formation_proof/galmap_capture/extra/northeast-dust-final.jpg",
+        "px": 1054,
+        "py": 645,
+        "nx": 0.7475177304964539,
+        "ny": 0.32908163265306123
+      },
+      {
+        "id": "dust-1107-739",
+        "name": null,
+        "region": "Northeast dust",
+        "status": "panel_not_captured",
+        "overviewEvidence": "formation_proof/galmap_capture/extra/northeast-dust-final.jpg",
+        "px": 1107,
+        "py": 739,
+        "nx": 0.7851063829787234,
+        "ny": 0.37704081632653064
+      },
+      {
+        "id": "dust-1157-857",
+        "name": null,
+        "region": "Northeast dust",
+        "status": "panel_not_captured",
+        "overviewEvidence": "formation_proof/galmap_capture/extra/northeast-dust-final.jpg",
+        "px": 1157,
+        "py": 857,
+        "nx": 0.8205673758865248,
+        "ny": 0.4372448979591837
+      },
+      {
+        "id": "dust-1175-1016",
+        "name": null,
+        "region": "Northeast dust",
+        "status": "panel_not_captured",
+        "overviewEvidence": "formation_proof/galmap_capture/extra/northeast-dust-final.jpg",
+        "px": 1175,
+        "py": 1016,
+        "nx": 0.8333333333333334,
+        "ny": 0.5183673469387755
+      }
+    ],
+    "remainingBlockedSystems": 4,
+    "unmatchedParquetNodes": [
+      {
+        "logical_node_id": 0,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_100"
+        ]
+      },
+      {
+        "logical_node_id": 1,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_101"
+        ]
+      },
+      {
+        "logical_node_id": 2,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_102"
+        ]
+      },
+      {
+        "logical_node_id": 3,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_103"
+        ]
+      },
+      {
+        "logical_node_id": 7,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_107"
+        ]
+      },
+      {
+        "logical_node_id": 8,
+        "node_names": [
+          "Draconis Reach",
+          "Shattered Light"
+        ],
+        "season_window_names": [],
+        "position_ids": [
+          "System_108"
+        ]
+      },
+      {
+        "logical_node_id": 10,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_110"
+        ]
+      },
+      {
+        "logical_node_id": 14,
+        "node_names": [
+          "Aurora Vale",
+          "Nebulon Drift"
+        ],
+        "season_window_names": [],
+        "position_ids": [
+          "System_114"
+        ]
+      },
+      {
+        "logical_node_id": 15,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_115"
+        ]
+      },
+      {
+        "logical_node_id": 18,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_118"
+        ]
+      },
+      {
+        "logical_node_id": 20,
+        "node_names": [
+          "Astral Haven",
+          "Forge of Souls"
+        ],
+        "season_window_names": [],
+        "position_ids": [
+          "System_120"
+        ]
+      },
+      {
+        "logical_node_id": 21,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "System_121"
+        ]
+      },
+      {
+        "logical_node_id": 25,
+        "node_names": [
+          "Noxious Energy",
+          "Solaris Reach"
+        ],
+        "season_window_names": [],
+        "position_ids": [
+          "System_125"
+        ]
+      },
+      {
+        "logical_node_id": 26,
+        "node_names": [
+          "Nexus Prime",
+          "Uanachian Whirlpool"
+        ],
+        "season_window_names": [],
+        "position_ids": [
+          "System_126"
+        ]
+      },
+      {
+        "logical_node_id": 42,
+        "node_names": [
+          "STRONGHOLD LEO"
+        ],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_42"
+        ]
+      },
+      {
+        "logical_node_id": 46,
+        "node_names": [
+          "STRONGHOLD TAU",
+          "Stronghold Nova Centauri"
+        ],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_46"
+        ]
+      },
+      {
+        "logical_node_id": 47,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_47"
+        ]
+      },
+      {
+        "logical_node_id": 52,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_52"
+        ]
+      },
+      {
+        "logical_node_id": 53,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_53"
+        ]
+      },
+      {
+        "logical_node_id": 54,
+        "node_names": [
+          "Astral Haven"
+        ],
+        "season_window_names": [
+          "Astral Haven"
+        ],
+        "position_ids": [
+          "TemplateNode_54"
+        ]
+      },
+      {
+        "logical_node_id": 57,
+        "node_names": [
+          "Iotan Tears"
+        ],
+        "season_window_names": [
+          "Iotan Tears"
+        ],
+        "position_ids": [
+          "TemplateNode_57"
+        ]
+      },
+      {
+        "logical_node_id": 58,
+        "node_names": [
+          "Igneous Cascade"
+        ],
+        "season_window_names": [
+          "Igneous Cascade"
+        ],
+        "position_ids": [
+          "TemplateNode_58"
+        ]
+      },
+      {
+        "logical_node_id": 61,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_61"
+        ]
+      },
+      {
+        "logical_node_id": 65,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_65"
+        ]
+      },
+      {
+        "logical_node_id": 66,
+        "node_names": [
+          "Crystallic Genesis"
+        ],
+        "season_window_names": [
+          "Crystallic Genesis"
+        ],
+        "position_ids": [
+          "TemplateNode_66"
+        ]
+      },
+      {
+        "logical_node_id": 67,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_67"
+        ]
+      },
+      {
+        "logical_node_id": 71,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_71"
+        ]
+      },
+      {
+        "logical_node_id": 73,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_73"
+        ]
+      },
+      {
+        "logical_node_id": 74,
+        "node_names": [],
+        "season_window_names": [],
+        "position_ids": [
+          "TemplateNode_74"
+        ]
+      }
+    ],
+    "capturedMarkerCounts": {
+      "stronghold": 9,
+      "xol": 33,
+      "homeworld": 3,
+      "shop": 7,
+      "shipyard": 3,
+      "xol_catalyst": 15
+    },
+    "rtsexitedCleanly": true,
+    "overviewStatus": "Extent visible in stitched reference; residual seams/selection labels; coordinates not pixel-verified.",
+    "notes": [
+      "Started with 200/200 regenerated fuel at Sullen Dwarf (Build 27273718). Captured Stronghold Orion (dust-937-669) for 0 fuel as it was already visible on the Eden Accord border.",
+      "Jumped Sullen Dwarf -> Mercury Forge (25) -> Stronghold Cronus (25), capturing both Eastern corridor systems (Stronghold Cronus and Erebus Deep).",
+      "Discovered own-alliance (Keeper Council) discount: Stronghold Cronus -> Stronghold Tau cost only 17 fuel, and Stronghold Tau -> Gamma Swarm cost only 27 fuel. Swept all 5 Northwest systems via Gamma Swarm -> Nebulon Drift (25) -> The Crucible (25), capturing Nebulon Drift, Beta Clarity, The Crucible, Sigma Vortex, and Celestial Forge Stronghold.",
+      "Stopped at The Crucible with 56/200 fuel remaining (Stronghold Orion quoted 85 fuel). Only 4 Northeast dust nodes remain (1054,645; 1107,739; 1157,857; 1175,1016) from the remaining name pool: Astral Haven, Crystallic Genesis, Igneous Cascade, Iotan Tears.",
+      "Added two visually verified hyperlanes observed on the live star map: Lights Bounty <-> Stronghold Orion and Lambda Gateway <-> Stronghold Cronus.",
+      "82 stars: 78 live panels captured (95.1%), 4 still behind Northeast dust. ZeroSpace (RTS.exe) exited cleanly via Quit to Desktop."
+    ],
+    "fuelRegeneratedObserved": 200,
+    "lastShipLocation": "The Crucible",
+    "fuelUsedTotal": 355,
+    "edgesCount": 143,
+    "edgesIncludingFogCount": 153,
+    "fuelStart": 200,
+    "fuelStopEvidence": "formation_proof/galmap_capture/extra/fuel-stop-20261210.png",
+    "remainingBlockedSystemNames": [
+      "Astral Haven",
+      "Crystallic Genesis",
+      "Igneous Cascade",
+      "Iotan Tears"
+    ],
+    "homeworldLanesAudited": true,
+    "homeworldLaneEvidence": {
+      "Obsidian Palace": "formation_proof/galmap_capture/overview/zoom_obsidian_homeworld.png",
+      "The High Council": "formation_proof/galmap_capture/overview/zoom_keeper_homeworld.png",
+      "Eden's Heart": "formation_proof/galmap_capture/overview/zoom_eden_homeworld.png"
+    },
+    "homeworldRegionLanesAdded": [
+      [
+        "Ebony Keep",
+        "Forge of Souls"
+      ],
+      [
+        "Forge of Souls",
+        "Helios Crossing"
+      ],
+      [
+        "Forge of Souls",
+        "Obsidian Palace"
+      ],
+      [
+        "Forge of Souls",
+        "Starless Sky"
+      ],
+      [
+        "Forge of Souls",
+        "Wild's End"
+      ]
+    ],
+    "homeworldRegionLanesRemoved": [
+      [
+        "Ebony Keep",
+        "Starless Sky"
+      ],
+      [
+        "Helios Crossing",
+        "Starless Sky"
+      ]
+    ],
+    "homeworldLaneDetailEvidence": "formation_proof/galmap_capture/scratch/obsidian-clean.jpg",
+    "verifiedParquetMatchCount": 53
+  },
+  "overviewWidth": 1410,
+  "overviewHeight": 1960,
+  "edgesWithFoggedEndpoints": [
+    [
+      "Andus Reach",
+      "dust-1107-739"
+    ],
+    [
+      "Andus Reach",
+      "dust-1157-857"
+    ],
+    [
+      "Corundum Dream",
+      "dust-1157-857"
+    ],
+    [
+      "Corundum Dream",
+      "dust-1175-1016"
+    ],
+    [
+      "Heigen Stream",
+      "dust-1175-1016"
+    ],
+    [
+      "Idal's Word",
+      "dust-1175-1016"
+    ],
+    [
+      "Stronghold Orion",
+      "dust-1054-645"
+    ],
+    [
+      "dust-1054-645",
+      "dust-1107-739"
+    ],
+    [
+      "dust-1107-739",
+      "dust-1157-857"
+    ],
+    [
+      "dust-1157-857",
+      "dust-1175-1016"
+    ]
+  ]
+}

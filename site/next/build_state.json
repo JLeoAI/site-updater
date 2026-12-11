@@ -1,0 +1,35 @@
+{
+ "build": "27273718",
+ "old_build": "26864440",
+ "installed": "27273718",
+ "patch": "2026-12-10",
+ "patch_at": "2026-12-10T05:41",
+ "patch_from": "2026-12-10T05:41",
+ "patch_label": "Since Update #21 (10 Dec)",
+ "lab_build": "27273718",
+ "lab_patch": "2026-12-10",
+ "removed": [
+  "RI_Ability_Eruption_CostReduce_C",
+  "RI_Harbinger_T2Armor_C",
+  "RI_Harbinger_T2Speed_C",
+  "RI_Lasher_HeavyBonus_C",
+  "RI_Xol_Army_Armor_C"
+ ],
+ "no_words": [],
+ "no_tier": [],
+ "seen": {
+  "27273718": "2026-12-10T05:41"
+ },
+ "past": [
+  {
+   "build": "26864440",
+   "patch_at": "2026-11-23T10:14",
+   "patch_label": "Since Update #20 (23 Nov)",
+   "until": "2026-12-10T05:41"
+  }
+ ],
+ "watch": {
+  "status": "ok",
+  "text": "build 27273718 in use (cloud updater)"
+ }
+}

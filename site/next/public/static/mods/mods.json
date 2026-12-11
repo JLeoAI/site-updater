@@ -1,0 +1,1362 @@
+{
+ "updated": "2026-12-10T16:51:36Z",
+ "get": "https://zs-mods-yyxwjiydljsi.pages.dev/e9inf974czjs9j4c9hvoxv26wo1r/ZeroSpaceMods.exe",
+ "manager_size": 9493868,
+ "ready_code": "GEJ3-LNDH",
+ "ready_names": [
+  "JayXP Mod (ZeroSpace Light Mode)",
+  "Observer Pro (Tournament HUD + Auto-Director)",
+  "Staratt Mod",
+  "Super Zero Bros.",
+  "DOOM: Protectorate Hangar",
+  "ZeroSpace Battle Chess",
+  "Grell Outbreak FPS",
+  "Ironhaven",
+  "Performance & Readability",
+  "Sunfall",
+  "The Spitter",
+  "The Fat-aclyst",
+  "Virulent Spines",
+  "New icons"
+ ],
+ "mods": [
+  {
+   "id": "jayxp-mod",
+   "name": "JayXP Mod (ZeroSpace Light Mode)",
+   "kind": "Light Mode & UI",
+   "line": "Have you always wanted to be blinded while playing ZeroSpace? Now you can. One-click live Light Mode toggle across every menu, lobby, settings screen, and HUD \u2014 from Luxury Porcelain Light to Discord Light Mode to Solar Flare.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v1.0",
+   "size": 4300841,
+   "notes": [
+    "Press F6 anytime (or click the floating JAYXP MODE pill) for a live toggle across every menu, lobby, settings screen, and in-match HUD \u2014 with a tactical flashbang transition.",
+    "Press F7 (or click LUX / DSC / SOL) to cycle 3 escalating brightness tiers on the fly: Luxury Porcelain Light (tasteful ivory & champagne gold), Discord Light Mode (pure white & Blurple), and Solar Flare (weaponized nuclear daylight).",
+    "100% instant restore back to stock Dark Mode on the next F6 tap (even while paused). Custom games and menus only \u2014 zero Steam file edits, 1-click uninstall."
+   ],
+   "pic": "/static/mods/jayxp-mod.webp?v=5cce26dd",
+   "video": "/static/mods/jayxp-mod-trailer.mp4?v=5cce26dd",
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "Staratt Mod"
+   ],
+   "play_url": "",
+   "manual_files": [
+    {
+     "name": "ZSMod_JayXPLightMode_P.pak",
+     "size": 4292486,
+     "url": "files/jayxp-mod/5cce26dd/ZSMod_JayXPLightMode_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZSMap_MainMenu_JayXP_P.pak",
+     "size": 8355,
+     "url": "files/jayxp-mod/5cce26dd/ZSMap_MainMenu_JayXP_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27273718",
+    "branch": "public"
+   },
+   "details": {
+    "summary": "Inspired by community legend JayXP, this mod asks the boldest question in RTS history: what if ZeroSpace's sleek dark sci-fi UI could illuminate your entire postcode? Toggle live between stock Dark Mode and three carefully calibrated blindness tiers \u2014 complete with a boosted daylight Main Menu, flashbang activation bloom, and a one-tap mercy button back to Dark Mode.",
+    "sections": [
+     {
+      "title": "1. One-Click Live Toggle (F6 & Floating Pill)",
+      "file": "Hotkey: F6 (toggle) \u00b7 F7 (cycle preset) \u00b7 Works across Main Menu, Lobbies, Settings & In-Match HUD",
+      "problem": "ZeroSpace ships exclusively in moody dark-mode steel and shadow, leaving late-night commanders with dangerously relaxed retinas.",
+      "fix": "Press F6 or click the floating toggle pill anywhere in the UI to flip Light Mode ON or OFF live with zero restart required \u2014 every menu, lobby panel, settings page, and in-match HUD frame transforms immediately."
+     },
+     {
+      "title": "2. Three Escalating Brightness Levels (LUX \u00b7 DSC \u00b7 SOL)",
+      "file": "Tier 1: Luxury Porcelain Light \u00b7 Tier 2: Discord Light Mode \u00b7 Tier 3: Solar Flare",
+      "problem": "A single brightness setting cannot satisfy both civilized light-theme connoisseurs and chaotic agents who want their monitor visible from orbit.",
+      "fix": "Cycle live with F7 or the LUX / DSC / SOL buttons between Luxury Porcelain Light (museum-grade alabaster, champagne gold, and sapphire ink), Discord Light Mode (aggressive pure-white & Blurple nostalgia that makes friends flinch on Discord stream), and Solar Flare (300% high-lumen HDR daylight saturation \u2014 sunglasses not included)."
+     },
+     {
+      "title": "3. Tactical Flashbang Transition",
+      "file": "Live whiteout bloom & custom SFX on Light Mode activation",
+      "problem": "Quietly fading into Light Mode fails to respect the spiritual gravity of turning on a light theme at 2:00 AM.",
+      "fix": "Activating Light Mode triggers a crisp, unmistakable flashbang whiteout and audio sting before settling cleanly into your active brightness tier \u2014 guaranteed comedy on stream and in watch parties."
+     },
+     {
+      "title": "4. Brightened Main Menu & Full Lobby Coverage",
+      "file": "Main Menu lighting boost + Custom Match Lobby & In-Match HUD hooks (auto-swaps cleanly with Staratt Mod)",
+      "problem": "Turning the UI white while leaving the 3D Main Menu lighting dark only blinds half the screen.",
+      "fix": "Lifts the Main Menu lighting alongside every frontend tab, Versus screen, Galactic War view, Settings page, Custom Lobby, and in-match HUD \u2014 while keeping the 3D battlefield crystal clear at full 60 FPS."
+     },
+     {
+      "title": "5. 100% Instant Dark Mode Restore & Zero Steam Edits",
+      "file": "Press F6 again to restore stock Dark Mode \u00b7 Loads via -pakdir outside Steam",
+      "problem": "Permanent visual replacers force a full game restart the second your eyes ask for mercy.",
+      "fix": "Tap F6 or click the floating pill again to revert every cached panel, text color, HUD element, and lighting state straight back to stock Dark Mode instantaneously (works even while paused). Custom games and menus only; Steam's Content/Paks folder is never modified."
+     }
+    ]
+   },
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_JayXPLightMode_P.pak",
+     "size": 4292486
+    },
+    {
+     "name": "ZSMap_MainMenu_JayXP_P.pak",
+     "size": 8355
+    }
+   ],
+   "overrides": [
+    "Assets/Materials/GUI/MGUI_BackgroundUI",
+    "Assets/Materials/GUI/MGUI_GradienInvertedRadialFade",
+    "Assets/Materials/GUI/MGUI_GradientVerticalFade",
+    "Assets/Materials/GUI/MGUI_GradientVerticalRadialFade",
+    "Mods/JayXP/Art/T_JayXP_ButtonPlate",
+    "Mods/JayXP/Art/T_JayXP_FlashFlare",
+    "Mods/JayXP/Art/T_JayXP_Moon",
+    "Mods/JayXP/Art/T_JayXP_PanelFrame",
+    "Mods/JayXP/Art/T_JayXP_PorcelainTile",
+    "Mods/JayXP/Art/T_JayXP_Sun",
+    "Mods/JayXP/Art/T_JayXP_Sunglasses",
+    "Mods/JayXP/Audio/S_JayXP_Click",
+    "Mods/JayXP/Audio/S_JayXP_DarkClick",
+    "Mods/JayXP/Audio/S_JayXP_Flashbang",
+    "Mods/JayXP/BP_Director_JayXP",
+    "Mods/JayXP/BP_JayXPBootstrap",
+    "Mods/JayXP/BP_JayXPSave",
+    "Mods/JayXP/MPC_JayXP",
+    "Mods/JayXP/Materials/M_JayXP_DaySky",
+    "Mods/JayXP/Materials/M_JayXP_Flashbang",
+    "Mods/JayXP/WBP_JayXP_Flash",
+    "Mods/JayXP/WBP_JayXP_MatchHook",
+    "Mods/JayXP/WBP_JayXP_Toggle",
+    "Nova/UI/Combat/CombatHUD/ExtraInfo/Resources/W_Combat_Resources",
+    "Nova/UI/Lobby/SessionLobby/W_Menu_GameLobby",
+    "Nova/UI/M_UI_Vignette",
+    "Nova/UI/MainMenu/M_UI_ProfileHolo",
+    "Nova/UI/MainMenu/MatchFound/Materials/M_MF_Backdrop",
+    "Nova/UI/ShipConsole/Materials/M_SC_Slice",
+    "RTSGameSample/Maps/MainMenu",
+    "UserInterface/Assets/Materials/Borders/M_UI_TextEntryBorder",
+    "UserInterface/Assets/Materials/Buttons/M_UI_FrontendButton",
+    "UserInterface/Assets/Materials/Buttons/M_UI_FrontendButtonColored",
+    "UserInterface/Assets/Materials/Images/M_UI_SimpleBoxBorder"
+   ],
+   "overrides_count": 34
+  },
+  {
+   "id": "observer-pro",
+   "name": "Observer Pro (Tournament HUD + Auto-Director)",
+   "kind": "Spectator & Replay",
+   "line": "Turn ZeroSpace replays and custom-game casts into a live ESL/DreamHack broadcast: Cinematic Auto-Director camera with smooth gimbal gliding, quiet-time base tours & dynamic fight zoom, WCS 3.0 obsidian HUD, 10 SC2 stat tabs, smart 3D Auto Picture-in-Picture, F8 Live Instant Replay, and custom transparent logos under watchtowers.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v2.0",
+   "size": 4608409,
+   "notes": [
+    "Press F11 anytime for the 3-tab broadcast control room: SETTINGS (14 live toggles + 1-click Classic fallback), DIRECTOR (camera speed, transition style, shot hold, manual yield time, quiet-time tours, harass PiP mode, dynamic fight zoom, hero/tower priority + Cinematic / Tournament / Action presets), and HOTKEYS.",
+    "Click the pulsing top-right Auto-Director dot (Cyan = directing, Amber = yielded to your mouse) or press Ctrl+Shift+A to toggle hands-free broadcast directing anytime \u2014 it catches battles, harvester raids, hero clutches, and contested watchtowers automatically.",
+    "Drop your own transparent PNGs into ZeroSpace/Saved/ObsPro/logos/ (streamer.png, p1.png, p2.png) to project your brand upright under every watchtower and HQ \u2014 custom games and replays only, never touches your Steam files or ranked ladder play."
+   ],
+   "pic": "/static/mods/observer-pro.webp?v=f07e4b3d",
+   "video": "/static/mods/observer-pro-trailer.mp4?v=f07e4b3d",
+   "sliders": null,
+   "requires": [],
+   "clashes": [],
+   "play_url": "",
+   "manual_files": [
+    {
+     "name": "ZSMod_ObsPro_P.pak",
+     "size": 4608409,
+     "url": "files/observer-pro/f07e4b3d/ZSMod_ObsPro_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "26864440",
+    "branch": "public"
+   },
+   "details": {
+    "summary": "Built for ZeroSpace casters, streamers, and replay viewers who want StarCraft II WCS 3.0 / GameHeart clarity paired with a genuinely cinematic Auto-Director that catches every fight, worker raid, hero clutch, and watchtower battle automatically. Every speed, pacing, and overlay control is tunable live inside F11 and loads strictly inside Replay and Live Spectator modes.",
+    "sections": [
+     {
+      "title": "1. Cinematic Auto-Director & F11 Director Control Room",
+      "file": "Hotkey: Ctrl+Shift+A (or click top-right dot) \u00b7 F11 -> DIRECTOR tab \u00b7 3 One-Click Presets",
+      "problem": "Solo casters, streamers, and replay watchers either miss off-screen skirmishes or suffer jerky teleporting cameras that ping-pong between tiny pokes.",
+      "fix": "Framerate-independent smooth gimbal camera physics glide seamlessly into battles, prioritize fighting heroes (especially low-HP clutches), harvester raids, and contested watchtowers, hold shots to stop camera ping-pong, gently zoom out on massive clashes, smoothly tour bases and armies during quiet moments, and instantly step aside for 3\u201315 seconds whenever you move the mouse. Tune 10 live controls or pick Cinematic, Tournament, or Action presets inside F11 -> DIRECTOR."
+     },
+     {
+      "title": "2. Smart 3D Auto Picture-in-Picture & Fight Clash Bar",
+      "file": "Hotkeys: Ctrl+P manual PiP \u00b7 Tab or Click PiP to swap main camera \u00b7 Off / Auto PiP / Aggressive",
+      "problem": "When a drop or harvester raid hits an expansion during a main-army fight, viewers normally miss one of the two fronts.",
+      "fix": "Automatically opens a smooth-tracking live 3D second camera window in the bottom-left for off-screen harvester raids, secondary combat fronts, and contested watchtowers, paired with a minimal Fight Clash Bar showing live army value and resources lost. Press Tab or click the PiP window to swap cameras with a crisp broadcast flash."
+     },
+     {
+      "title": "3. WCS 3.0 Obsidian HUD & 10 SC2 Stat Tabs",
+      "file": "Hotkeys: D / U / A / I / R / S / L / G / T / M \u00b7 ` (Tilde) flips corner \u00b7 1 / 2 / E vision",
+      "problem": "Stock spectator bars span the bottom of the screen, truncate unit production, and lack quick SC2-style stat tab switching and series score tracking.",
+      "fix": "Clean top-center midnight obsidian scoreboard with radial halo-lit faction & production portraits, supply-block pulse, series scoreboard (Shift+0..9 / Ctrl+0..9 / Ctrl+Shift+1..9, Ctrl+X side swap), anchored Hero & Power micro-strip, and 10 live stat tabs (Production, Units, Army, Income, Resources, Spending, Units Lost, Upgrades, Buildings, Supply & Power)."
+     },
+     {
+      "title": "4. Team-Tinted Mercenary, Upgrade & Harvester Raid Cards",
+      "file": "Replaces stock right-edge popups cleanly \u00b7 Per-player Harvester Raid alerts",
+      "problem": "Default mercenary purchase popups sit in washed-out brown boxes and harvester losses during multi-prong raids are easy to miss mid-cast.",
+      "fix": "Replaces ZeroSpace's research and mercenary popups with sleek team-tinted obsidian cards featuring radial-halo icons and live progress sweeps, plus automatic per-player Harvester Raid and Upgrade completion chips."
+     },
+     {
+      "title": "5. Real 3D Live Instant Replay (F8) & Custom Map Logos",
+      "file": "F8 slow-mo replay \u00b7 F9 highlight bookmark \u00b7 Saved/ObsPro/logos/{streamer,p1,p2}.png",
+      "problem": "Rewatching a huge clash mid-cast normally forces a disruptive seek, and tournament hosts have no built-in way to place event logos on the battlefield.",
+      "fix": "A rolling VRAM replay buffer captures the last 5 seconds and replays the fight on demand in 0.62x slow-motion inside the corner frame (even while paused!), with optional Full-Screen Rewind. Also projects crisp transparent logos upright under every Watchtower and beside each HQ directly from Saved/ObsPro/logos/ with zero repacking."
+     },
+     {
+      "title": "6. Interactive F11 Settings & 1-Click Classic Fallback",
+      "file": "Hotkey: F11 (or click top-right gear icon) \u00b7 Saves all HUD & Director settings automatically",
+      "problem": "Broadcast mods with hardcoded overlays are hard to customize live on stream or turn off mid-match.",
+      "fix": "Press F11 anytime to toggle any of the 14 HUD features, dial in your Auto-Director feel, check the built-in 2-column Hotkeys reference, swap player sides, trigger Instant Replay, or flip back to 100% pure Classic ZeroSpace UI (including hiding map decals) in one click. Automatically falls back cleanly in 2v2/FFA lobbies."
+     }
+    ]
+   },
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_ObsPro_P.pak",
+     "size": 4608409
+    }
+   ],
+   "overrides": [
+    "Mods/ObsPro/Art/T_ObsPro_Eye",
+    "Mods/ObsPro/Art/T_ObsPro_Flux",
+    "Mods/ObsPro/Art/T_ObsPro_Gear",
+    "Mods/ObsPro/Art/T_ObsPro_Harvester",
+    "Mods/ObsPro/Art/T_ObsPro_Hexite",
+    "Mods/ObsPro/Art/T_ObsPro_LogoP1",
+    "Mods/ObsPro/Art/T_ObsPro_LogoP2",
+    "Mods/ObsPro/Art/T_ObsPro_LogoStreamer",
+    "Mods/ObsPro/Art/T_ObsPro_Race_Grell",
+    "Mods/ObsPro/Art/T_ObsPro_Race_Legion",
+    "Mods/ObsPro/Art/T_ObsPro_Race_Protectorate",
+    "Mods/ObsPro/Art/T_ObsPro_Race_Xol",
+    "Mods/ObsPro/Art/T_ObsPro_Replay",
+    "Mods/ObsPro/Art/T_ObsPro_Supply",
+    "Mods/ObsPro/Art/T_ObsPro_Sword",
+    "Mods/ObsPro/BP_ObsProDirector",
+    "Mods/ObsPro/BP_ObsProPiPCam",
+    "Mods/ObsPro/BP_ObsProSave",
+    "Mods/ObsPro/Materials/M_ObsPro_Bar",
+    "Mods/ObsPro/Materials/M_ObsPro_Glass",
+    "Mods/ObsPro/Materials/M_ObsPro_LogoDecal",
+    "Mods/ObsPro/Materials/M_ObsPro_PiP",
+    "Mods/ObsPro/WBP_ObsProHUD",
+    "Nova/UI/Combat/ObserverScreen/ObserverVision/W_ObservedPlayerVisionDisplay",
+    "RTSGameSample/UI/ResearchNotificationEnding"
+   ],
+   "overrides_count": 25
+  },
+  {
+   "id": "staratt-mod",
+   "name": "Staratt Mod",
+   "kind": "5-Game Queue Arcade",
+   "line": "Play 5 full 3D ZeroSpace minigames right inside the Main Menu while you wait in queue \u2014 covers the top bar, leaves your queue timer & chat completely visible, and closes automatically the instant your match pops.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v2",
+   "size": 2584670,
+   "notes": [
+    "Includes 5 games in one sleek obsidian-glass Game Picker: 3D ZeroSpace Sort, Super Zero Bros., DOOM: Protectorate Hangar, Battle Chess, and Grell Outbreak FPS.",
+    "Click the STARATT MOD pill (or press F7) on the Main Menu to open; your bottom queue timer, Cancel Queue button, rank & chat stay 100% visible and clickable the whole time.",
+    "Auto-closes cleanly the instant Match Found triggers so you never miss a pop. Doesn't touch your Steam files; 1-click uninstall."
+   ],
+   "pic": "/static/mods/staratt-mod.webp?v=9785b6a9",
+   "video": "/static/mods/staratt-mod-trailer.mp4?v=9785b6a9",
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "JayXP Mod (ZeroSpace Light Mode)"
+   ],
+   "play_url": "",
+   "manual_files": [
+    {
+     "name": "ZSMod_StarattMod_P.pak",
+     "size": 2576304,
+     "url": "files/staratt-mod/9785b6a9/ZSMod_StarattMod_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZSMap_MainMenu_StarattMod_P.pak",
+     "size": 8366,
+     "url": "files/staratt-mod/9785b6a9/ZSMap_MainMenu_StarattMod_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "26864440",
+    "branch": "public"
+   },
+   "details": {
+    "summary": "Named affectionately after Rank #1 ladder legend StarAtt and those long high-MMR queue waits. Staratt Mod opens a classy resizable-feel arcade hub right over ZeroSpace's Main Menu while keeping the bottom matchmaking & chat strip visible at all times \u2014 and shuts itself down cleanly the instant your match is found.",
+    "sections": [
+     {
+      "title": "1. 3D ZeroSpace Sort",
+      "file": "Live 3D SceneCapture viewport inside Main Menu",
+      "problem": "Staring at a spinning Finding Match timer for 10 minutes.",
+      "fix": "Box-select and move animated 3D Protectorate, Grell, Legion & Xol units into their matching corner faction rings with RTS controls, escalating rounds, floor hazards, and slow-time crystals."
+     },
+     {
+      "title": "2. Super Zero Bros. (3-Stage Speedrun Platformer)",
+      "file": "Stages 1-1 Frontier, 1-2 Biomass Cavern, 1-3 Legion Citadel",
+      "problem": "Waiting with nothing quick and replayable to chase a PB on.",
+      "fix": "Run, jetpack, stomp Grell Stingers, grab 3D golden ammo pickups, battle the 12-HP Thresher boss, and track your MM:SS.cc speedrun time (want to post to the live global Top 20 leaderboard? Play the standalone Super Zero Bros. mod below!)."
+     },
+     {
+      "title": "3. DOOM: Protectorate Hangar (Retro 3D FPS)",
+      "file": "7 Protectorate & Merc weapons \u00b7 18 animated enemies \u00b7 2 secrets",
+      "problem": "Need instant arcade combat between ladder games.",
+      "fix": "Dark Phobos dusk lighting, 7 ZeroSpace weapons (including Bastion Flamethrower, Sentinel Rocket Launcher & secret Weapon-X BFG), 360-degree mouse look, and classic corridor combat."
+     },
+     {
+      "title": "4. ZeroSpace Battle Chess (4 Races \u00b7 3 AI Levels)",
+      "file": "24 real animated ZeroSpace units \u00b7 1.8s 3D combat duels",
+      "problem": "Want a brainy tactics warm-up before a macro game.",
+      "fix": "Full 8x8 obsidian & brushed-slate board featuring Protectorate, Grell, Legion, and Xol armies with 3 AI difficulties, undo, camera modes, and live 3D capture duels."
+     },
+     {
+      "title": "5. Grell Outbreak (Wave Survival FPS)",
+      "file": "LV-426 dusk colony siege \u00b7 Tactical visor HUD",
+      "problem": "Want to warm up your aim against swarming Grell.",
+      "fix": "Hold the twilight outpost against escalating Grell waves with muzzle-reactive flashlight, Pack-a-Punch upgrades, grenades, and tactical visor HUD."
+     }
+    ]
+   },
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_StarattMod_P.pak",
+     "size": 2576304
+    },
+    {
+     "name": "ZSMap_MainMenu_StarattMod_P.pak",
+     "size": 8366
+    }
+   ],
+   "overrides": [
+    "Mods/StarattMod/BP_Director_Staratt",
+    "Mods/StarattMod/BP_Game_BattleChess",
+    "Mods/StarattMod/BP_Game_DoomZS",
+    "Mods/StarattMod/BP_Game_GrellOutbreak",
+    "Mods/StarattMod/BP_Game_Platformer2D",
+    "Mods/StarattMod/BP_Game_Sort3D",
+    "Mods/StarattMod/BP_StarattCam",
+    "Mods/StarattMod/BP_StarattGameBase",
+    "Mods/StarattMod/BP_StarattLight",
+    "Mods/StarattMod/BP_StarattMesh",
+    "Mods/StarattMod/BP_StarattProp",
+    "Mods/StarattMod/BP_StarattUnit",
+    "Mods/StarattMod/M_StarattLit",
+    "Mods/StarattMod/M_StarattRT",
+    "Mods/StarattMod/M_StarattTrans",
+    "Mods/StarattMod/WBP_StarattHub",
+    "RTSGameSample/Maps/MainMenu"
+   ],
+   "overrides_count": 17
+  },
+  {
+   "id": "super-zero-bros",
+   "name": "Super Zero Bros.",
+   "kind": "2D Platformer",
+   "line": "Full-screen 3-stage Mario-style 2D platformer built inside ZeroSpace with Ridley Scott twilight lighting, golden ammo pickups, Thresher boss fight, and a live global speedrun leaderboard.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v4.1",
+   "size": 289500597,
+   "notes": [
+    "3 handcrafted stages: 1-1 Protectorate Frontier -> 1-2 Biomass Cavern -> 1-3 Legion Citadel & 12-HP Thresher Boss.",
+    "Controls: A/D run, W/Space jump, hold Jump/Shift for Jetpack, J/LMB Pulse Rifle, E/RMB Frag Grenade, Q Stim Pack, F Orbital Strike, F5 full speedrun restart.",
+    "Live MM:SS.cc speedrun timer with per-stage splits and an in-game global Top 20 leaderboard powered by arrivalofthereplays.com."
+   ],
+   "pic": "/static/mods/super-zero-bros.webp?v=d4736dd0",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "DOOM: Protectorate Hangar",
+    "ZeroSpace Battle Chess",
+    "Grell Outbreak FPS",
+    "Ironhaven"
+   ],
+   "play_url": "/Game/Mods/Maps/ZS_Platformer2D?listen??customgame=1",
+   "manual_files": null,
+   "game_build": {
+    "buildid": "26864440",
+    "branch": "public"
+   },
+   "details": null,
+   "leaderboard": {
+    "game": "szb",
+    "title": "Super Zero Bros. \u2014 Live Global Speedrun Leaderboard",
+    "note": "Finish Stage 1-3 in-game to submit your verified time straight to this live global Top 20."
+   },
+   "files": [
+    {
+     "name": "ZSMod_Platformer2D_P.pak",
+     "size": 1027052
+    },
+    {
+     "name": "ZSMap_Platformer2D_P.pak",
+     "size": 288473545
+    }
+   ],
+   "overrides": [
+    "Mods/Maps/ZS_Platformer2D",
+    "Mods/Maps/ZS_Platformer2D_BuiltData",
+    "Mods/Platformer2D/BP_ArcadeCamera",
+    "Mods/Platformer2D/BP_ArcadeHero",
+    "Mods/Platformer2D/BP_ArcadeOrb",
+    "Mods/Platformer2D/BP_Director_Platformer2D",
+    "Mods/Platformer2D/WBP_Platformer2D",
+    "Nova/Maps/DT_MapInfos"
+   ],
+   "overrides_count": 8
+  },
+  {
+   "id": "doom-zs",
+   "name": "DOOM: Protectorate Hangar",
+   "kind": "Retro FPS",
+   "line": "Full-screen E1M1-inspired retro 3D FPS set inside a dark Phobos-lit Protectorate Hangar with 7 ZeroSpace weapons, 18 animated enemies, 2 secrets, and 360-degree mouse look.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v2",
+   "size": 289936164,
+   "notes": [
+    "7 Protectorate & Exotic Merc weapons including Pulse Rifle, Combat Shotgun, Bastion Flamethrower, Sentinel Rocket Launcher, Valkaru Arc Blaster & secret Weapon-X BFG.",
+    "Dark Phobos twilight atmosphere with colored corridor light pools and a moving tactical helmet light.",
+    "Controls: WASD move, Mouse look, LMB fire, 1-7 weapons, E interact/doors, F5 manual restart."
+   ],
+   "pic": "/static/mods/doom-zs.webp?v=e90157fb",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "Super Zero Bros.",
+    "ZeroSpace Battle Chess",
+    "Grell Outbreak FPS",
+    "Ironhaven"
+   ],
+   "play_url": "/Game/Mods/Maps/ZS_DoomZS?listen??customgame=1",
+   "manual_files": null,
+   "game_build": {
+    "buildid": "26864440",
+    "branch": "public"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_DoomZS_P.pak",
+     "size": 1462745
+    },
+    {
+     "name": "ZSMap_DoomZS_P.pak",
+     "size": 288473419
+    }
+   ],
+   "overrides": [
+    "Mods/DoomZS/BP_ArcadeCamera",
+    "Mods/DoomZS/BP_ArcadeHero",
+    "Mods/DoomZS/BP_ArcadeOrb",
+    "Mods/DoomZS/BP_Director_DoomZS",
+    "Mods/DoomZS/BP_DoomLight",
+    "Mods/DoomZS/BP_DoomStruct",
+    "Mods/DoomZS/WBP_DoomZS",
+    "Mods/Maps/ZS_DoomZS",
+    "Mods/Maps/ZS_DoomZS_BuiltData",
+    "Nova/Maps/DT_MapInfos"
+   ],
+   "overrides_count": 10
+  },
+  {
+   "id": "battle-chess",
+   "name": "ZeroSpace Battle Chess",
+   "kind": "3D Strategy",
+   "line": "Full-screen 3D Battle Chess with all 4 ZeroSpace races (24 animated units), 3 AI difficulties, live 1.8s 3D combat capture duels, and dramatic Ridley Scott dark monolith lighting.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v2",
+   "size": 289423369,
+   "notes": [
+    "Play Protectorate, Grell, Legion, or Xol against 3 AI levels (Scout, Commander, Grandmaster) with legal-move highlights, castling, promotion, and undo.",
+    "Full 8x8 obsidian & brushed silver-slate board with 3 camera angles (C to cycle), Z undo, R new match, M music, F9 HUD."
+   ],
+   "pic": "/static/mods/battle-chess.webp?v=09989b3c",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "Super Zero Bros.",
+    "DOOM: Protectorate Hangar",
+    "Grell Outbreak FPS",
+    "Ironhaven"
+   ],
+   "play_url": "/Game/Mods/Maps/ZS_BattleChess?listen??customgame=1",
+   "manual_files": null,
+   "game_build": {
+    "buildid": "26864440",
+    "branch": "public"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_BattleChess_P.pak",
+     "size": 949845
+    },
+    {
+     "name": "ZSMap_BattleChess_P.pak",
+     "size": 288473524
+    }
+   ],
+   "overrides": [
+    "Mods/BattleChess/BP_ArcadeCamera",
+    "Mods/BattleChess/BP_ChessLight",
+    "Mods/BattleChess/BP_ChessPiece",
+    "Mods/BattleChess/BP_ChessTile",
+    "Mods/BattleChess/BP_Director_BattleChess",
+    "Mods/BattleChess/WBP_BattleChess",
+    "Mods/Maps/ZS_BattleChess",
+    "Mods/Maps/ZS_BattleChess_BuiltData",
+    "Nova/Maps/DT_MapInfos"
+   ],
+   "overrides_count": 9
+  },
+  {
+   "id": "grell-outbreak",
+   "name": "Grell Outbreak FPS",
+   "kind": "Wave Survival FPS",
+   "line": "Full-screen LV-426 dusk colony siege FPS: defend a twilight Protectorate outpost against escalating Grell swarms with 360-degree mouse look, tactical visor HUD, and muzzle-reactive flashlight.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v2",
+   "size": 289521298,
+   "notes": [
+    "Earn Flux from every kill to buy upgrades, grenades, Pack-a-Punch weapons, and ammo crates between waves.",
+    "Controls: WASD move, Mouse aim, LMB fire, R reload, G grenade, E interact, F1 controls."
+   ],
+   "pic": "/static/mods/grell-outbreak.webp?v=c2ee55b6",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "Super Zero Bros.",
+    "DOOM: Protectorate Hangar",
+    "ZeroSpace Battle Chess",
+    "Ironhaven"
+   ],
+   "play_url": "/Game/Mods/Maps/ZS_GrellZombies?listen??customgame=1",
+   "manual_files": null,
+   "game_build": {
+    "buildid": "26864440",
+    "branch": "public"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_GrellZombies_P.pak",
+     "size": 1047753
+    },
+    {
+     "name": "ZSMap_GrellZombies_P.pak",
+     "size": 288473545
+    }
+   ],
+   "overrides": [
+    "Mods/GrellZombies/BP_ArcadeCamera",
+    "Mods/GrellZombies/BP_ArcadeHero",
+    "Mods/GrellZombies/BP_ArcadeOrb",
+    "Mods/GrellZombies/BP_Director_GrellZombies",
+    "Mods/GrellZombies/BP_ZomLight",
+    "Mods/GrellZombies/BP_ZomStruct",
+    "Mods/GrellZombies/WBP_GrellZombies",
+    "Mods/Maps/ZS_GrellZombies",
+    "Mods/Maps/ZS_GrellZombies_BuiltData",
+    "Nova/Maps/DT_MapInfos"
+   ],
+   "overrides_count": 10
+  },
+  {
+   "id": "ironhaven",
+   "name": "Ironhaven",
+   "kind": "Map",
+   "line": "A new 1v1 city map: raised main bases, a canal crossed by three tower bridges, and two footbridges blocked by rocks.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v3",
+   "size": 293923768,
+   "notes": [
+    "Checked in game: a full Hard AI v Hard AI match ran to the end (26:23).",
+    "Layout, ground, lighting and minimap are new; the buildings and props are the game's own city art."
+   ],
+   "pic": "/static/mods/ironhaven.webp?v=9f60d297",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "Super Zero Bros.",
+    "DOOM: Protectorate Hangar",
+    "ZeroSpace Battle Chess",
+    "Grell Outbreak FPS"
+   ],
+   "play_url": "/Game/Mods/Maps/Ironhaven?listen??customgame=1",
+   "manual_files": null,
+   "game_build": {
+    "buildid": "27079314",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMap_Ironhaven_P.pak",
+     "size": 293923768
+    }
+   ],
+   "overrides": [
+    "Mods/Maps/Ironhaven",
+    "Mods/Maps/Ironhaven_BuiltData",
+    "Mods/Maps/MI_Landscape_Ironhaven",
+    "Mods/Maps/TGUI_Minimap_Ironhaven",
+    "Mods/Maps/TGUI_map_Ironhaven",
+    "Nova/Maps/DT_MapInfos"
+   ],
+   "overrides_count": 6
+  },
+  {
+   "id": "performance",
+   "name": "Performance & Readability",
+   "kind": "Performance",
+   "line": "Engine config & Niagara budget fixes for higher minimum FPS, fewer combat freezes, and a shadow-free/fog-free Low mode (bloom and normal brightness kept).",
+   "status": "ready",
+   "status_text": "",
+   "version": "v1",
+   "size": 229399,
+   "notes": [
+    "42v42 Ultra 1% low 16 -> 41 FPS (worst spike 163 ms -> 36 ms, avg 67 -> 77); 200/200 Low -20% draw calls.",
+    "Zero gameplay changes; no clashes with other mods."
+   ],
+   "pic": "/static/mods/performance.webp?v=709eba32",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZSMod_Performance_P.pak",
+     "size": 229399,
+     "url": "files/performance/709eba32/ZSMod_Performance_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27145941",
+    "branch": "developerbranch"
+   },
+   "details": {
+    "summary": "Pure Unreal Engine 4.27 config & Niagara scalability-budget fixes built fresh from developerbranch build 27145941. Touches zero gameplay stats, units, or maps \u2014 only fixes shipping config bugs that cap minimum FPS, cause periodic ~300 ms GC hitches, and force 4096 shadow maps & Epic material shaders onto Low.",
+    "benchmarks_note": "Measured via uncapped 10 s CsvProfile on Dune (1280x720, D3D11) comparing Stock vs the engine/shadow/VT/GC fixes (with shadows still enabled at intended 1024 Low / 2048 Ultra). Low mode in this pak goes further by turning dynamic shadows & fog off completely.",
+    "tables": [
+     {
+      "title": "200/200 Supply Fight (128 units clashing)",
+      "headers": [
+       "Mode",
+       "Avg FPS",
+       "1% Low FPS",
+       "Min FPS (worst frame)",
+       "Max FPS"
+      ],
+      "rows": [
+       [
+        "Low \u2014 Stock",
+        "63.1",
+        "29.8",
+        "15.4",
+        "115.3"
+       ],
+       [
+        "Low \u2014 Fixed (/low 1024 shadows)",
+        "68.1 (+5.0)",
+        "29.2",
+        "19.6 (+4.2)",
+        "128.1 (+12.8)"
+       ],
+       [
+        "Ultra \u2014 Stock",
+        "64.8",
+        "32.8",
+        "25.5",
+        "133.2"
+       ],
+       [
+        "Ultra \u2014 Fixed (2048 shadows)",
+        "70.9 (+6.1)",
+        "36.4 (+3.6)",
+        "22.6",
+        "131.5"
+       ]
+      ]
+     },
+     {
+      "title": "42v42 Fight (84 units)",
+      "headers": [
+       "Mode",
+       "Avg FPS",
+       "1% Low FPS",
+       "Min FPS (worst frame)",
+       "Max FPS"
+      ],
+      "rows": [
+       [
+        "Low \u2014 Stock",
+        "70.9",
+        "30.2",
+        "21.2",
+        "140.8"
+       ],
+       [
+        "Low \u2014 Fixed (/low 1024 shadows)",
+        "82.8 (+11.9)",
+        "38.1 (+7.9)",
+        "17.8",
+        "166.6 (+25.8)"
+       ],
+       [
+        "Ultra \u2014 Stock",
+        "66.8",
+        "16.1",
+        "6.1",
+        "157.3"
+       ],
+       [
+        "Ultra \u2014 Fixed (2048 shadows)",
+        "76.7 (+9.9)",
+        "41.2 (+25.1)",
+        "27.8 (+21.7)",
+        "154.5"
+       ]
+      ]
+     }
+    ],
+    "sections": [
+     {
+      "title": "1. Parallel Garbage Collection (Safe Against Niagara Null-Cast Crashes)",
+      "file": "Zerospace/Config/DefaultEngine.ini \u2014 [/Script/Engine.GarbageCollectionSettings] & [ConsoleVariables]",
+      "problem": "Stock DefaultEngine.ini sets gc.AllowParallelGC=False, pausing a single GameThread to mark reachable objects every ~61.1 s. (Stock also sets gc.IncrementalBeginDestroyEnabled=False and gc.MultithreadedDestructionEnabled=False \u2014 enabling those two defers BeginDestroy across frames and can trigger a UE 4.27 CastChecked<UNiagaraComponent>(nullptr) crash in FNiagaraSystemSimulation::Tick_GameThread on channeled beams such as Grell Weaver.)",
+      "fix": "Enables gc.AllowParallelGC=True / 1 (parallelizes the stop-the-world reachability pass safely) while keeping gc.IncrementalBeginDestroyEnabled=False and gc.MultithreadedDestructionEnabled=False at stock defaults."
+     },
+     {
+      "title": "2. Unlocks 4096 Shadow Map Lockout (Even on Low!)",
+      "file": "Zerospace/Config/DefaultEngine.ini & DefaultScalability.ini",
+      "problem": "DefaultEngine.ini hard-codes r.Shadow.MaxResolution=4096, r.Shadow.MaxCSMResolution=4096, and r.Shadow.RadiusThreshold=0 under [/Script/Engine.RendererSettings] (ProjectSetting priority). In UE 4.27, ProjectSetting outranks Scalability, so DefaultScalability.ini is silently ignored on every preset: Ultra draws 4x intended shadow pixels (4096 vs 2048), Low draws 16x intended (4096 vs 1024), and RadiusThreshold=0 renders sub-pixel pebbles/debris into all 4 cascades.",
+      "fix": "Removes those 3 lines from DefaultEngine.ini so DefaultScalability.ini takes control (Med 1024, High/Ultra 2048) and disables unused r.Shadow.PerObject=0 and r.Shadow.CachedShadowsCastFromMovablePrimitives=0. On Low Shadows ([ShadowQuality@0]), disables dynamic shadows and fog completely (r.ShadowQuality=0, r.Shadow.CSM.MaxCascades=0, r.Shadow.DistanceScale=0, r.Fog=0, r.VolumetricFog=0) for maximum readability and FPS, while keeping r.EyeAdaptationQuality=2 (normal bright map lighting) and default bloom on."
+     },
+     {
+      "title": "3. Fixes Low Effects Running Epic Material Shaders",
+      "file": "Zerospace/Config/DefaultScalability.ini \u2014 [EffectsQuality@0]",
+      "problem": "Stock [EffectsQuality@0] (Low) sets r.MaterialQualityLevel=3 (Epic in UE4), while Medium, High, Ultra, and Cine all use 1 (High, required for Grell creep and hexite patches). Low Effects was running heavier material shaders than Ultra.",
+      "fix": "Sets [EffectsQuality@0] r.MaterialQualityLevel=1 (keeps creep/hexite intact). Also sets Low Textures/ViewDistance to crisp r.Streaming.MipBias=0, r.MaxAnisotropy=8, and r.SkeletalMeshLODBias=0 so unit silhouettes stay razor sharp instead of smeared MipBias=16 mud. Together with the shadow fix, Low draw calls dropped ~20% (1,820 -> 1,445)."
+     },
+     {
+      "title": "4. Fixes Virtual Texture Config Typos & Verbose Logging",
+      "file": "Zerospace/Config/DefaultEngine.ini \u2014 [/Script/Engine.RendererSettings]",
+      "problem": "Stock ships r.VT.MaxAnisotropy=0; (trailing semicolon + turns anisotropic filtering off on Ultra), r.VT.Verbose=true (verbose VT logging enabled in shipping), and trailing semicolons on r.VT.MaxUploadsPerFrame=16; and r.VT.MaxContinuousUpdatesPerFrame=8;.",
+      "fix": "Sets r.VT.MaxAnisotropy=8, r.VT.Verbose=false/0, r.VT.MaxUploadsPerFrame=16, and r.VT.MaxContinuousUpdatesPerFrame=8."
+     },
+     {
+      "title": "5. Enables Niagara VectorVM Optimizations & Global Budget Culling",
+      "file": "Engine/Config/ConsoleVariables.ini & 5 UNiagaraEffectType assets (PNT_niagara_lod_*)",
+      "problem": "Engine/Config/ConsoleVariables.ini sets fx.SkipVectorVMBackendOptimizations=1 (disabling Niagara bytecode optimization at high priority so user Engine.ini cannot override it). Meanwhile fx.Budget.Enabled=1 uses a 20 ms GameThread budget (>1 full 60 FPS frame) and all 5 PNT_niagara_lod_* EffectType assets ship with bCullByGlobalBudget=false and bCullMaxInstanceCount=false, so the budget never actually culls anything.",
+      "fix": "Flips fx.SkipVectorVMBackendOptimizations=0, tightens fx.Budget to 5 ms GT / 2 ms RT, and enables bCullByGlobalBudget + sane MaxInstances caps (24\u201336) across all 5 PNT_niagara_lod_* EffectTypes."
+     },
+     {
+      "title": "6. Frame Pacing, Input Responsiveness & Background Probe Cleanup",
+      "file": "DefaultEngine.ini, DefaultGame.ini, DefaultInput.ini, DefaultGameUserSettings.ini",
+      "problem": "Stock defaults r.GTSyncType=0, a.ParallelAnimInterpolation=0, bEnableAVXOptimizations=False, bUseVSync=True, bEnableMouseSmoothing=True, net.DisableBandwithThrottling=0, 60 Hz client net tick ceiling, and NovaMedalClipsSubsystem firing localhost HTTP probes during fights even when Medal.tv is not installed.",
+      "fix": "Enables r.GTSyncType=1, a.ParallelAnimInterpolation=1, bEnableAVXOptimizations=True, raw mouse (bEnableMouseSmoothing=False, bViewAccelerationEnabled=False), VSync off, zeroed minimap/tooltip/formation delays, 120 Hz client net tick + net.DisableBandwithThrottling=1 + 2 MB IP buffers + 10 ms OnlineSubsystem polling, faster shader precompile, and disables NovaMedalClipsSubsystem."
+     }
+    ]
+   },
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_Performance_P.pak",
+     "size": 229399
+    }
+   ],
+   "overrides": [
+    "Assets/Particles/Niagara/PNT_niagara_lod_environment",
+    "Assets/Particles/Niagara/PNT_niagara_lod_looped01",
+    "Assets/Particles/Niagara/PNT_niagara_lod_looped_high_update",
+    "Assets/Particles/Niagara/PNT_niagara_lod_single01",
+    "Assets/Particles/Niagara/PNT_niagara_lod_unit_cosmetic",
+    "Engine/Config/ConsoleVariables.ini",
+    "Zerospace/Config/DefaultEngine.ini",
+    "Zerospace/Config/DefaultGame.ini",
+    "Zerospace/Config/DefaultGameUserSettings.ini",
+    "Zerospace/Config/DefaultInput.ini",
+    "Zerospace/Config/DefaultScalability.ini"
+   ],
+   "overrides_count": 11
+  },
+  {
+   "id": "sunfall",
+   "name": "Sunfall",
+   "kind": "Spell effect",
+   "line": "Hel's orbital strike redrawn as Sunfall: a warning sigil, a falling sun beam, sparks, shards, a shockwave and a scorch.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v1",
+   "size": 2151274,
+   "notes": [
+    "Seen in game (Hel, P key). Its two sounds are not checked yet."
+   ],
+   "pic": "/static/mods/sunfall.webp?v=25842b40",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZSMod_HelSunfallFX_P.pak",
+     "size": 2151274,
+     "url": "files/sunfall/25842b40/ZSMod_HelSunfallFX_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27079314",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_HelSunfallFX_P.pak",
+     "size": 2151274
+    }
+   ],
+   "overrides": [
+    "Mods/Sunfall/M_SF_Beam",
+    "Mods/Sunfall/M_SF_Flame",
+    "Mods/Sunfall/M_SF_Glow",
+    "Mods/Sunfall/M_SF_Ring",
+    "Mods/Sunfall/M_SF_Scorch",
+    "Mods/Sunfall/M_SF_Shard",
+    "Mods/Sunfall/M_SF_Smoke",
+    "Mods/Sunfall/M_SF_Spark",
+    "Mods/Sunfall/M_SF_Target",
+    "Mods/Sunfall/M_SF_Tell",
+    "Mods/Sunfall/NS_Sunfall_Burn",
+    "Mods/Sunfall/NS_Sunfall_Impact",
+    "Mods/Sunfall/SW_SF_Impact",
+    "Mods/Sunfall/SW_SF_Warn",
+    "Mods/Sunfall/T_SF_Icon_Sunfall",
+    "Nova/Archetype_Abilities/Troop_Abilities/Hel_Orbital",
+    "Nova/Archetypes_Heroes/Troop_MPHero_Hel",
+    "Nova/Archetypes_ResearchItems/HeroXP/RI_Hel_Orbital"
+   ],
+   "overrides_count": 18
+  },
+  {
+   "id": "spitter",
+   "name": "The Spitter",
+   "kind": "Grell unit",
+   "line": "A new Grell unit built where the Lasher is (key W): its own body, 180 health, 14 toxin damage every 1.6 s at range 9.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v1",
+   "size": 3925451,
+   "notes": [
+    "Costs 75 hexite and 50 flux, 28 s to build, 2 supply.",
+    "Moves on the Lasher's skeleton and animations. Its card still says \"Mod test unit\"."
+   ],
+   "pic": "/static/mods/spitter.webp?v=67f30123",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZSMod_FirstModel_P.pak",
+     "size": 3395954,
+     "url": "files/spitter/67f30123/ZSMod_FirstModel_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZSMod_Spitter_P.pak",
+     "size": 75549,
+     "url": "files/spitter/67f30123/ZSMod_Spitter_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZSMod_Spitter_Buildable_P.pak",
+     "size": 41502,
+     "url": "files/spitter/67f30123/ZSMod_Spitter_Buildable_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZSMod_SpitterVFX_Z_P.pak",
+     "size": 412446,
+     "url": "files/spitter/67f30123/ZSMod_SpitterVFX_Z_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27079314",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_FirstModel_P.pak",
+     "size": 3395954
+    },
+    {
+     "name": "ZSMod_Spitter_P.pak",
+     "size": 75549
+    },
+    {
+     "name": "ZSMod_Spitter_Buildable_P.pak",
+     "size": 41502
+    },
+    {
+     "name": "ZSMod_SpitterVFX_Z_P.pak",
+     "size": 412446
+    }
+   ],
+   "overrides": [
+    "Mods/SpitterOriginalVFX/M_HelixLance",
+    "Mods/SpitterOriginalVFX/PNS_HelixLance",
+    "Mods/SpitterOriginalVFX/Projectile_HelixLance",
+    "Mods/SpitterOriginalVFX/SM_HelixLance",
+    "Mods/Units/RI_Troop_Mod_Spitter",
+    "Mods/Units/Troop_Mod_Spitter",
+    "Mods/Units/Weapon_Mod_Spitter",
+    "Mods/ZSFirstModel/DA_Spitter_VAT",
+    "Mods/ZSFirstModel/MI_Spitter",
+    "Mods/ZSFirstModel/MI_Spitter_VAT",
+    "Mods/ZSFirstModel/PNS_Spitter_VAT_render",
+    "Mods/ZSFirstModel/SK_Spitter",
+    "Mods/ZSFirstModel/SM_Spitter_VAT",
+    "Mods/ZSFirstModel/T_Spitter_albedo",
+    "Nova/Archetypes_Factions/Faction_Grell"
+   ],
+   "overrides_count": 15
+  },
+  {
+   "id": "fataclyst",
+   "name": "The Fat-aclyst",
+   "kind": "Xol skin",
+   "line": "The Xol Cataclyst as a giant iced donut: new model, textures and animations; its stats and weapons stay the game's.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v1",
+   "size": 8002670,
+   "notes": [
+    "Seen in game flying and fighting. On death the game's own explosion plays, not our crumble."
+   ],
+   "pic": "/static/mods/fataclyst.webp?v=251b0274",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZSMod_Fataclyst_P.pak",
+     "size": 8002670,
+     "url": "files/fataclyst/251b0274/ZSMod_Fataclyst_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27079314",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_Fataclyst_P.pak",
+     "size": 8002670
+    }
+   ],
+   "overrides": [
+    "Mods/Fataclyst/ABP_Fataclyst",
+    "Mods/Fataclyst/A_Fataclyst_Attack_Anim",
+    "Mods/Fataclyst/A_Fataclyst_Death_Anim",
+    "Mods/Fataclyst/A_Fataclyst_Idle_Anim",
+    "Mods/Fataclyst/A_Fataclyst_Move_Anim",
+    "Mods/Fataclyst/M_Fataclyst",
+    "Mods/Fataclyst/SK_Fataclyst",
+    "Mods/Fataclyst/SK_Fataclyst_Skeleton",
+    "Mods/Fataclyst/T_Fataclyst_BaseColor",
+    "Mods/Fataclyst/T_Fataclyst_Mask",
+    "Nova/Archetypes_Troops/Troop_Xol_Catalyst"
+   ],
+   "overrides_count": 11
+  },
+  {
+   "id": "hud",
+   "name": "Race HUD",
+   "kind": "Interface",
+   "line": "A new HUD with a sculpted console for each race (Protectorate, Grell, Legion, Xol), a cooldown sweep and a ready glint.",
+   "status": "in progress",
+   "status_text": "v3 works; v4 in progress",
+   "version": "v3",
+   "size": 21770572,
+   "notes": [
+    "v3 seen in game for all four races. v4 (Protectorate first) is being built.",
+    "The 5x3 command grid was tested with Options > Grid layout for abilities on."
+   ],
+   "pic": "/static/mods/hud.webp?v=29268e78",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZZZ_ZSMod_HUD_P.pak",
+     "size": 21019526,
+     "url": "files/hud/29268e78/ZZZ_ZSMod_HUD_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZZZ_ZSMod_HUDLayout_P.pak",
+     "size": 642666,
+     "url": "files/hud/29268e78/ZZZ_ZSMod_HUDLayout_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZZZ_ZSMod_HUDHook_P.pak",
+     "size": 108380,
+     "url": "files/hud/29268e78/ZZZ_ZSMod_HUDHook_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27079314",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZZZ_ZSMod_HUD_P.pak",
+     "size": 21019526
+    },
+    {
+     "name": "ZZZ_ZSMod_HUDLayout_P.pak",
+     "size": 642666
+    },
+    {
+     "name": "ZZZ_ZSMod_HUDHook_P.pak",
+     "size": 108380
+    }
+   ],
+   "overrides": [
+    "Nova/UI/Combat/CombatHUD/ControlPanel/W_Combat_ControlPanel",
+    "Nova/UI/Combat/CombatHUD/Skins/M_HUD_Tile",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/Glyphs/T_HUD_RailArrowLeft",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/Glyphs/T_HUD_RailArrowRight",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_HeroPanel",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_HeroPanel70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_HeroSelectPanel",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_HeroSelectPanel70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_MapFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_MenuRail",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_MenuRail70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Order_Attack",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Order_Hold",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Order_Patrol",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Order_Stop",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_PaletteFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_PaletteFrame70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_PaletteFrame70M",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_PaneFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_PaneFrame70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_PickFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_PopFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_SelFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_SelFrame70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_Build",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_Choice",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_Command",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_Merge",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_Order",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_OrderNotch",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_TopPower",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Tile_Upgrade",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_Timer",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_TipFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_TipFrame70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/MI_HUD_TopFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/Panels/T_HUD_BandFrame",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/Panels/T_HUD_BandFrame70",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/Panels/T_HUD_BandFrame70M",
+    "Nova/UI/Combat/CombatHUD/Skins/Regular/Panels/T_HUD_ChoiceColumn70"
+   ],
+   "overrides_count": 82
+  },
+  {
+   "id": "virulent-spines",
+   "name": "Virulent Spines",
+   "kind": "Grell upgrade",
+   "line": "A new Lasher upgrade in its empty third slot: the poison lands in 2.5 s instead of 5 s, with the same 15 damage per hit.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v1",
+   "size": 37538,
+   "notes": [
+    "150 flux, 60 s, needs the T2 building; pick one of Take Flight, Camouflage or Virulent Spines.",
+    "The button is seen in game; its tooltip still shows the old text."
+   ],
+   "pic": "/static/mods/virulent-spines.webp?v=f761bffc",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZSMod_VirulentUpgrade_P.pak",
+     "size": 37538,
+     "url": "files/virulent-spines/f761bffc/ZSMod_VirulentUpgrade_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27079314",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_VirulentUpgrade_P.pak",
+     "size": 37538
+    }
+   ],
+   "overrides": [
+    "Nova/Archetype_Abilities/AttackAbility_LasherVirus",
+    "Nova/Archetype_Abilities/GE_Lasher_VirusDOT",
+    "Nova/Archetype_Abilities/Weapons/Grell_LasherWeapon1_HeavyBonus",
+    "Nova/Archetypes_ResearchItems/Grell/RI_Lasher_HeavyBonus",
+    "Nova/Archetypes_ResearchItems/Troops/RI_Troop_GrellLasher"
+   ],
+   "overrides_count": 5
+  },
+  {
+   "id": "icons",
+   "name": "New icons",
+   "kind": "Icons",
+   "line": "The Spitter's own cameo, a gold Lasher portrait and the Virulent Spines upgrade icon.",
+   "status": "ready",
+   "status_text": "",
+   "version": "v1",
+   "size": 745813,
+   "notes": [
+    "Spitter and gold Lasher seen in game; the Virulent Spines icon not yet."
+   ],
+   "pic": "/static/mods/icons.webp?v=3911b166",
+   "video": null,
+   "sliders": null,
+   "requires": [
+    "The Spitter",
+    "Virulent Spines"
+   ],
+   "clashes": [],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZZZ_ZSMod_Icons_P.pak",
+     "size": 745813,
+     "url": "files/icons/3911b166/ZZZ_ZSMod_Icons_P.pak",
+     "from": null
+    },
+    {
+     "name": "ZSMod_FirstModel_P.pak",
+     "size": 3395954,
+     "url": "files/spitter/67f30123/ZSMod_FirstModel_P.pak",
+     "from": "The Spitter"
+    },
+    {
+     "name": "ZSMod_Spitter_P.pak",
+     "size": 75549,
+     "url": "files/spitter/67f30123/ZSMod_Spitter_P.pak",
+     "from": "The Spitter"
+    },
+    {
+     "name": "ZSMod_Spitter_Buildable_P.pak",
+     "size": 41502,
+     "url": "files/spitter/67f30123/ZSMod_Spitter_Buildable_P.pak",
+     "from": "The Spitter"
+    },
+    {
+     "name": "ZSMod_SpitterVFX_Z_P.pak",
+     "size": 412446,
+     "url": "files/spitter/67f30123/ZSMod_SpitterVFX_Z_P.pak",
+     "from": "The Spitter"
+    },
+    {
+     "name": "ZSMod_VirulentUpgrade_P.pak",
+     "size": 37538,
+     "url": "files/virulent-spines/f761bffc/ZSMod_VirulentUpgrade_P.pak",
+     "from": "Virulent Spines"
+    }
+   ],
+   "game_build": {
+    "buildid": "27079314",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZZZ_ZSMod_Icons_P.pak",
+     "size": 745813
+    }
+   ],
+   "overrides": [
+    "Assets/Textures/GUI/Portraits/Units/Grell/TGUI_portrait_unit_grell_lasher07",
+    "Mods/Icons/T_ZSIcon_Spitter",
+    "Mods/Icons/T_ZSIcon_SporeBloom",
+    "Mods/Icons/T_ZSIcon_VirulentSpines",
+    "Mods/Units/RI_Troop_Mod_Spitter",
+    "Mods/Units/Troop_Mod_Spitter",
+    "Nova/Archetypes_ResearchItems/Grell/RI_Lasher_HeavyBonus"
+   ],
+   "overrides_count": 7
+  },
+  {
+   "id": "balance-lab",
+   "name": "Balance Lab",
+   "kind": "Tool",
+   "line": "A live panel for custom games: select a unit, drag a slider, and every unit of that type changes within half a second.",
+   "status": "testing",
+   "status_text": "Sight now changes live (tested hands-free)",
+   "version": "v1",
+   "size": 24738590,
+   "notes": [
+    "14 stats: HP, shields, armour, damage, attack speed, range, move speed, sight, cooldowns, ability range, energy, splash, cost, build time.",
+    "Runs on the host. F8 hides the panel; Reset puts a unit type back."
+   ],
+   "pic": null,
+   "video": null,
+   "sliders": [
+    "HP",
+    "Shields",
+    "Armour",
+    "Damage",
+    "Attack speed",
+    "Range",
+    "Move speed",
+    "Sight",
+    "Cooldowns",
+    "Ability range",
+    "Energy",
+    "Splash",
+    "Cost",
+    "Build time"
+   ],
+   "requires": [],
+   "clashes": [
+    "Micro trainer"
+   ],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1",
+   "manual_files": [
+    {
+     "name": "ZSMod_BalanceLive_P.pak",
+     "size": 24738590,
+     "url": "files/balance-lab/fee4ae60/ZSMod_BalanceLive_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27117574",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_BalanceLive_P.pak",
+     "size": 24738590
+    }
+   ],
+   "overrides": [
+    "Mods/ZSBal/BP_ZSBalAI",
+    "Mods/ZSBal/BP_ZSBalTeam",
+    "Mods/ZSBal/WBP_ZSBalance",
+    "RTSGameSample/Core/RTSSampleGameMode"
+   ],
+   "overrides_count": 4
+  },
+  {
+   "id": "trainer",
+   "name": "Micro trainer",
+   "kind": "Tool",
+   "line": "Five drills (stutter step, target fire, hero pull-back, split vs splash, macro while fighting) and an exam, each with Bronze, Silver and Gold boards.",
+   "status": "testing",
+   "status_text": "Played in game; the harder hero and splash boards are not yet seen in game",
+   "version": "v1",
+   "size": 325694,
+   "notes": [
+    "In the match the trainer panel opens on the right: pick a drill and a board, then START (F5). F5 retries, F9 hides.",
+    "Starts on Dune."
+   ],
+   "pic": "/static/mods/trainer.webp?v=8b92b447",
+   "video": null,
+   "sliders": null,
+   "requires": [],
+   "clashes": [
+    "Balance Lab"
+   ],
+   "play_url": "/Game/Skypirinha_Maps/Dune?listen??customgame=1?HostAutoStart=3",
+   "manual_files": [
+    {
+     "name": "ZSMod_Trainer_P.pak",
+     "size": 325694,
+     "url": "files/trainer/8b92b447/ZSMod_Trainer_P.pak",
+     "from": null
+    }
+   ],
+   "game_build": {
+    "buildid": "27117574",
+    "branch": "developerbranch"
+   },
+   "details": null,
+   "leaderboard": null,
+   "files": [
+    {
+     "name": "ZSMod_Trainer_P.pak",
+     "size": 325694
+    }
+   ],
+   "overrides": [
+    "Mods/ZSTrain/BP_ZSTrainAI",
+    "Mods/ZSTrain/BP_ZSTrainSave",
+    "Mods/ZSTrain/BP_ZSTrainTeam",
+    "Mods/ZSTrain/RI_Ability_Eruption_Drill",
+    "Mods/ZSTrain/TroopAbility_Eruption_Drill",
+    "Mods/ZSTrain/Troop_GrellHarbinger_Drill",
+    "Mods/ZSTrain/WBP_ZSTrainer",
+    "RTSGameSample/Core/RTSSampleGameMode"
+   ],
+   "overrides_count": 8
+  }
+ ]
+}
