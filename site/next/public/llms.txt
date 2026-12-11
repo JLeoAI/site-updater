@@ -5,8 +5,8 @@
 ## Live Public Highlights
 
 - **Current balance window**: Since Update #21 (10 Dec) (data refreshed 2026-12-11).
-- **1v1 Ladder dataset**: 7,058 ranked 1v1 games, 973 playable replays, 865 tracked players.
-- **4 Versus races (last 30 days)**: Grell (40% non-mirror WR, 35.8% share), Legion (47% non-mirror WR, 20.2% share), Protectorate (60% non-mirror WR, 29.1% share), Xol (56% non-mirror WR, 14.9% share).
+- **1v1 Ladder dataset**: 7,060 ranked 1v1 games, 975 playable replays, 866 tracked players.
+- **4 Versus races (last 30 days)**: Grell (40% non-mirror WR, 35.9% share), Legion (47% non-mirror WR, 19.9% share), Protectorate (60% non-mirror WR, 29.3% share), Xol (56% non-mirror WR, 14.9% share).
 - **6 Mercenary companies**: Free Corsairs, Valkaru, Arandi, Marran, Endari, Cha'Kru.
 - **Active 1v1 maps**: Starsand, Ascension, Canyon, Coastal Outpost, Tenebris.
 - **Unit database**: 95 units, heroes, and mercenaries with stats and combat data.

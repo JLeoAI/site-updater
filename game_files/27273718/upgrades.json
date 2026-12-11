@@ -3921,7 +3921,7 @@
 "sets": {
 "UIRowPriority": 1
 },
-"used": 246,
+"used": 247,
 "hero_talent": false
 },
 {
@@ -3964,7 +3964,7 @@
 "sets": {
 "UIRowPriority": 1
 },
-"used": 326,
+"used": 329,
 "hero_talent": false
 },
 {
@@ -3985,7 +3985,7 @@
 "sets": {
 "UIRowPriority": 1
 },
-"used": 321,
+"used": 324,
 "hero_talent": false
 },
 {
@@ -4137,7 +4137,7 @@
 "sets": {
 "UIRowPriority": 2
 },
-"used": 322,
+"used": 325,
 "hero_talent": false
 },
 {
@@ -4158,7 +4158,7 @@
 "sets": {
 "UIRowPriority": 2
 },
-"used": 286,
+"used": 288,
 "hero_talent": false
 },
 {
@@ -5090,7 +5090,7 @@
 "sets": {
 "UIRowPriority": 1
 },
-"used": 403,
+"used": 400,
 "hero_talent": false
 },
 {
@@ -5111,7 +5111,7 @@
 "sets": {
 "UIRowPriority": 1
 },
-"used": 436,
+"used": 434,
 "hero_talent": false
 },
 {
@@ -5174,7 +5174,7 @@
 "sets": {
 "UIRowPriority": 2
 },
-"used": 416,
+"used": 413,
 "hero_talent": false
 },
 {
@@ -5212,7 +5212,7 @@
 "sets": {
 "UIRowPriority": 2
 },
-"used": 321,
+"used": 319,
 "hero_talent": false
 },
 {
@@ -5862,7 +5862,7 @@
 "sets": {
 "UIRowPriority": 0
 },
-"used": 87,
+"used": 85,
 "hero_talent": false
 },
 {
@@ -5883,7 +5883,7 @@
 "sets": {
 "UIRowPriority": 0
 },
-"used": 87,
+"used": 85,
 "hero_talent": false
 },
 {
@@ -5904,7 +5904,7 @@
 "sets": {
 "UIRowPriority": 0
 },
-"used": 359,
+"used": 358,
 "hero_talent": false
 },
 {
@@ -5925,7 +5925,7 @@
 "sets": {
 "UIRowPriority": 0
 },
-"used": 147,
+"used": 148,
 "hero_talent": false
 },
 {
@@ -5946,7 +5946,7 @@
 "sets": {
 "UIRowPriority": 0
 },
-"used": 169,
+"used": 170,
 "hero_talent": false
 },
 {
@@ -5967,7 +5967,7 @@
 "sets": {
 "UIRowPriority": 0
 },
-"used": 183,
+"used": 185,
 "hero_talent": false
 },
 {
@@ -6094,7 +6094,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 418,
+"used": 415,
 "hero_talent": false
 },
 {
@@ -6113,7 +6113,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 422,
+"used": 419,
 "hero_talent": false
 },
 {
@@ -6223,7 +6223,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 318,
+"used": 321,
 "hero_talent": false
 },
 {
@@ -6310,7 +6310,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 412,
+"used": 409,
 "hero_talent": false
 },
 {
@@ -8464,7 +8464,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 111,
+"used": 109,
 "hero_talent": false
 },
 {
@@ -8608,7 +8608,7 @@
 ]
 ],
 "sets": {},
-"used": 73,
+"used": 72,
 "hero_talent": false
 },
 {
@@ -8661,7 +8661,7 @@
 ]
 ],
 "sets": {},
-"used": 10,
+"used": 11,
 "hero_talent": false
 },
 {
@@ -10388,7 +10388,7 @@
 "weapon": "Weapon_Grell_Beetle_SplashUp_C",
 "effects": [],
 "sets": {},
-"used": 81,
+"used": 82,
 "hero_talent": false
 },
 {
@@ -10465,7 +10465,7 @@
 ]
 ],
 "sets": {},
-"used": 5,
+"used": 6,
 "hero_talent": false
 },
 {
@@ -10694,7 +10694,7 @@
 ]
 ],
 "sets": {},
-"used": 0,
+"used": 1,
 "hero_talent": false
 },
 {
@@ -11126,7 +11126,7 @@
 ]
 ],
 "sets": {},
-"used": 24,
+"used": 25,
 "hero_talent": false
 },
 {
@@ -11609,7 +11609,7 @@
 ]
 ],
 "sets": {},
-"used": 79,
+"used": 77,
 "hero_talent": false
 },
 {
@@ -12456,7 +12456,7 @@
 ]
 ],
 "sets": {},
-"used": 33,
+"used": 32,
 "hero_talent": false
 },
 {
@@ -13227,7 +13227,7 @@
 ]
 ],
 "sets": {},
-"used": 980,
+"used": 979,
 "hero_talent": true
 },
 {
@@ -14124,7 +14124,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 67,
+"used": 65,
 "hero_talent": true
 },
 {
@@ -14166,7 +14166,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 261,
+"used": 258,
 "hero_talent": true
 },
 {
@@ -14187,7 +14187,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 33,
+"used": 34,
 "hero_talent": true
 },
 {
@@ -14315,7 +14315,7 @@
 ]
 ],
 "sets": {},
-"used": 120,
+"used": 119,
 "hero_talent": true
 },
 {
@@ -14347,7 +14347,7 @@
 ]
 ],
 "sets": {},
-"used": 57,
+"used": 56,
 "hero_talent": true
 },
 {
@@ -14561,7 +14561,7 @@
 ]
 ],
 "sets": {},
-"used": 40,
+"used": 39,
 "hero_talent": true
 },
 {
@@ -14582,7 +14582,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 53,
+"used": 51,
 "hero_talent": true
 },
 {
@@ -15216,7 +15216,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 154,
+"used": 155,
 "hero_talent": true
 },
 {
@@ -15261,7 +15261,7 @@
 "Bonus Veterancy": 1,
 "Veterancy Multiplier Increase": 1.0
 },
-"used": 37,
+"used": 38,
 "hero_talent": true
 },
 {
@@ -15370,7 +15370,7 @@
 "sets": {
 "Gain bonus": 1.25
 },
-"used": 136,
+"used": 138,
 "hero_talent": true
 },
 {
@@ -19452,7 +19452,7 @@
 "sets": {
 "WeaponEquipmentSlot": 1
 },
-"used": 85,
+"used": 86,
 "hero_talent": false
 },
 {
@@ -21740,7 +21740,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 4,
+"used": 5,
 "hero_talent": false
 },
 {
@@ -22996,7 +22996,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 49,
+"used": 50,
 "hero_talent": false
 },
 {
@@ -23173,7 +23173,7 @@
 ]
 ],
 "sets": {},
-"used": 1161,
+"used": 1159,
 "hero_talent": false
 },
 {
@@ -23296,7 +23296,7 @@
 "sets": {
 "ResourceMultiplier": 0.25
 },
-"used": 52,
+"used": 53,
 "hero_talent": false
 },
 {
@@ -23873,7 +23873,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 282,
+"used": 281,
 "hero_talent": false
 },
 {
@@ -23896,7 +23896,7 @@
 "sets": {
 "ProductionQuantity": 3
 },
-"used": 349,
+"used": 347,
 "hero_talent": false
 },
 {
@@ -23920,7 +23920,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 349,
+"used": 347,
 "hero_talent": false
 },
 {
@@ -23983,7 +23983,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 348,
+"used": 346,
 "hero_talent": false
 },
 {
@@ -24041,7 +24041,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 167,
+"used": 166,
 "hero_talent": false
 },
 {
@@ -24134,7 +24134,7 @@
 "sets": {
 "ProductionQuantity": 3
 },
-"used": 166,
+"used": 165,
 "hero_talent": false
 },
 {
@@ -24170,7 +24170,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 367,
+"used": 365,
 "hero_talent": false
 },
 {
@@ -24343,7 +24343,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 239,
+"used": 240,
 "hero_talent": false
 },
 {
@@ -24366,7 +24366,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 80,
+"used": 78,
 "hero_talent": false
 },
 {
@@ -24390,7 +24390,7 @@
 "sets": {
 "ProductionQuantity": 5
 },
-"used": 80,
+"used": 78,
 "hero_talent": false
 },
 {
@@ -24414,7 +24414,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 79,
+"used": 77,
 "hero_talent": false
 },
 {
@@ -24455,7 +24455,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 73,
+"used": 72,
 "hero_talent": false
 },
 {
@@ -24479,7 +24479,7 @@
 "sets": {
 "ProductionQuantity": 3
 },
-"used": 81,
+"used": 79,
 "hero_talent": false
 },
 {
@@ -24939,7 +24939,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 162,
+"used": 163,
 "hero_talent": false
 },
 {
@@ -24963,7 +24963,7 @@
 "sets": {
 "ProductionQuantity": 3
 },
-"used": 163,
+"used": 164,
 "hero_talent": false
 },
 {
@@ -25065,7 +25065,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 103,
+"used": 104,
 "hero_talent": false
 },
 {
@@ -25392,7 +25392,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 85,
+"used": 86,
 "hero_talent": false
 },
 {
@@ -25414,7 +25414,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 158,
+"used": 160,
 "hero_talent": false
 },
 {
@@ -25437,7 +25437,7 @@
 "sets": {
 "ProductionQuantity": 4
 },
-"used": 181,
+"used": 183,
 "hero_talent": false
 },
 {
@@ -25505,7 +25505,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 181,
+"used": 183,
 "hero_talent": false
 },
 {
@@ -25807,7 +25807,7 @@
 "sets": {
 "Bonus": 0.35
 },
-"used": 206,
+"used": 207,
 "hero_talent": false
 },
 {
@@ -25866,7 +25866,7 @@
 "sets": {
 "Count": 2
 },
-"used": 2,
+"used": 4,
 "hero_talent": false
 },
 {
@@ -28338,7 +28338,7 @@
 "PlayerOwnerLimit": 1,
 "UIRowPriority": 1
 },
-"used": 324,
+"used": 327,
 "hero_talent": false
 },
 {
@@ -28360,7 +28360,7 @@
 "PlayerOwnerLimit": 1,
 "UIRowPriority": 1
 },
-"used": 240,
+"used": 241,
 "hero_talent": false
 },
 {
@@ -28434,7 +28434,7 @@
 "weapon": null,
 "effects": [],
 "sets": {},
-"used": 240,
+"used": 241,
 "hero_talent": false
 },
 {
@@ -28760,7 +28760,7 @@
 "sets": {
 "UIRowPriority": 2
 },
-"used": 415,
+"used": 412,
 "hero_talent": false
 },
 {
@@ -28953,7 +28953,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 144,
+"used": 145,
 "hero_talent": false
 },
 {
@@ -28998,7 +28998,7 @@
 "sets": {
 "ProductionQuantity": 3
 },
-"used": 143,
+"used": 144,
 "hero_talent": false
 },
 {
@@ -29022,7 +29022,7 @@
 "sets": {
 "ProductionQuantity": 2
 },
-"used": 143,
+"used": 144,
 "hero_talent": false
 },
 {
