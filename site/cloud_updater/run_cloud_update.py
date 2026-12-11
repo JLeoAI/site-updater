@@ -372,16 +372,17 @@ def ingest_replays(*, hourly: bool, max_new_replays: int = 25) -> int:
         mmr = r.get("MMR")
         wins = r.get("Wins")
         losses = r.get("Losses")
+        league = r.get("LeagueTitle") or r.get("League")
         prev = prev_last.get(pid)
         if prev != (mmr, wins, losses):
             changed_pids.append(pid)
             con.execute(
                 "INSERT OR REPLACE INTO live_ladder VALUES (?,?,?,?,?,?,?,?,?)",
-                (now_iso, pid, r.get("Position"), r.get("Name"), mmr, wins, losses, r.get("TopFaction"), r.get("League")),
+                (now_iso, pid, r.get("Position"), r.get("Name"), mmr, wins, losses, r.get("TopFaction"), league),
             )
         con.execute(
             "INSERT OR REPLACE INTO live_last VALUES (?,?,?,?,?,?,?,?,?)",
-            (pid, r.get("Name"), r.get("TopFaction"), r.get("League"), r.get("Position"), mmr, wins, losses, now_iso),
+            (pid, r.get("Name"), r.get("TopFaction"), league, r.get("Position"), mmr, wins, losses, now_iso),
         )
         con.execute(
             "INSERT OR REPLACE INTO ladder VALUES (?,?,?,?,?,?,?,?)",
@@ -389,10 +390,27 @@ def ingest_replays(*, hourly: bool, max_new_replays: int = 25) -> int:
         )
     con.commit()
 
-    # On fast 15-min runs, crawl changed players (+ top 40 safety net if none changed);
-    # on hourly runs, also refresh top 150 + daily archive.
-    crawl_pids = list(dict.fromkeys(changed_pids + ([str(r["SteamID"]) for r in rows[: (150 if hourly else 25)]])))
-    crawl_pids = crawl_pids[: (220 if hourly else 80)]
+    # Crawl changed top-500 players + recently active off-ladder players (whose W/L never
+    # appears in the top-500 rankings API) + top 25/150 safety net.
+    top500_set = {str(r["SteamID"]) for r in rows}
+    off_cut = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat()
+    off_ladder_pids = [
+        str(p)
+        for (p,) in con.execute(
+            """SELECT p FROM (
+                   SELECT p1 AS p, MAX(played) AS lp FROM games WHERE played >= ? GROUP BY p1
+                   UNION ALL
+                   SELECT p2 AS p, MAX(played) AS lp FROM games WHERE played >= ? GROUP BY p2
+               )
+               GROUP BY p
+               ORDER BY MAX(lp) DESC""",
+            (off_cut, off_cut),
+        )
+        if str(p) not in top500_set
+    ][: (80 if hourly else 30)]
+
+    crawl_pids = list(dict.fromkeys(changed_pids + off_ladder_pids + [str(r["SteamID"]) for r in rows[: (150 if hourly else 25)]]))
+    crawl_pids = crawl_pids[: (250 if hourly else 100)]
     if crawl_pids:
         with ThreadPoolExecutor(4) as ex:
             for pid, games in zip(crawl_pids, ex.map(collect.safe_history, crawl_pids)):
@@ -400,6 +418,29 @@ def ingest_replays(*, hourly: bool, max_new_replays: int = 25) -> int:
                     collect.store(con, games, pid)
         con.commit()
 
+        # One-hop follow-up for any newly discovered off-ladder opponents so chains of
+        # games between off-ladder players are captured in the same run.
+        if con.execute("SELECT COUNT(*) FROM games").fetchone()[0] > before_games:
+            crawled_set = set(crawl_pids)
+            new_opps = [
+                str(p)
+                for (p,) in con.execute(
+                    """SELECT DISTINCT p FROM (
+                           SELECT p1 AS p FROM games WHERE played >= ?
+                           UNION SELECT p2 AS p FROM games WHERE played >= ?
+                       )""",
+                    (off_cut, off_cut),
+                )
+                if str(p) not in crawled_set and str(p) not in top500_set
+            ][:20]
+            if new_opps:
+                with ThreadPoolExecutor(4) as ex:
+                    for pid, games in zip(new_opps, ex.map(collect.safe_history, new_opps)):
+                        if games is not None:
+                            collect.store(con, games, pid)
+                con.commit()
+
+    added_days = 0
     if hourly:
         try:
             added_days = _sync_daily_ladders(con)
@@ -427,9 +468,16 @@ def ingest_replays(*, hourly: bool, max_new_replays: int = 25) -> int:
            ORDER BY g.played DESC LIMIT ?""",
         (since, 120 if hourly else 40),
     ).fetchall()
+    prev_avail = {
+        gid: (up, status)
+        for gid, up, status in con.execute("SELECT gid, uploader, status FROM replay_avail")
+    } if to_probe else {}
+    probed_changed = 0
     if to_probe:
         with ThreadPoolExecutor(4) as ex:
             for gid, up, status in ex.map(rep_avail.check, to_probe):
+                if prev_avail.get(gid) != (up, status):
+                    probed_changed += 1
                 con.execute("INSERT OR REPLACE INTO replay_avail VALUES(?,?,?)", (gid, up, status))
         con.commit()
 
@@ -488,9 +536,10 @@ def ingest_replays(*, hourly: bool, max_new_replays: int = 25) -> int:
 
     log(
         f"ingest ({'hourly' if hourly else 'fast'}): changed_players={len(changed_pids)} "
-        f"new_games={new_games} probed={len(to_probe)} dl={len(downloaded_raw)} parsed_ev={ok_ev} parsed_fine={ok_fine}"
+        f"off_ladder={len(off_ladder_pids)} new_games={new_games} probed={len(to_probe)} "
+        f"probed_changed={probed_changed} dl={len(downloaded_raw)} parsed_ev={ok_ev} parsed_fine={ok_fine}"
     )
-    return len(downloaded_raw) + new_games
+    return len(downloaded_raw) + new_games + len(changed_pids) + probed_changed + added_days
 
 
 # ---------------------------------------------------------------------------
@@ -734,14 +783,52 @@ def games_print() -> str:
     return hashlib.sha256(json.dumps(games, sort_keys=True).encode()).hexdigest()
 
 
-def front_print() -> str:
+def _file_sha256(path: Path) -> bytes:
     h = hashlib.sha256()
-    for p in sorted(NEXT.rglob("*")):
-        if p.is_file() and ".bak" not in p.name:
-            h.update(f"{p.relative_to(NEXT).as_posix()}|{p.stat().st_size}|{p.stat().st_mtime_ns}".encode())
-    for p in sorted((LIVE / "functions").rglob("*.js")):
-        h.update(p.read_bytes())
+    with path.open("rb") as fh:
+        while True:
+            chunk = fh.read(1 << 20)
+            if not chunk:
+                break
+            h.update(chunk)
+    return h.digest()
+
+
+def front_print() -> str:
+    """Content-based fingerprint of site/next/public + site/live/functions.
+    Never hashes st_mtime_ns: ephemeral GitHub Actions checkouts give every file a fresh mtime."""
+    files = [
+        p
+        for p in sorted(NEXT.rglob("*"))
+        if p.is_file()
+        and ".bak" not in p.name
+        and not p.name.endswith((".tmp", ".part"))
+        and p.relative_to(NEXT).as_posix() != "d/clashes.json"
+    ]
+    fn_files = [p for p in sorted((LIVE / "functions").rglob("*.js")) if p.is_file()]
+    with ThreadPoolExecutor(4) as ex:
+        digests = list(ex.map(_file_sha256, files))
+    h = hashlib.sha256()
+    for p, dig in zip(files, digests):
+        h.update(p.relative_to(NEXT).as_posix().encode("utf-8"))
+        h.update(b"\0")
+        h.update(dig)
+    for p in fn_files:
+        h.update(b"FN:")
+        h.update(p.relative_to(LIVE / "functions").as_posix().encode("utf-8"))
+        h.update(b"\0")
+        h.update(_file_sha256(p))
     return h.hexdigest()
+
+
+def _meta_updated_ts() -> float:
+    try:
+        raw = json.loads((NEXT / "d" / "meta.json").read_text(encoding="utf-8")).get("updated")
+        if raw:
+            return datetime.fromisoformat(str(raw).replace("Z", "+00:00")).timestamp()
+    except Exception:
+        pass
+    return 0.0
 
 
 def check_front() -> list[str]:
@@ -870,29 +957,43 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-new-replays", type=int, default=25, help="Cap replays downloaded per run (default 25).")
     args = parser.parse_args(argv)
 
-    parquet_before = _dir_sig([ROOT / "stats_api" / "sync_state.json"])
+    parquet_before = _dir_sig([ROOT / "stats_api" / "parquet"])
     replays_before = _dir_sig([ROOT / "replays" / "events", OLD / "e"])
-    state_before = _dir_sig([DB, STATE, SITE / "next" / "cache"])
+    state_before = _dir_sig([DB, STATE, SITE / "next" / "cache", NEXT / "d"])
 
     st: dict[str, Any] = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
 
     do_hourly = args.mode == "hourly"
     if args.mode == "auto":
-        age = time.time() - float(st.get("data_at", 0))
+        data_at = float(st.get("data_at", 0))
+        age = time.time() - data_at
         do_hourly = age >= 3600
+        # Self-healing guard: if d/meta.json fell back to an older git snapshot than
+        # state.json's data_at (e.g. cache miss/eviction), force an hourly rebuild so
+        # a fast run can never overwrite live production with stale d/*.json.
+        meta_ts = _meta_updated_ts()
+        if not do_hourly and data_at > 0 and meta_ts < data_at - 300:
+            log(
+                f"stale d/meta.json detected (meta_ts={int(meta_ts)} < data_at={int(data_at)}); "
+                "forcing hourly rebuild"
+            )
+            do_hourly = True
 
+    ingest_changes = 0
     if args.mode != "deploy-only":
         if not args.skip_ingest:
-            ingest_replays(hourly=do_hourly, max_new_replays=args.max_new_replays)
+            ingest_changes = ingest_replays(hourly=do_hourly, max_new_replays=args.max_new_replays)
         else:
             r_bs = run_cmd([PY, "-I", str(SITE / "build_site.py")], cwd=ROOT, timeout=900)
             if r_bs.returncode:
                 log("build_site failed: " + (r_bs.stderr or r_bs.stdout)[-300:].replace("\n", " | "))
 
         # Keep fast replay drops going live immediately; if a new game just arrived and
-        # data_at is < 2h old in auto mode, defer hourly rebuild to the next 15-min run.
+        # data_at is < 2h old in auto mode (and d/meta.json is fresh), defer hourly rebuild.
         if args.mode == "auto" and do_hourly and (OLD / "games.json").exists():
-            if games_print() != st.get("fp") and (time.time() - float(st.get("data_at", 0))) < 7200:
+            data_at = float(st.get("data_at", 0))
+            meta_fresh = data_at > 0 and _meta_updated_ts() >= data_at - 300
+            if meta_fresh and games_print() != st.get("fp") and (time.time() - data_at) < 7200:
                 log("new replay detected: publishing fast first, deferring hourly rebuild to next run")
                 do_hourly = False
 
@@ -904,6 +1005,15 @@ def main(argv: list[str] | None = None) -> int:
                 log(f"expired probe skipped: {type(exc).__name__}")
             refresh_casts()
             STATE.write_text(json.dumps(st), encoding="utf-8")
+
+        # Always regenerate deterministic SEO HTML / sitemap.xml / llms.txt (~0.1s) after
+        # both hourly builds (incl. refresh_casts) and fast runs so fast runs match hourly
+        # runs byte-for-byte and stay in sync with cached d/*.json, games.json, and index.html.
+        seo_script = SITE / "next" / "build_seo.py"
+        if seo_script.exists() and (OLD / "games.json").exists():
+            r_seo = run_cmd([PY, "-I", str(seo_script)], cwd=SITE / "next", timeout=120)
+            if r_seo.returncode:
+                log("build_seo warning: " + (r_seo.stderr or r_seo.stdout)[-240:].replace("\n", " | "))
 
     # Assemble + validate + security scan + deploy
     if not (OLD / "games.json").exists() and DB.exists():
@@ -939,15 +1049,16 @@ def main(argv: list[str] | None = None) -> int:
             deployed = True
             log(f"DEPLOYED: {n_scanned} files, {len(games['games'])} games -> {addr}")
 
-    parquet_after = _dir_sig([ROOT / "stats_api" / "sync_state.json"])
+    parquet_after = _dir_sig([ROOT / "stats_api" / "parquet"])
     replays_after = _dir_sig([ROOT / "replays" / "events", OLD / "e"])
-    state_after = _dir_sig([DB, STATE, SITE / "next" / "cache"])
+    state_after = _dir_sig([DB, STATE, SITE / "next" / "cache", NEXT / "d"])
+    state_changed = bool(do_hourly or deployed or ingest_changes > 0)
 
     _write_gh_output(
         {
             "parquet_changed": "true" if parquet_after != parquet_before else "false",
             "replays_changed": "true" if replays_after != replays_before else "false",
-            "state_changed": "true" if state_after != state_before else "false",
+            "state_changed": "true" if state_changed else "false",
             "deployed": "true" if deployed else "false",
             "parquet_key": f"zs-parquet-{parquet_after}",
             "replays_key": f"zs-replays-{replays_after}",
