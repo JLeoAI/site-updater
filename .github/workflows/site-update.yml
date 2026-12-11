@@ -275,7 +275,7 @@ jobs:
       # Daily Encrypted Backup to GitHub Release (eviction-proof recovery)
       # ------------------------------------------------------------------
       - name: Refresh daily encrypted data-seed Release (04:00 UTC or manual)
-        if: ${{ success() && (inputs.mode == 'refresh-seed' || github.event_name == 'schedule') }}
+        if: ${{ success() && (inputs.mode == 'refresh-seed' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'auto' || inputs.mode == ''))) }}
         env:
           GH_TOKEN: ${{ github.token }}
           SEED_PASSPHRASE: ${{ secrets.SEED_PASSPHRASE }}
@@ -287,7 +287,7 @@ jobs:
           if [ "${{ inputs.mode }}" != "refresh-seed" ]; then
             HOUR=$(date -u +%H)
             MIN=$(date -u +%M)
-            if [ "$HOUR" != "04" ] || [ "$((10#$MIN))" -ge 22 ]; then
+            if [ "$HOUR" != "04" ] || [ "$((10#$MIN))" -ge 15 ]; then
               exit 0
             fi
           fi
