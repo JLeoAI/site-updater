@@ -674,7 +674,7 @@ def assemble(front: bool) -> tuple[int, dict[str, Any]]:
     changed = 0
     for p in OLD.rglob("*"):
         rel = p.relative_to(OLD).as_posix()
-        if p.is_file() and (
+        if p.is_file() and ".bak" not in p.name and not p.name.endswith((".tmp", ".part")) and (
             rel.startswith("e/")
             or rel in ("games.json", "stats.json")
             or rel.startswith("static/units/")

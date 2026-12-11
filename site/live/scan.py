@@ -17,7 +17,8 @@ WORDS = tuple(w.encode() for w in (
 ))
 STEAM = re.compile(rb"7656119\d{10}")
 WIN_PATH = re.compile(rb"[a-z]:[/\\]+users[/\\]", re.I)
-EMAIL_RE = re.compile(rb"[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}", re.I)
+EMAIL_RE = re.compile(rb"[a-z0-9._%+-]{2,64}@[a-z0-9-]{2,63}(?:\.[a-z0-9-]{2,63})*\.(?:com|co\.uk|org|net|io|gg|uk|dev|me|edu|gov|info|biz|ai)\b", re.I)
+MEDIA_EXTS = {".mp4", ".webp", ".png", ".jpg", ".jpeg", ".glb", ".woff2", ".wasm", ".anim"}
 
 
 def _extra_words():
@@ -29,12 +30,13 @@ def _extra_words():
     )
 
 
-KEY = repr((WORDS, STEAM.pattern, WIN_PATH.pattern)).encode()
+KEY = repr((WORDS, STEAM.pattern, WIN_PATH.pattern, EMAIL_RE.pattern)).encode()
 
 
 def one(p):
-    d = Path(p).read_bytes()
-    name = os.path.basename(p).encode()
+    p = Path(p)
+    d = p.read_bytes()
+    name = p.name.encode()
     if d[:2] == b"\x1f\x8b":
         d = d[:200] + gzip.decompress(d)
     elif d[:1] == b"x" and d[1:2] in (bytes([1]), bytes([156]), bytes([218])):
@@ -47,10 +49,12 @@ def one(p):
     hits = {w for w in all_words if w in d}
     if b"7656119" in d:
         hits |= set(STEAM.findall(d))
-    hits |= set(WIN_PATH.findall(d))
-    for em in EMAIL_RE.findall(d):
-        if not em.endswith(b"arrivalofthereplays.com"):
-            hits.add(em)
+    if b":\\users" in d or b":/users" in d:
+        hits |= set(WIN_PATH.findall(d))
+    if p.suffix.lower() not in MEDIA_EXTS and b"@" in d:
+        for em in EMAIL_RE.findall(d):
+            if not em.endswith(b"arrivalofthereplays.com"):
+                hits.add(em)
     return hits
 
 
