@@ -906,6 +906,10 @@ def main(argv: list[str] | None = None) -> int:
             STATE.write_text(json.dumps(st), encoding="utf-8")
 
     # Assemble + validate + security scan + deploy
+    if not (OLD / "games.json").exists() and DB.exists():
+        r_bs = run_cmd([PY, "-I", str(SITE / "build_site.py")], cwd=ROOT, timeout=900)
+        if r_bs.returncode:
+            log("build_site failed: " + (r_bs.stderr or r_bs.stdout)[-300:].replace("\n", " | "))
     if not (OLD / "games.json").exists():
         sys.exit("REFUSED: site/public/games.json missing (cache/seed not restored?)")
 
