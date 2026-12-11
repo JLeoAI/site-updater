@@ -233,6 +233,9 @@ def graph_habits(tl, ot, race, orace, length):
 
 # ---------------------------------------------------------------- replay habits, from the caches
 def load_gz(p):
+    p = Path(p)
+    if not p.exists():
+        return {}
     with gzip.open(p, "rt", encoding="utf-8") as f:
         return json.load(f)
 
@@ -321,17 +324,19 @@ def replay_habits(R, F, pid_of):
             hit = [r for r in theirs if r["wk"] and not behind(v["gid"], who[p], r["t0"])]
             if hit:
                 W[k]["raidlost10"] = max(hit, key=lambda r: r["wk"])["t0"] - 6
-    with gzip.open(AC / "hero_kills_games.jsonl.gz", "rt", encoding="utf-8") as f:
-        for line in f:
-            r = json.loads(line).get("rec")
-            if not r or r["gid"] not in sid or (r.get("length") or 0) < 600:
-                continue
-            for i, name in enumerate(r["players"]):
-                k = (r["gid"], sid[r["gid"]].get(name))
-                dead = sorted(e["ts"] for e in r["eps"] if e.get("died") and e["s"] == i and e["ta"] < 600)
-                M[k]["hdeath10"] = len(dead)
-                if dead:
-                    W[k]["hdeath10"] = dead[0] - 5
+    hk = AC / "hero_kills_games.jsonl.gz"
+    if hk.exists():
+        with gzip.open(hk, "rt", encoding="utf-8") as f:
+            for line in f:
+                r = json.loads(line).get("rec")
+                if not r or r["gid"] not in sid or (r.get("length") or 0) < 600:
+                    continue
+                for i, name in enumerate(r["players"]):
+                    k = (r["gid"], sid[r["gid"]].get(name))
+                    dead = sorted(e["ts"] for e in r["eps"] if e.get("died") and e["s"] == i and e["ta"] < 600)
+                    M[k]["hdeath10"] = len(dead)
+                    if dead:
+                        W[k]["hdeath10"] = dead[0] - 5
     for v in load_gz(AC / "economy_replays.json.gz").values():
         r = v.get("rec")
         if not r or r["gid"] not in pid_of or r["gid"] not in R or r["length"] < 480:
