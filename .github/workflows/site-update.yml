@@ -2,9 +2,9 @@ name: Site Update (Replays + Hourly Stats)
 
 on:
   schedule:
-    # Fast replay check every 15 minutes; run_cloud_update.py automatically runs the
-    # full 18+1 hourly stats rebuild once >= 60 minutes have elapsed since data_at.
-    - cron: "*/15 * * * *"
+    # Fast replay check every 15 minutes (staggered off :00/:15/:30/:45 peak GitHub cron congestion);
+    # run_cloud_update.py automatically runs the full 18+1 hourly stats rebuild once >= 60 min have elapsed since data_at.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -275,7 +275,7 @@ jobs:
       # Daily Encrypted Backup to GitHub Release (eviction-proof recovery)
       # ------------------------------------------------------------------
       - name: Refresh daily encrypted data-seed Release (04:00 UTC or manual)
-        if: ${{ success() && (inputs.mode == 'refresh-seed' || (github.event_name == 'schedule' && startsWith(github.event.schedule, '*/15'))) }}
+        if: ${{ success() && (inputs.mode == 'refresh-seed' || github.event_name == 'schedule') }}
         env:
           GH_TOKEN: ${{ github.token }}
           SEED_PASSPHRASE: ${{ secrets.SEED_PASSPHRASE }}
@@ -287,7 +287,7 @@ jobs:
           if [ "${{ inputs.mode }}" != "refresh-seed" ]; then
             HOUR=$(date -u +%H)
             MIN=$(date -u +%M)
-            if [ "$HOUR" != "04" ] || [ "$((10#$MIN))" -ge 15 ]; then
+            if [ "$HOUR" != "04" ] || [ "$((10#$MIN))" -ge 22 ]; then
               exit 0
             fi
           fi
