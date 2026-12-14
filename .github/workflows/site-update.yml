@@ -150,12 +150,15 @@ jobs:
       # Cold-Start / Eviction Recovery from Encrypted GitHub Release Seed
       # ------------------------------------------------------------------
       - name: Recover data from encrypted data-seed Release on cache miss
-        if: ${{ hashFiles('matches.db') == '' || hashFiles('site/public/e/*.bin') == '' }}
         env:
           GH_TOKEN: ${{ github.token }}
           SEED_PASSPHRASE: ${{ secrets.SEED_PASSPHRASE }}
         run: |
           set -euo pipefail
+          if [ -f matches.db ] && find site/public/e -maxdepth 1 -name '*.bin' -print -quit 2>/dev/null | grep -q .; then
+            echo "Cache already populated (matches.db + site/public/e/*.bin present); skipping Release recovery."
+            exit 0
+          fi
           if [ -z "${SEED_PASSPHRASE:-}" ]; then
             echo "Cache miss detected and SEED_PASSPHRASE is not set; skipping Release recovery."
             exit 0
