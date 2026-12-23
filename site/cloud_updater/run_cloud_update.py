@@ -153,6 +153,7 @@ MISSING = (
 HOURLY = (
     "build_data.py",
     "build_profiles.py",
+    "build_tournaments.py",
     "build_h2h.py",
     "build_mercs.py",
     "build_replay_facets.py",
@@ -593,7 +594,9 @@ def run_hourly_builders(st: dict[str, Any], *, sync_stats: bool) -> None:
             st["core_sync_day"] = now_utc.strftime("%Y-%m-%d")
 
     gw_win = galwar_window()
-    need_coop_data = gw_dl > 0 or (bool(gw_win) and gw_win != st.get("gw_win")) or not (NEXT / "d" / "coop.json").exists()
+    coop_script = SITE / "next" / "build_coop_data.py"
+    coop_sha = hashlib.sha256(coop_script.read_bytes()).hexdigest()[:12] if coop_script.exists() else ""
+    need_coop_data = gw_dl > 0 or (bool(gw_win) and gw_win != st.get("gw_win")) or (bool(coop_sha) and coop_sha != st.get("coop_sha")) or not (NEXT / "d" / "coop.json").exists()
 
     builders = list(HOURLY)
     if need_coop_data and "build_coop_data.py" not in builders:
@@ -623,8 +626,11 @@ def run_hourly_builders(st: dict[str, Any], *, sync_stats: bool) -> None:
             st["data_failed"].append(name)
             tail = ((r.stderr or "") + "\n" + (r.stdout or ""))[-320:].replace("\n", " | ")
             log(f"{name} failed (exit {r.returncode}): {tail}")
-        elif name == "build_coop_data.py" and gw_win:
-            st["gw_win"] = gw_win
+        elif name == "build_coop_data.py":
+            if gw_win:
+                st["gw_win"] = gw_win
+            if coop_sha:
+                st["coop_sha"] = coop_sha
 
     log("hourly builders done: " + " ".join(timings))
 
