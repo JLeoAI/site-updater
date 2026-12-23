@@ -1,0 +1,255 @@
+{
+  "id": "wtvzsw13",
+  "slug": "WTVZSW13",
+  "num": 13,
+  "series": "WardiTV ZeroSpace Weekly",
+  "title": "WardiTV ZeroSpace Weekly #13",
+  "short": "Weekly #13",
+  "date": "2026-12-15",
+  "caster": "warditv",
+  "status": "complete",
+  "players_count": 6,
+  "format": "All matches BO3, finals BO5.",
+  "map_pool": [
+    "Starsand",
+    "Tenebris",
+    "Ascension",
+    "Coastal Outpost",
+    "Canyon"
+  ],
+  "bracket_url": "https://challonge.com/WTVZSW13",
+  "stream_vod": {
+    "id": "a9chlcu_tyA",
+    "url": "https://www.youtube.com/watch?v=a9chlcu_tyA",
+    "title": "LIVE - ZeroSpace WardiTV Weekly 13! [ZeroSpace]"
+  },
+  "champion": {
+    "name": "Mixu",
+    "race": "Protectorate",
+    "runner_up": "Bouhroh",
+    "runner_up_race": "Grell",
+    "score": "3–0"
+  },
+  "rounds": [
+    "Quarterfinal",
+    "Semifinal",
+    "Final"
+  ],
+  "matches": [
+    {
+      "id": "wtvzsw13-r1-m1",
+      "round": "Quarterfinal",
+      "rn": 1,
+      "mn": 1,
+      "bo": 3,
+      "p1": {
+        "name": "thomap",
+        "seed": 4
+      },
+      "p2": {
+        "name": "Shadowfury333",
+        "seed": 5
+      },
+      "score": [
+        2,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ]
+    },
+    {
+      "id": "wtvzsw13-r1-m2",
+      "round": "Quarterfinal",
+      "rn": 1,
+      "mn": 2,
+      "bo": 3,
+      "p1": {
+        "name": "Bouhroh",
+        "seed": 3
+      },
+      "p2": {
+        "name": "GensokyoCartographer",
+        "seed": 6
+      },
+      "score": [
+        2,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ]
+    },
+    {
+      "id": "wtvzsw13-r2-m3",
+      "round": "Semifinal",
+      "rn": 2,
+      "mn": 3,
+      "bo": 3,
+      "p1": {
+        "name": "Mixu",
+        "seed": 1,
+        "race": "Protectorate",
+        "how": "stated"
+      },
+      "p2": {
+        "name": "thomap",
+        "seed": 4,
+        "race": "Protectorate",
+        "how": "stated",
+        "seq": "P/L"
+      },
+      "score": [
+        2,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": true,
+      "games": [
+        {
+          "n": 1,
+          "r1": "Protectorate",
+          "r2": "Protectorate",
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": "Protectorate",
+          "r2": "Protectorate",
+          "w": null
+        }
+      ],
+      "f2": "wtvzsw13-r1-m1",
+      "vod": {
+        "id": "vHJXiNE94Cw",
+        "title": "Mixu vs thomap (PvP/L) - ZEROSPACE IS BACK! WardiTV ZeroSpace Weekly 13 [ZeroSpace]"
+      }
+    },
+    {
+      "id": "wtvzsw13-r2-m4",
+      "round": "Semifinal",
+      "rn": 2,
+      "mn": 4,
+      "bo": 3,
+      "p1": {
+        "name": "Adagramus",
+        "seed": 2,
+        "race": "Legion",
+        "how": "stated"
+      },
+      "p2": {
+        "name": "Bouhroh",
+        "seed": 3,
+        "race": "Grell",
+        "how": "stated"
+      },
+      "score": [
+        0,
+        2
+      ],
+      "winner": 2,
+      "walkover": false,
+      "cast": true,
+      "games": [
+        {
+          "n": 1,
+          "r1": "Legion",
+          "r2": "Grell",
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": "Legion",
+          "r2": "Grell",
+          "w": null
+        }
+      ],
+      "f2": "wtvzsw13-r1-m2",
+      "vod": {
+        "id": "TSJ_Y-UsmZo",
+        "title": "Adagramus vs Bouhroh (LvG) - ARE SKRELL THE FUTURE?! WardiTV ZeroSpace Weekly 13 [ZeroSpace]"
+      }
+    },
+    {
+      "id": "wtvzsw13-r3-m5",
+      "round": "Final",
+      "rn": 3,
+      "mn": 5,
+      "bo": 5,
+      "p1": {
+        "name": "Mixu",
+        "seed": 1,
+        "race": "Protectorate",
+        "how": "stated"
+      },
+      "p2": {
+        "name": "Bouhroh",
+        "seed": 3,
+        "race": "Grell",
+        "how": "stated"
+      },
+      "score": [
+        3,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": true,
+      "games": [
+        {
+          "n": 1,
+          "r1": "Protectorate",
+          "r2": "Grell",
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": "Protectorate",
+          "r2": "Grell",
+          "w": null
+        },
+        {
+          "n": 3,
+          "r1": "Protectorate",
+          "r2": "Grell",
+          "w": null
+        }
+      ],
+      "f1": "wtvzsw13-r2-m3",
+      "f2": "wtvzsw13-r2-m4",
+      "vod": {
+        "id": "nMpFofuh7WA",
+        "title": "Mixu vs Bouhroh (PvG) - FINALS! WardiTV ZeroSpace Weekly 13"
+      }
+    }
+  ]
+}

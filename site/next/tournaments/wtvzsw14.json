@@ -1,0 +1,446 @@
+{
+  "id": "wtvzsw14",
+  "slug": "WTVZSW14",
+  "num": 14,
+  "series": "WardiTV ZeroSpace Weekly",
+  "title": "WardiTV ZeroSpace Weekly #14",
+  "short": "Weekly #14",
+  "date": "2026-12-22",
+  "caster": "warditv",
+  "status": "complete",
+  "players_count": 11,
+  "format": "All matches BO3, finals BO5.",
+  "map_pool": [
+    "Starsand",
+    "Tenebris",
+    "Ascension",
+    "Coastal Outpost",
+    "Canyon"
+  ],
+  "bracket_url": "https://challonge.com/WTVZSW14",
+  "stream_vod": {
+    "id": "jyKuLD4h7bw",
+    "url": "https://www.youtube.com/watch?v=jyKuLD4h7bw",
+    "title": "LIVE - ZeroSpace WardiTV Weekly 14! [ZeroSpace]"
+  },
+  "champion": {
+    "name": "Nerchio",
+    "race": null,
+    "runner_up": "Mixu",
+    "runner_up_race": null,
+    "score": "3–2"
+  },
+  "rounds": [
+    "Round 1",
+    "Quarterfinal",
+    "Semifinal",
+    "Final"
+  ],
+  "matches": [
+    {
+      "id": "wtvzsw14-r1-m1",
+      "round": "Round 1",
+      "rn": 1,
+      "mn": 1,
+      "bo": 3,
+      "p1": {
+        "name": "GBUR",
+        "seed": 8
+      },
+      "p2": {
+        "name": "ArrivalOfTheBirds",
+        "seed": 9
+      },
+      "score": [
+        0,
+        2
+      ],
+      "winner": 2,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ]
+    },
+    {
+      "id": "wtvzsw14-r1-m2",
+      "round": "Round 1",
+      "rn": 1,
+      "mn": 2,
+      "bo": 3,
+      "p1": {
+        "name": "FoxeR",
+        "seed": 7
+      },
+      "p2": {
+        "name": "Shadowfury333",
+        "seed": 10
+      },
+      "score": [
+        2,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ]
+    },
+    {
+      "id": "wtvzsw14-r1-m3",
+      "round": "Round 1",
+      "rn": 1,
+      "mn": 3,
+      "bo": 3,
+      "p1": {
+        "name": "thomap",
+        "seed": 6
+      },
+      "p2": {
+        "name": "GensokyoCartographer",
+        "seed": 11
+      },
+      "score": [
+        2,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ]
+    },
+    {
+      "id": "wtvzsw14-r2-m5",
+      "round": "Quarterfinal",
+      "rn": 2,
+      "mn": 5,
+      "bo": 3,
+      "p1": {
+        "name": "Bouhroh",
+        "seed": 1
+      },
+      "p2": {
+        "name": "ArrivalOfTheBirds",
+        "seed": 9
+      },
+      "score": [
+        2,
+        1
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 3,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ],
+      "f2": "wtvzsw14-r1-m1"
+    },
+    {
+      "id": "wtvzsw14-r2-m4",
+      "round": "Quarterfinal",
+      "rn": 2,
+      "mn": 4,
+      "bo": 3,
+      "p1": {
+        "name": "Nerchio",
+        "seed": 4
+      },
+      "p2": {
+        "name": "Adagramus",
+        "seed": 5
+      },
+      "score": [
+        2,
+        1
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 3,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ]
+    },
+    {
+      "id": "wtvzsw14-r2-m6",
+      "round": "Quarterfinal",
+      "rn": 2,
+      "mn": 6,
+      "bo": 3,
+      "p1": {
+        "name": "Mixu",
+        "seed": 2
+      },
+      "p2": {
+        "name": "FoxeR",
+        "seed": 7
+      },
+      "score": [
+        2,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ],
+      "f2": "wtvzsw14-r1-m2"
+    },
+    {
+      "id": "wtvzsw14-r2-m7",
+      "round": "Quarterfinal",
+      "rn": 2,
+      "mn": 7,
+      "bo": 3,
+      "p1": {
+        "name": "Yoru",
+        "seed": 3
+      },
+      "p2": {
+        "name": "thomap",
+        "seed": 6
+      },
+      "score": [
+        0,
+        2
+      ],
+      "winner": 2,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ],
+      "f2": "wtvzsw14-r1-m3"
+    },
+    {
+      "id": "wtvzsw14-r3-m8",
+      "round": "Semifinal",
+      "rn": 3,
+      "mn": 8,
+      "bo": 3,
+      "p1": {
+        "name": "Bouhroh",
+        "seed": 1
+      },
+      "p2": {
+        "name": "Nerchio",
+        "seed": 4
+      },
+      "score": [
+        1,
+        2
+      ],
+      "winner": 2,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 3,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ],
+      "f1": "wtvzsw14-r2-m5",
+      "f2": "wtvzsw14-r2-m4"
+    },
+    {
+      "id": "wtvzsw14-r3-m9",
+      "round": "Semifinal",
+      "rn": 3,
+      "mn": 9,
+      "bo": 3,
+      "p1": {
+        "name": "Mixu",
+        "seed": 2
+      },
+      "p2": {
+        "name": "thomap",
+        "seed": 6
+      },
+      "score": [
+        2,
+        0
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ],
+      "f1": "wtvzsw14-r2-m6",
+      "f2": "wtvzsw14-r2-m7"
+    },
+    {
+      "id": "wtvzsw14-r4-m10",
+      "round": "Final",
+      "rn": 4,
+      "mn": 10,
+      "bo": 5,
+      "p1": {
+        "name": "Nerchio",
+        "seed": 4
+      },
+      "p2": {
+        "name": "Mixu",
+        "seed": 2
+      },
+      "score": [
+        3,
+        2
+      ],
+      "winner": 1,
+      "walkover": false,
+      "cast": false,
+      "games": [
+        {
+          "n": 1,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 2,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 3,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 4,
+          "r1": null,
+          "r2": null,
+          "w": null
+        },
+        {
+          "n": 5,
+          "r1": null,
+          "r2": null,
+          "w": null
+        }
+      ],
+      "f1": "wtvzsw14-r3-m8",
+      "f2": "wtvzsw14-r3-m9"
+    }
+  ]
+}
