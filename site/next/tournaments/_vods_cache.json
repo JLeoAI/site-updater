@@ -1,0 +1,270 @@
+{
+  "updated": "2026-12-23T19:34:23Z",
+  "source": "YouTube Atom RSS (@WardiTVZS + @WardiTV ZeroSpace filter)",
+  "vods": [
+    {
+      "id": "nMpFofuh7WA",
+      "url": "https://www.youtube.com/watch?v=nMpFofuh7WA",
+      "title": "Mixu vs Bouhroh (PvG) - FINALS! WardiTV ZeroSpace Weekly 13",
+      "published": "2026-12-23",
+      "is_stream": false,
+      "weekly": 13,
+      "p1": "Mixu",
+      "p2": "Bouhroh",
+      "r1": [
+        "Protectorate"
+      ],
+      "r2": [
+        "Grell"
+      ],
+      "challonge_slugs": [
+        "WTVZSW13"
+      ]
+    },
+    {
+      "id": "jyKuLD4h7bw",
+      "url": "https://www.youtube.com/watch?v=jyKuLD4h7bw",
+      "title": "LIVE - ZeroSpace WardiTV Weekly 14! [ZeroSpace]",
+      "published": "2026-12-23",
+      "is_stream": true,
+      "weekly": 14,
+      "p1": null,
+      "p2": null,
+      "r1": [],
+      "r2": [],
+      "challonge_slugs": []
+    },
+    {
+      "id": "TSJ_Y-UsmZo",
+      "url": "https://www.youtube.com/watch?v=TSJ_Y-UsmZo",
+      "title": "Adagramus vs Bouhroh (LvG) - ARE SKRELL THE FUTURE?! WardiTV ZeroSpace Weekly 13 [ZeroSpace]",
+      "published": "2026-12-20",
+      "is_stream": false,
+      "weekly": 13,
+      "p1": "Adagramus",
+      "p2": "Bouhroh",
+      "r1": [
+        "Legion"
+      ],
+      "r2": [
+        "Grell"
+      ],
+      "challonge_slugs": [
+        "WTVZSW13"
+      ]
+    },
+    {
+      "id": "vHJXiNE94Cw",
+      "url": "https://www.youtube.com/watch?v=vHJXiNE94Cw",
+      "title": "Mixu vs thomap (PvP/L) - ZEROSPACE IS BACK! WardiTV ZeroSpace Weekly 13 [ZeroSpace]",
+      "published": "2026-12-18",
+      "is_stream": false,
+      "weekly": 13,
+      "p1": "Mixu",
+      "p2": "thomap",
+      "r1": [
+        "Protectorate"
+      ],
+      "r2": [
+        "Protectorate",
+        "Legion"
+      ],
+      "challonge_slugs": [
+        "WTVZSW13"
+      ]
+    },
+    {
+      "id": "a9chlcu_tyA",
+      "url": "https://www.youtube.com/watch?v=a9chlcu_tyA",
+      "title": "LIVE - ZeroSpace WardiTV Weekly 13! [ZeroSpace]",
+      "published": "2026-12-16",
+      "is_stream": true,
+      "weekly": 13,
+      "p1": null,
+      "p2": null,
+      "r1": [],
+      "r2": [],
+      "challonge_slugs": []
+    },
+    {
+      "id": "_fMFwCV6fEQ",
+      "url": "https://www.youtube.com/watch?v=_fMFwCV6fEQ",
+      "title": "Nerchio vs Adagramus (LvL) - LONGEST GAME OF ZEROSPACE! WardiTV ZeroSpace Weekly 12 [ZeroSpace]",
+      "published": "2026-11-27",
+      "is_stream": false,
+      "weekly": 12,
+      "p1": "Nerchio",
+      "p2": "Adagramus",
+      "r1": [
+        "Legion"
+      ],
+      "r2": [
+        "Legion"
+      ],
+      "challonge_slugs": [
+        "WTVZSW12"
+      ]
+    },
+    {
+      "id": "bzC28K6iLew",
+      "url": "https://www.youtube.com/watch?v=bzC28K6iLew",
+      "title": "Nerchio vs Mixu (LvL/P) - WardiTV ZeroSpace Weekly 12 [ZeroSpace]",
+      "published": "2026-11-26",
+      "is_stream": false,
+      "weekly": 12,
+      "p1": "Nerchio",
+      "p2": "Mixu",
+      "r1": [
+        "Legion"
+      ],
+      "r2": [
+        "Legion",
+        "Protectorate"
+      ],
+      "challonge_slugs": [
+        "WTVZSW12"
+      ]
+    },
+    {
+      "id": "gnyi9D89OTw",
+      "url": "https://www.youtube.com/watch?v=gnyi9D89OTw",
+      "title": "LIVE - ZeroSpace WardiTV Weekly 12! [ZeroSpace]",
+      "published": "2026-11-25",
+      "is_stream": true,
+      "weekly": 12,
+      "p1": null,
+      "p2": null,
+      "r1": [],
+      "r2": [],
+      "challonge_slugs": []
+    },
+    {
+      "id": "Zjrbog6DFhA",
+      "url": "https://www.youtube.com/watch?v=Zjrbog6DFhA",
+      "title": "Mixu vs jayxp123 (LvX) - PROXY BASE TOWER RUSH! WardiTV ZeroSpace Weekly 12 [ZeroSpace]",
+      "published": "2026-11-25",
+      "is_stream": false,
+      "weekly": 12,
+      "p1": "Mixu",
+      "p2": "jayxp123",
+      "r1": [
+        "Legion"
+      ],
+      "r2": [
+        "Xol"
+      ],
+      "challonge_slugs": [
+        "WTVZSW12"
+      ]
+    },
+    {
+      "id": "yz_1vHElBGs",
+      "url": "https://www.youtube.com/watch?v=yz_1vHElBGs",
+      "title": "Nerchio vs Aureil (LvX) - FINALS! WardiTV ZeroSpace Weekly 11 [ZeroSpace]",
+      "published": "2026-11-23",
+      "is_stream": false,
+      "weekly": 11,
+      "p1": "Nerchio",
+      "p2": "Aureil",
+      "r1": [
+        "Legion"
+      ],
+      "r2": [
+        "Xol"
+      ],
+      "challonge_slugs": [
+        "WTVZSW10"
+      ]
+    },
+    {
+      "id": "OU5I4WUqzRw",
+      "url": "https://www.youtube.com/watch?v=OU5I4WUqzRw",
+      "title": "Adagramus vs Aureil (LvX) - YOU CAN THROW BANELINGS?! - WardiTV ZeroSpace Weekly 11 [ZeroSpace]",
+      "published": "2026-11-21",
+      "is_stream": false,
+      "weekly": 11,
+      "p1": "Adagramus",
+      "p2": "Aureil",
+      "r1": [
+        "Legion"
+      ],
+      "r2": [
+        "Xol"
+      ],
+      "challonge_slugs": [
+        "WTVZSW10"
+      ]
+    },
+    {
+      "id": "_pFX1tfjU78",
+      "url": "https://www.youtube.com/watch?v=_pFX1tfjU78",
+      "title": "Nerchio vs Yoru (LvX) - WardiTV ZeroSpace Weekly 11 [ZeroSpace]",
+      "published": "2026-11-20",
+      "is_stream": false,
+      "weekly": 11,
+      "p1": "Nerchio",
+      "p2": "Yoru",
+      "r1": [
+        "Legion"
+      ],
+      "r2": [
+        "Xol"
+      ],
+      "challonge_slugs": [
+        "WTVZSW10"
+      ]
+    },
+    {
+      "id": "FyyF9wr37y8",
+      "url": "https://www.youtube.com/watch?v=FyyF9wr37y8",
+      "title": "Mixu vs Aureil (PvX/L) - WardiTV ZeroSpace Weekly 11 [ZeroSpace]",
+      "published": "2026-11-19",
+      "is_stream": false,
+      "weekly": 11,
+      "p1": "Mixu",
+      "p2": "Aureil",
+      "r1": [
+        "Protectorate"
+      ],
+      "r2": [
+        "Xol",
+        "Legion"
+      ],
+      "challonge_slugs": [
+        "WTVZSW10"
+      ]
+    },
+    {
+      "id": "x2Z-Bpk_whQ",
+      "url": "https://www.youtube.com/watch?v=x2Z-Bpk_whQ",
+      "title": "LIVE - ZeroSpace WardiTV Weekly 11! [ZeroSpace]",
+      "published": "2026-11-18",
+      "is_stream": true,
+      "weekly": 11,
+      "p1": null,
+      "p2": null,
+      "r1": [],
+      "r2": [],
+      "challonge_slugs": []
+    },
+    {
+      "id": "MbzaYELrIT0",
+      "url": "https://www.youtube.com/watch?v=MbzaYELrIT0",
+      "title": "Elazer vs Yoru (GvX) - WardiTV ZeroSpace Weekly 11 [ZeroSpace]",
+      "published": "2026-11-18",
+      "is_stream": false,
+      "weekly": 11,
+      "p1": "Elazer",
+      "p2": "Yoru",
+      "r1": [
+        "Grell"
+      ],
+      "r2": [
+        "Xol"
+      ],
+      "challonge_slugs": [
+        "WTVZSW10"
+      ]
+    }
+  ]
+}
