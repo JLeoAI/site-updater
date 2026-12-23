@@ -89,6 +89,14 @@ PUBLIC_COMMANDERS: list[dict[str, Any]] = [
         "raceSlug": "xol",
         "heroKey": "hero-anrubic",
     },
+    {
+        "id": 2,
+        "name": "Mera",
+        "race": "Protectorate",
+        "raceSlug": "protectorate",
+        "heroKey": "hero-mera",
+        "beta": True,
+    },
 ]
 PUBLIC_CMD_IDS = tuple(c["id"] for c in PUBLIC_COMMANDERS)
 CMD_BY_ID = {c["id"]: c for c in PUBLIC_COMMANDERS}
@@ -284,7 +292,7 @@ def build_data() -> dict[str, Any]:
                 COUNT(*) AS n,
                 SUM(CASE WHEN won THEN 1 ELSE 0 END) AS wins
             FROM raw_match_history
-            WHERE mmo = TRUE AND commander_id IN (1, 3, 4, 6)
+            WHERE mmo = TRUE AND (commander_id IN (1, 3, 4, 6) OR (commander_id = 2 AND started_at >= TIMESTAMP '2026-12-19'))
             GROUP BY 1
             """
         ).fetchall()
@@ -300,7 +308,7 @@ def build_data() -> dict[str, Any]:
                 COUNT(DISTINCT CASE WHEN (TRY_CAST(game_flags AS BIGINT) & 96) != 0 THEN match_key END) AS bp_battles,
                 SUM(CASE WHEN (TRY_CAST(game_flags AS BIGINT) & 96) != 0 AND won THEN 1 ELSE 0 END) AS bp_wins
             FROM raw_match_history
-            WHERE mmo = TRUE AND commander_id IN (1, 3, 4, 6)
+            WHERE mmo = TRUE AND (commander_id IN (1, 3, 4, 6) OR (commander_id = 2 AND started_at >= TIMESTAMP '2026-12-19'))
             """
         ).fetchone()
         all_hist_rows = int(bp_totals_row[0] or 0)
@@ -329,7 +337,7 @@ def build_data() -> dict[str, Any]:
                 SUM(CASE WHEN c.started_at >= TIMESTAMP '{U20_DATE}' THEN 1 ELSE 0 END) AS u20_n,
                 SUM(CASE WHEN c.started_at >= TIMESTAMP '{U20_DATE}' AND c.won THEN 1 ELSE 0 END) AS u20_w
             FROM v_coop_matches_clean c
-            WHERE c.commander_id IN (1, 3, 4, 6)
+            WHERE (c.commander_id IN (1, 3, 4, 6) OR (c.commander_id = 2 AND c.started_at >= TIMESTAMP '2026-12-19'))
             GROUP BY c.commander_id
             """
         ).fetchall()
@@ -357,7 +365,7 @@ def build_data() -> dict[str, Any]:
                 COUNT(DISTINCT mh.player_key) AS players
             FROM raw_match_history mh
             WHERE mh.mmo = TRUE
-              AND mh.commander_id IN (1, 3, 4, 6)
+              AND (mh.commander_id IN (1, 3, 4, 6) OR (mh.commander_id = 2 AND mh.started_at >= TIMESTAMP '2026-12-19'))
             GROUP BY 1, 2
             HAVING diff IS NOT NULL
             """
@@ -385,7 +393,7 @@ def build_data() -> dict[str, Any]:
                 SUM(CASE WHEN mh.human_players = 2 AND mh.won THEN 1 ELSE 0 END) AS duo_w
             FROM raw_match_history mh
             WHERE mh.mmo = TRUE
-              AND mh.commander_id IN (1, 3, 4, 6)
+              AND (mh.commander_id IN (1, 3, 4, 6) OR (mh.commander_id = 2 AND mh.started_at >= TIMESTAMP '2026-12-19'))
               AND (TRY_CAST(mh.game_flags AS BIGINT) & 96) != 0
             GROUP BY mh.commander_id
             """
@@ -399,7 +407,7 @@ def build_data() -> dict[str, Any]:
             WITH valid_duo AS (
                 SELECT match_key
                 FROM raw_match_history
-                WHERE mmo = TRUE AND human_players = 2 AND commander_id IN (1, 3, 4, 6)
+                WHERE mmo = TRUE AND human_players = 2 AND (commander_id IN (1, 3, 4, 6) OR (commander_id = 2 AND started_at >= TIMESTAMP '2026-12-19'))
                 GROUP BY match_key
                 HAVING COUNT(*) = 2 AND COUNT(DISTINCT player_key) = 2
             ),
@@ -413,7 +421,7 @@ def build_data() -> dict[str, Any]:
                     TRY_CAST(mh.game_flags AS BIGINT) AS gf
                 FROM raw_match_history mh
                 JOIN valid_duo vd ON mh.match_key = vd.match_key
-                WHERE mh.mmo = TRUE AND mh.commander_id IN (1, 3, 4, 6)
+                WHERE mh.mmo = TRUE AND (mh.commander_id IN (1, 3, 4, 6) OR (mh.commander_id = 2 AND mh.started_at >= TIMESTAMP '2026-12-19'))
             ),
             pairs AS (
                 SELECT
@@ -448,7 +456,7 @@ def build_data() -> dict[str, Any]:
             """
         ).fetchall()
 
-        ordered_cmd_names = [c["name"] for c in PUBLIC_COMMANDERS]
+        ordered_cmd_names = [c["name"] for c in PUBLIC_COMMANDERS if not c.get("beta") or int((cmd_overall_map.get(c["id"]) or (0, 0))[1]) > 0]
         duo_modes: dict[str, dict[str, dict[str, Any]]] = {
             "all": {a: {} for a in ordered_cmd_names},
             "brutal": {a: {} for a in ordered_cmd_names},
@@ -527,6 +535,8 @@ def build_data() -> dict[str, Any]:
             cname = meta["name"]
             ov = cmd_overall_map.get(cid)
             n = int(ov[1]) if ov else 0
+            if meta.get("beta") and n == 0:
+                continue
             wins = int(ov[4]) if ov else 0
             u20_n = int(ov[12]) if ov else 0
             u20_w = int(ov[13]) if ov else 0
@@ -704,7 +714,7 @@ def build_data() -> dict[str, Any]:
                 SUM(CASE WHEN (TRY_CAST(game_flags AS BIGINT) & 96) != 0 THEN 1 ELSE 0 END) AS hi_n,
                 SUM(CASE WHEN (TRY_CAST(game_flags AS BIGINT) & 96) != 0 AND won THEN 1 ELSE 0 END) AS hi_w
             FROM raw_match_history
-            WHERE mmo = TRUE AND commander_id IN (1, 3, 4, 6) AND map_name IN ({mission_keys_sql})
+            WHERE mmo = TRUE AND (commander_id IN (1, 3, 4, 6) OR (commander_id = 2 AND started_at >= TIMESTAMP '2026-12-19')) AND map_name IN ({mission_keys_sql})
             GROUP BY 1, 2
             """
         ).fetchall()
@@ -832,7 +842,7 @@ def build_data() -> dict[str, Any]:
                 FROM raw_match_history
                 WHERE mmo = TRUE
                   AND map_name IN ({mission_keys_sql})
-                  AND commander_id IN (1, 3, 4, 6)
+                  AND commander_id IN (1, 2, 3, 4, 6)
                   AND (TRY_CAST(game_flags AS BIGINT) & 96) != 0
                 GROUP BY match_key
                 HAVING COUNT(*) = 2 AND COUNT(DISTINCT player_key) = 2
@@ -891,7 +901,7 @@ def build_data() -> dict[str, Any]:
             WITH solo_m AS (
                 SELECT match_key, ANY_VALUE(commander_id) AS cid
                 FROM raw_match_history
-                WHERE mmo = TRUE AND commander_id IN (1, 3, 4, 6) AND human_players = 1
+                WHERE mmo = TRUE AND (commander_id IN (1, 3, 4, 6) OR (commander_id = 2 AND started_at >= TIMESTAMP '2026-12-19')) AND human_players = 1
                 GROUP BY match_key
                 HAVING COUNT(*) = 1
             )
@@ -946,7 +956,7 @@ def build_data() -> dict[str, Any]:
                 FROM raw_match_history
                 WHERE mmo = TRUE
                   AND map_name IN ({mission_keys_sql})
-                  AND commander_id IN (1, 3, 4, 6)
+                  AND commander_id IN (1, 2, 3, 4, 6)
                 GROUP BY match_key
             ),
             per_match_unit AS (
@@ -1542,7 +1552,7 @@ def build_data() -> dict[str, Any]:
                 "at": ev_at,
                 "prev": int(prev_a) if prev_a is not None else 100,
                 "new": int(new_a),
-                "cmd": int(cmd_id) if cmd_id is not None and int(cmd_id) in (1, 3, 4, 6) else None,
+                "cmd": int(cmd_id) if cmd_id is not None and int(cmd_id) in (1, 2, 3, 4, 6) else None,
             })
 
         # Also merge any future season_key=2 flips from raw_planet_season_flips (deduplicated below)
@@ -1663,7 +1673,7 @@ def build_data() -> dict[str, Any]:
             WHERE world_id = 0
               AND battle_won = TRUE
               AND game_time > 0
-              AND commander_id IN (1, 3, 4, 6)
+              AND commander_id IN (1, 2, 3, 4, 6)
               AND map_name IS NOT NULL
             GROUP BY 1, 2
             HAVING COUNT(*) >= 5
@@ -2217,7 +2227,7 @@ def build_data() -> dict[str, Any]:
                 COUNT(CASE WHEN slot_group = 'base' THEN 1 END) AS base_slots,
                 COUNT(CASE WHEN slot_group = 'topbar' THEN 1 END) AS topbar_slots
             FROM raw_coop_loadout_items
-            WHERE commander_id IN (1, 3, 4, 6)
+            WHERE commander_id IN (1, 2, 3, 4, 6)
             GROUP BY 1
             ORDER BY 2 DESC
             """
@@ -2226,7 +2236,7 @@ def build_data() -> dict[str, Any]:
             """
             SELECT commander_id, slot_group, item_type_id, COUNT(DISTINCT player_key) AS eq_players
             FROM raw_coop_loadout_items
-            WHERE commander_id IN (1, 3, 4, 6) AND slot_group IN ('base', 'topbar')
+            WHERE commander_id IN (1, 2, 3, 4, 6) AND slot_group IN ('base', 'topbar')
             GROUP BY 1, 2, 3
             ORDER BY 1, 2, 4 DESC
             """

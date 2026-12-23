@@ -72,6 +72,8 @@ CMD_META = {
     "Vynthra": ("vynthra", "Grell", "static/game/heroes/hero-vynthra.webp"),
     "Galavax": ("galavax", "Legion", "static/game/heroes/hero-galavax.webp"),
     "Anrubic": ("anrubic", "Xol", "static/game/heroes/hero-anrubic.webp"),
+    "Arcadia": ("arcadia", "Protectorate", "static/game/heroes/hero-mera.webp"),
+    "Mera": ("mera", "Protectorate", "static/game/heroes/hero-mera.webp"),
 }
 MAP_ART = {
     "Starsand": ("starsand", "static/game/maps/starsand.webp"),

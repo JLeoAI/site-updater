@@ -26,6 +26,7 @@ BANNER = (
     "9930463c2b801f981b0336f67958be7dcb4fc0b6",
     "99c909ff71f2bfe0500eb20121ac301374edb2b1",
     "b8901f7510356f3ac98cff70111c0c202f65e24e",
+    "b883bd1435b665b20a9ee6782fd4d8dbd84fe24c",   # Update #22+: All modes + PvE balance banner
 )
 # Inline faction / merc sub-banner PNGs used inside Update #21+ Versus [expand] blocks
 SUB_BANNER = {
@@ -38,10 +39,10 @@ SUB_BANNER = {
     "f51810f0246111c7abb62dd10102f320f730d915": "Valkaru",
     "8c7247653cf08c87c155ac70c934c19ac6cdf6fc": "Mercenaries",
 }
-HEAD = re.compile(r"^(versus(/skirmish)?(/survival)?|pvp balance|pvp|balancing)$", re.I)
+HEAD = re.compile(r"^(versus(/skirmish)?(/survival)?|pvp balance|pvp|pve balance|balancing)$", re.I)
 KINDS = ("race", "merc", "unit", "hero", "building", "upgrade", "ability", "talent", "map")
 DRONE = {"Protectorate": "recon-drone", "Xol": "xol-scouting-drone"}
-PLAIN_HEADS = ("All Factions", "General", "Balance", "Bugs/Misc")
+PLAIN_HEADS = ("All Factions", "All modes", "PvE", "PvE Balance", "Arcadia", "General", "Balance", "Bugs/Misc")
 
 
 def posts():
@@ -203,6 +204,8 @@ REF_ALIASES = {
     ("unit", "tow-bot"): ["Towbot", "Tow-bot"],
     ("unit", "clakjaw"): ["Clackjaw"],
     ("hero", "hero-umbra"): ["She Who Stalks"],
+    ("hero", "hero-mera"): ["Arcadia", "Mera Arcadia", "House Arcadia"],
+    ("talent", "heroxp-valkaru-t2-rockethounds"): ["Valkaru Rocket Hounds", "Rocket Hounds"],
 }
 
 

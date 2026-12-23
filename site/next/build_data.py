@@ -738,24 +738,82 @@ def fielders(c, race, merc, S, nm, hero_race):
     return [s for s in nm if s["race"] == race]
 
 
-def made_of(c, pool):
+def mirror_of(c, race, Sw):
+    """Mirror-matchup record for a race unit/hero: asymmetric win rate (games where only one side made it),
+    plus both (mirror games where both sides made it), all_w/all_n (all mirror sides making it), and sides (total mirror sides)."""
+    ms = [s for s in Sw if s["mirror"] and s["race"] == race]
+    if not ms:
+        return None
+    by_gid = defaultdict(list)
+    for s in ms:
+        by_gid[s["gid"]].append(s)
+    asym, both_g, all_made = [], 0, []
+    for pair in by_gid.values():
+        if len(pair) != 2:
+            continue
+        m0, m1 = (c in pair[0]["spawn"]), (c in pair[1]["spawn"])
+        if m0:
+            all_made.append(pair[0])
+        if m1:
+            all_made.append(pair[1])
+        if m0 and m1:
+            both_g += 1
+        elif m0:
+            asym.append(pair[0])
+        elif m1:
+            asym.append(pair[1])
+    if not all_made:
+        return None
+    rec = wn(sum(s["won"] for s in asym), len(asym), Counter(s["pid"] for s in asym))
+    rec["mirror"] = True
+    rec["both"] = both_g
+    rec["sides"] = len(ms)
+    rec["all_n"] = len(all_made)
+    rec["all_w"] = sum(s["won"] for s in all_made)
+    rec["all_players"] = len({s["pid"] for s in all_made})
+    early = [s for s in asym if (s["first"].get(c) or 9999) < 180]
+    later = [s for s in asym if (s["first"].get(c) or 9999) >= 180]
+    if early:
+        rec["early"] = {"w": sum(s["won"] for s in early), "n": len(early)}
+    if later:
+        rec["later"] = {"w": sum(s["won"] for s in later), "n": len(later)}
+    return rec
+
+
+def made_of(c, pool, Sw=None, race=None, merc=None):
     took = [s for s in pool if c in s["spawn"]]
-    if not took:
+    mrec = mirror_of(c, race, Sw) if (Sw is not None and race in RACES and not merc) else None
+    if not took and not mrec:
         return None
     vs = tally(took, lambda s: [s["opp"]])
+    vs_race = {k: wn(*vs[k]) for k in RACES if k in vs}
+    if mrec:
+        vs_race[race] = mrec
     mp = tally(took, lambda s: [s["map"]])
     ft = tally([s for s in took if c in s["first"]], lambda s: [next(b[0] for b in FIRST if b[1] <= s["first"][c] < b[2])])
     ar = tally(took, lambda s: [s["race"]])
     as_race = {"as_race": {k: wn(*ar[k]) for k in RACES if k in ar}} if len({s["race"] for s in pool}) > 1 else {}
     return {**won_of(took), "sides": len(pool),
             "base": wn(sum(s["won"] for s in pool), len(pool)), **as_race,
-            "vs_race": {k: wn(*vs[k]) for k in RACES if k in vs}, "map": {k: wn(*v) for k, v in sorted(mp.items())},
+            "vs_race": vs_race, "map": {k: wn(*v) for k, v in sorted(mp.items())},
             "first": [{"b": b[0], **wn(*ft[b[0]])} for b in FIRST if b[0] in ft]}
 
 
 def unit_files(S, F, kits, vs, watch, patch, hero_race, now):
     """d/unit/<key>.json: one page's numbers per unit and hero."""
     nm = [s for s in S if not s["mirror"]]
+    d10_cut = (now - timedelta(days=10)).isoformat()
+    d30_cut = (now - timedelta(days=30)).isoformat()
+    win_defs = [
+        ("d10", "Last 10 days", [s for s in S if s["played"] >= d10_cut]),
+        ("d30", "Last 30 days", [s for s in S if s["played"] >= d30_cut]),
+        ("patch", PATCH_LABEL, [s for s in S if s["played"] >= PATCH_AT]),
+        ("all", "All replays", S),
+    ]
+    win_meta = {}
+    for wk, wlab, Sw in win_defs:
+        days = [s["played"][:10] for s in Sw]
+        win_meta[wk] = (wlab, Sw, [s for s in Sw if not s["mirror"]], min(days) if days else None, max(days) if days else None)
     mates = ARMY | set(HEROES)
     total = 0
     keep = set()
@@ -763,15 +821,27 @@ def unit_files(S, F, kits, vs, watch, patch, hero_race, now):
         if not F.name(c):
             continue
         race, merc = F.race(c)
+        eff_race = hero_race.get(c) if c in HEROES else race
         pool = fielders(c, race, merc, S, nm, hero_race)
         rows = sorted(vs.get(c, ()), key=lambda r: -r["n"])
         d = {"key": F.key(c), "n_means": "fights",
              "good": sorted((r for r in rows if r.get("lo", 0) > .5), key=lambda r: -r["won"] / r["n"]),
              "bad": sorted((r for r in rows if r.get("hi", 1) < .5), key=lambda r: r["won"] / r["n"])}
         d["close"] = [r for r in rows if r not in d["good"] and r not in d["bad"]]
-        m = made_of(c, pool) if c in mates else None     # every side makes workers and scouts
+        made_by = {}
+        if c in mates:
+            for wk, (wlab, Sw, nmw, wfrom, wto) in win_meta.items():
+                poolw = fielders(c, race, merc, Sw, nmw, hero_race)
+                mw = made_of(c, poolw, Sw, eff_race, merc)
+                if mw:
+                    mw["label"] = wlab
+                    if wfrom:
+                        mw["from"], mw["to"] = wfrom, wto
+                    made_by[wk] = mw
+        m = made_by.get("all")
         if m:
             d["made"] = m
+            d["made_by"] = made_by
             took = [s for s in pool if c in s["spawn"]]
             w = Counter(x for s in took for x in s["spawn"] if x in mates and x != c and x not in SUMMONS
                         and (x in HEROES or F.race(x)[0] == s["race"] or F.race(x)[1] == s["merc"] is not None))
@@ -788,8 +858,9 @@ def unit_files(S, F, kits, vs, watch, patch, hero_race, now):
         d["notes"] = ["good, bad and close: even fights (both armies 600+ in value, the bigger at most 1.5 times the smaller) where each unit was a "
                       "fifth or more of its army. n counts fights, games counts games, won is fights its side won (destroyed more value than it lost).",
                       "good and bad are only where the 99% range lo to hi stays clear of one half; rows from under 10 games show no wins.",
-                      "made: sides that fielded it, of the sides that could; mirror games left out (for mercenaries, games where both sides hired them). first is minutes into the game. "
-                      "Units that come late come to players already ahead, so this is not the unit's strength.",
+                      "made: non-mirror sides that fielded it, of the sides that could (for mercenaries, games where both sides hired them are left out). "
+                      "Mirror matchups appear in vs_race with mirror=true: w/n count games where only one side made the unit (asymmetric), while both counts mirror games where both sides made it. "
+                      "made_by gives last 10 days, last 30 days, since latest patch, and all replays. first is minutes into the game.",
                       "with and upgrades count the sides that fielded this unit and that one too. watch t is seconds."]
         total += save(f"unit/{d['key']}.json", d, now, quiet=True)
         keep.add(d["key"] + ".json")

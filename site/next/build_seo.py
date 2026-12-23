@@ -355,6 +355,9 @@ def build(dest=PUB, version=None):
         "Vynthra": "vynthra",
         "Galavax": "galavax",
         "Anrubic": "anrubic",
+        "Arcadia": "arcadia",
+        "Mera": "arcadia",
+        "Mera": "mera",
     }
     cmd_li = "".join(
         f'<li><a href="/commander/{cmd_slug_map.get(c["name"], "aster")}"><strong>{html.escape(c["name"])}</strong></a> ({html.escape(c.get("race", ""))}) — '
@@ -1013,7 +1016,7 @@ def build(dest=PUB, version=None):
         f"- **Active 1v1 maps**: {map_summary or 'Starsand, Ascension, Canyon, Tenebris, Coastal Outpost'}.",
         f"- **Unit database**: {len(units_list)} units, heroes, and mercenaries with stats and combat data.",
         f"- **Galactic War (Season {gw_season})**: {fmt_int(gw.get('totalBattles'))} battles across {fmt_int(gm_total_systems)} Season 1 star systems and {len(gw_std_missions)} standard co-op missions.",
-        f"- **4 Galactic War commanders**: {cmd_summary or 'Prefect Aster (Protectorate), Vynthra (Grell), Galavax (Legion), Anrubic (Xol)'}.",
+        f"- **Galactic War commanders**: {cmd_summary or 'Prefect Aster (Protectorate), Vynthra (Grell), Galavax (Legion), Anrubic (Xol)'}.",
         f"- **3 Galactic War alliances**: {alliance_summary or 'The Eden Accord, The Keeper Council, The Obsidian Order'}.",
         f"- **Co-op leaderboards**: {total_coop_boards or 18} ranked boards covering Season 1 (Live) Galactic War, Season 0 archives (Main Galaxy & Galaxy 2), {len(pledge_boards) or 5} Pledge & Squad boards, and {len(fd_boards) or 7} All-Time Faction Damage Hall-of-Fame boards.",
         f"- **Survival mode**: Peak recorded wave {fmt_int(surv.get('peakWave'))} (median wave {fmt_int(surv.get('medianWave'))}, victory wave {fmt_int(surv.get('victoryWave'))}) across {fmt_int(surv.get('totalRuns'))} runs and {fmt_int(surv.get('players'))} players.",
