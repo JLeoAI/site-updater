@@ -470,15 +470,18 @@ def build_kit(S, F, OF, now):
         def own(c, s):                    # this race's unit, or one from the company this side hired (not a copy or a capture)
             r, m = F.race(c)
             return r == race or (m is not None and m == s["merc"])
-        heroes = [{"key": F.key(c), "name": HEROES[c], **wn(*v)} for c, v in
-                  tally(nm, lambda s: {c for c in s["spawn"] if c in HEROES}).items()]
+        heroes = []
+        for c, v in tally(nm, lambda s: {c for c in s["spawn"] if c in HEROES}).items():
+            mrec = mirror_of(c, race, S)
+            heroes.append({"key": F.key(c), "name": HEROES[c], **wn(*v), **({"mirror": mrec} if mrec else {})})
         mercs = [{"key": slug(m), "name": m, **wn(*v)} for m, v in tally(hm, lambda s: [s["merc"]]).items()]
         pool_m = Counter(s["merc"] for s in hm)
         units = []
         hired = tally(hm, lambda s: {c for c in s["spawn"] if c in ARMY and F.race(c)[1] == s["merc"] and F.race(c)[0] != race})
         for c, v in [*tally(nm, lambda s: {c for c in s["spawn"] if c in ARMY and F.race(c)[0] == race}).items(), *hired.items()]:
             m = F.race(c)[1] if c in hired else None
-            units.append({"key": F.key(c), "name": F.name(c), **({"merc": m} if m else {}), "sides": pool_m[m] if m else len(nm), **wn(*v)})
+            mrec = None if m else mirror_of(c, race, S)
+            units.append({"key": F.key(c), "name": F.name(c), **({"merc": m} if m else {}), "sides": pool_m[m] if m else len(nm), **wn(*v), **({"mirror": mrec} if mrec else {})})
         ups = []
         done = defaultdict(list)
         for s in nm:
@@ -528,7 +531,9 @@ def build_kit(S, F, OF, now):
                 times.append({"key": F.key(c), "name": f"Second base ({F.name(c)})" if c in BASES else F.name(c), "kind": kind,
                               "median": round(median(ts)), "p25": round(quant(ts, .25)), "p75": round(quant(ts, .75)), "n": len(ts)})
         times.sort(key=lambda x: x["median"])
-        out[race] = dict(sides=len(nm), all=len(allr), players=len({s["pid"] for s in nm}),
+        mirror_sides = sum(1 for s in allr if s["mirror"])
+        out[race] = dict(sides=len(nm), all=len(allr), mirror_sides=mirror_sides, mirror_games=mirror_sides // 2,
+                         players=len({s["pid"] for s in nm}),
                          heroes=sorted(heroes, key=lambda x: -x["n"]), mercs=sorted(mercs, key=lambda x: -x["n"]),
                          units=sorted(units, key=lambda x: -x["n"]), upgrades=sorted(ups, key=lambda x: -x["n"]),
                          talents=sorted(tal, key=lambda x: -x["n"]), spend=sp,
@@ -1026,6 +1031,10 @@ def build_units(S, F, kits, vs, nf, ng, hero_race, now):
         took = [s for s in pool if c in s["spawn"]]
         if took and c not in WORKERS:
             r["use"] = {"sides": len(pool), **won_of(took)}
+        if race in RACES and not merc and c not in WORKERS:
+            mrec = mirror_of(c, race, S)
+            if mrec:
+                r["mirror"] = mrec
         rows = sorted((v for v in vs.get(c, ()) if "won" in v or "one" in v), key=lambda v: -v["n"])
         if rows:
             r["vs"] = [{"key": v["key"], "name": v["name"], "fights": v["n"], **({"won": v["won"]} if "won" in v else {"one": v["one"]}), "games": v["games"]} for v in rows]
@@ -1285,6 +1294,8 @@ def build_economy(con, games, S, now):
 
 # ---------------------------------------------------------------- objects: every named thing, its address and what it touches
 def mkey(a, b):
+    if a == b:
+        return f"{a}-vs-{a}".lower()
     a, b = sorted((a, b), key=RACES.index)
     return f"{a}-{b}".lower()
 
@@ -1324,6 +1335,10 @@ def build_objects(F, S, games, R, kit, units, patch, pkey, players, vs, now):
         put("matchup", mkey(a, b), f"{a} v {b}")
         link(("race", a), ("matchup", mkey(a, b)))
         link(("race", b), ("matchup", mkey(a, b)))
+    for r in RACES:
+        mk = mkey(r, r)
+        put("matchup", mk, f"{r} vs {r}", mirror=True)
+        link(("race", r), ("matchup", mk))
     for m in MERC.values():
         art(put("merc", slug(m), m), ((A.get("mercs") or {}).get(slug(m)) or {}).get("art"))
     for name in sorted({g["map"] for g in games}):
@@ -1393,7 +1408,7 @@ def build_objects(F, S, games, R, kit, units, patch, pkey, players, vs, now):
         a, b = g["p1_fac"], g["p2_fac"]
         put("replay", g["gid"], f"{a} v {b}, {g['map']}", len=round(R[g["gid"]]["len"]))
         ls = links[("replay", g["gid"])]
-        ls += [("map", slug(g["map"]))] + [("race", r) for r in dict.fromkeys((a, b))] + ([("matchup", mkey(a, b))] if a != b else [])
+        ls += [("map", slug(g["map"]))] + [("race", r) for r in dict.fromkeys((a, b))] + [("matchup", mkey(a, b))]
         ls += [("player", pkey[p]) for p in (g["p1"], g["p2"]) if p in pkey]
     for kind in obj:
         for key, o in obj[kind].items():

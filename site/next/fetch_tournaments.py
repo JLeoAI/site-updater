@@ -49,7 +49,7 @@ PRIVATE_DIR = HERE / "cache"
 STATE_PATH = PRIVATE_DIR / "tournament_sync_state.json"
 VODS_CACHE_PATH = DROPIN_DIR / "_vods_cache.json"
 WATCH_SLUGS_PATH = DROPIN_DIR / "_watch_slugs.json"
-WEEKLIES_JSON = DROPIN_DIR / "baseline_1_12.json"
+WEEKLIES_JSON = DROPIN_DIR / "_baseline.json" if (DROPIN_DIR / "_baseline.json").exists() else (DROPIN_DIR / "baseline_1_12.json")
 
 USER_AGENT = "ArrivalOfTheReplays-bot/1.0"
 DEFAULT_MIN_INTERVAL_SEC = 6 * 3600  # 6 hours between automatic network checks
@@ -679,13 +679,62 @@ def parse_challonge_iris_json(slug: str, bracket: dict[str, Any], summary: dict[
     }
 
 
+def _extract_next_f_payload(raw_html: str) -> str:
+    """Decode and join Next.js App Router self.__next_f.push([1, "..."]) chunks."""
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', raw_html, re.S)
+    if not chunks:
+        return ""
+    parts: list[str] = []
+    for c in chunks:
+        try:
+            parts.append(json.loads('"' + c + '"'))
+        except json.JSONDecodeError:
+            continue
+    return "".join(parts)
+
+
+def _find_json_object_at(text: str, start_idx: int) -> dict[str, Any] | None:
+    """Extract a balanced JSON object starting at text[start_idx] == '{'."""
+    if start_idx < 0 or start_idx >= len(text) or text[start_idx] != "{":
+        return None
+    depth = 0
+    in_str = False
+    esc = False
+    for i in range(start_idx, len(text)):
+        ch = text[i]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                in_str = False
+        else:
+            if ch == '"':
+                in_str = True
+            elif ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+                if depth == 0:
+                    try:
+                        obj = json.loads(text[start_idx : i + 1])
+                        return obj if isinstance(obj, dict) else None
+                    except json.JSONDecodeError:
+                        return None
+    return None
+
+
 def parse_challonge_module_html(slug: str, raw_html: str) -> dict[str, Any] | None:
     """Parse a public Challonge /module HTML page into a structured bracket dict.
 
-    Returns None if no TournamentStore exists (e.g. unstarted signup stub or 404 page).
+    Supports both legacy window._initialStoreState['TournamentStore'] and Challonge's
+    Next.js App Router payload (self.__next_f.push([1, ...]) + Iris bracket API).
+    Returns None if no TournamentStore/bracket exists (e.g. unstarted signup stub or 404 page).
     """
     if not raw_html:
         return None
+    ts: dict[str, Any] | None = None
     m = re.search(
         r"window\._initialStoreState\['TournamentStore'\]\s*=\s*(\{.*?\});\s*(?:window\._initialStoreState|</script>)",
         raw_html,
@@ -693,11 +742,32 @@ def parse_challonge_module_html(slug: str, raw_html: str) -> dict[str, Any] | No
     )
     if not m:
         m = re.search(r"window\._initialStoreState\['TournamentStore'\]\s*=\s*(\{.*?\});", raw_html)
-    if not m:
-        return None
-    try:
-        ts = json.loads(m.group(1))
-    except json.JSONDecodeError:
+    if m:
+        try:
+            ts = json.loads(m.group(1))
+        except json.JSONDecodeError:
+            ts = None
+
+    if ts is None and "__next_f" in raw_html:
+        nf = _extract_next_f_payload(raw_html)
+        if nf:
+            # Check if Next.js RSC payload embeds matches_by_round directly
+            idx_mbr = nf.find('"matches_by_round"')
+            if idx_mbr >= 0:
+                brace = nf.rfind("{", 0, idx_mbr)
+                while brace >= 0:
+                    cand = _find_json_object_at(nf, brace)
+                    if isinstance(cand, dict) and isinstance(cand.get("matches_by_round"), dict):
+                        ts = cand
+                        break
+                    brace = nf.rfind("{", 0, brace)
+            # Challonge Next.js /module hydrates bracket matches from Iris API
+            if ts is None and (slug.lower() in nf.lower() or '"tournamentUrl"' in nf):
+                code, bracket, summary = fetch_challonge_iris_json(slug, DEFAULT_TIMEOUT_SEC)
+                if code == 200 and isinstance(bracket, dict):
+                    return parse_challonge_iris_json(slug, bracket, summary)
+
+    if not isinstance(ts, dict):
         return None
 
     t = ts.get("tournament") or {}

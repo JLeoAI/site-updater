@@ -32,6 +32,27 @@ SITE = HERE.parent
 PUB = HERE / "public"
 CHANNEL = "UCdzLzVUlDioEeTc9iA5_CcA"
 URL = "https://www.youtube.com/@AureilCasts"
+CHANNELS = [
+    # Dedicated ZeroSpace channels (include all ZeroSpace videos)
+    {"id": "UCdzLzVUlDioEeTc9iA5_CcA", "slug": "aureil", "name": "AureilCasts", "url": "https://www.youtube.com/@AureilCasts", "require_zs": False},
+    {"id": "UCbYkLY_BYifoR5XCcV02d7Q", "slug": "warditv-zerospace", "name": "WardiTV ZeroSpace", "url": "https://www.youtube.com/@WardiTVZS", "require_zs": False},
+    {"id": "UC12NJFBez_ZDmyJUF_BvToA", "slug": "playzerospace", "name": "PlayZeroSpace", "url": "https://www.youtube.com/@PlayZeroSpace", "require_zs": False},
+    # Multi-game / RTS creator channels (strictly filtered for "zerospace" in title/description)
+    {"id": "UC-kJ4M7QkznEU9nUDepR1Lw", "slug": "warditv", "name": "WardiTV", "url": "https://www.youtube.com/@WardiTV", "require_zs": True},
+    {"id": "UC_OW7b3RHfTi244TSe9H1bg", "slug": "megagames", "name": "MegaGames", "url": "https://www.youtube.com/channel/UC_OW7b3RHfTi244TSe9H1bg", "require_zs": True},
+    {"id": "UCzRtGFasqZy2npj30RJnmcQ", "slug": "silent-mode", "name": "Silent Mode", "url": "https://www.youtube.com/channel/UCzRtGFasqZy2npj30RJnmcQ", "require_zs": True},
+    {"id": "UCxwbLyafogyPXy3I39W9Ekg", "slug": "staratt", "name": "StarAtt", "url": "https://www.youtube.com/channel/UCxwbLyafogyPXy3I39W9Ekg", "require_zs": True},
+    {"id": "UCZNTsLA6t6bRoj-5QRmqt_w", "slug": "lowkotv", "name": "LowkoTV", "url": "https://www.youtube.com/@LowkoTV", "require_zs": True},
+    {"id": "UC9OluGthYmZo0vsF9IjicFg", "slug": "pig", "name": "PiG", "url": "https://www.youtube.com/@PiGstarcraft", "require_zs": True},
+    {"id": "UCo4EukJcKyZL6oXoLfsWxfA", "slug": "beastyqt", "name": "BeastyqtSC2", "url": "https://www.youtube.com/@BeastyqtSC2", "require_zs": True},
+    {"id": "UCfgBlFSyf80Fda3wPbK5vNQ", "slug": "giantgrantgames", "name": "GiantGrantGames", "url": "https://www.youtube.com/@GiantGrantGamesArchives", "require_zs": True},
+]
+CHANNELS_BY_ID = {c["id"]: c for c in CHANNELS}
+RACE_CODE = {"P": "Protectorate", "G": "Grell", "L": "Legion", "X": "Xol"}
+WARDI_LINE = re.compile(
+    r"^\s*([^(\-–|]{1,40}?)\s+vs?\.?\s+([^(\-–|]{1,40}?)\s*\(\s*([PGLX](?:/[PGLX])*)\s*v\s*([PGLX](?:/[PGLX])*)\s*\)",
+    re.I,
+)
 UA = {"User-Agent": "ArrivalOfTheReplays-bot/1.0"}
 FEED_EVERY, CHECK_EVERY, NEW_AT_ONCE = 1740, 86400, 8
 ID = re.compile(r"[\w-]{11}", re.A)
@@ -60,14 +81,23 @@ SIDE = r"(.{1,60}?)\s*[\(\[]\s*([a-z]{1,12})\s*[\)\]]"
 LINE = re.compile(rf"^\W*{SIDE}\s*(?:vs?\.?|versus)\s+{SIDE}(?:\s*(?:on|@|-)\s+(.{{1,40}}?))?\s*[.!]*$", re.I)
 
 
-def versus(desc):
-    """'X (P) vs Y (G) on Map', on any of the first lines -> ([(name, race), (name, race)], map words)"""
+def versus(desc, title=""):
+    """'X (P) vs Y (G) on Map' in desc, or WardiTV 'Mixu vs Bouhroh (PvG) - ...' in title/desc -> ([(name, race), (name, race)], map words)"""
     for line in str(desc or "").splitlines()[:6]:
         m = LINE.match(clean(line, 200))
         if m:
             a, b = race_of(m[2]), race_of(m[4])
             if a and b:
                 return [(clean(m[1], 40), a), (clean(m[3], 40), b)], clean(m[5], 40)
+    for cand in [clean(title, 200)] + [clean(ln, 200) for ln in str(desc or "").splitlines()[:4]]:
+        if not cand:
+            continue
+        mw = WARDI_LINE.match(cand)
+        if mw:
+            r1 = RACE_CODE.get(mw.group(3).split("/")[0].upper())
+            r2 = RACE_CODE.get(mw.group(4).split("/")[0].upper())
+            if r1 and r2:
+                return [(clean(mw.group(1), 40), r1), (clean(mw.group(2), 40), r2)], ""
     return None, ""
 
 
@@ -178,8 +208,8 @@ def get(url, cap=4_000_000):
         return r.read(cap)
 
 
-def read_feed(xml):
-    """[{id, title, desc, date}] newest first. Anything that is not this channel's feed raises ValueError."""
+def read_feed(xml, channel_id=CHANNEL, require_zs=False):
+    """[{id, title, desc, date, channel_id}] newest first. Anything that is not this channel's feed raises ValueError."""
     if len(xml) > 2_000_000 or b"<!DOCTYPE" in xml or b"<!ENTITY" in xml:
         raise ValueError("not a feed")
     try:
@@ -192,7 +222,7 @@ def read_feed(xml):
     for e in root.findall("a:entry", NS):
         vid, ch = e.findtext("yt:videoId", "", NS), e.findtext("yt:channelId", "", NS)
         title, date = clean(e.findtext("a:title", "", NS)), e.findtext("a:published", "", NS)
-        if not ID.fullmatch(vid) or ch != CHANNEL or not title:
+        if not ID.fullmatch(vid) or ch != channel_id or not title:
             continue
         try:
             date = datetime.fromisoformat(date).astimezone(timezone.utc).isoformat()
@@ -201,7 +231,10 @@ def read_feed(xml):
         link = e.find("a:link", NS)
         if link is not None and "/shorts/" in (link.get("href") or ""):
             continue
-        out.append({"id": vid, "title": title, "desc": (e.findtext("m:group/m:description", "", NS) or "")[:4000], "date": date})
+        desc = (e.findtext("m:group/m:description", "", NS) or "")[:4000]
+        if require_zs and "zerospace" not in (title + "\n" + desc).lower():
+            continue
+        out.append({"id": vid, "title": title, "desc": desc, "date": date, "channel_id": ch})
     return out
 
 
@@ -308,16 +341,28 @@ def private_words():
 
 
 def refresh(kept, now):
-    """Ask YouTube: the feed, then a little about each cast that needs it. Returns whether the feed answered."""
-    try:
-        new = read_feed(get("https://www.youtube.com/feeds/videos.xml?channel_id=" + CHANNEL, 2_000_001))
-    except (OSError, ValueError) as e:
-        print("feed not read:", type(e).__name__, str(e)[:120])
+    """Ask YouTube: all configured channel feeds, then metadata for casts that need it. Returns whether any feed answered."""
+    any_ok = False
+    for ch in CHANNELS:
+        try:
+            new = read_feed(
+                get("https://www.youtube.com/feeds/videos.xml?channel_id=" + ch["id"], 2_000_001),
+                channel_id=ch["id"],
+                require_zs=ch["require_zs"],
+            )
+            any_ok = True
+        except (OSError, ValueError) as e:
+            print(f"feed not read ({ch['name']}):", type(e).__name__, str(e)[:120])
+            continue
+        for e in new:
+            k = kept.setdefault(e["id"], {"seen": now, "no": 0})
+            k.update({n: e[n] for n in ("title", "desc", "date")})
+            k["creator"] = ch["slug"]
+            k["channel_name"] = ch["name"]
+            k["channel_url"] = ch["url"]
+            k["no"], k["checked"] = 0, now                # in the feed: it is up
+    if not any_ok:
         return False
-    for e in new:
-        k = kept.setdefault(e["id"], {"seen": now, "no": 0})
-        k.update({n: e[n] for n in ("title", "desc", "date")})
-        k["no"], k["checked"] = 0, now                # in the feed: it is up
     todo = [(v, k) for v, k in sorted(kept.items(), key=lambda x: x[1]["date"], reverse=True)]
     def due(k):
         if k.get("no", 0) >= 2:
@@ -332,7 +377,7 @@ def refresh(kept, now):
         except OSError:
             continue
         k["len"], k["ask"] = got["len"] or k.get("len"), got["ask"] if got["ask"] is not None else k.get("ask")
-        time.sleep(1)
+        time.sleep(0.5)
     for v, k in [x for x in todo if now - x[1].get("checked", 0) > (3600 if x[1].get("no") else CHECK_EVERY)][:NEW_AT_ONCE]:
         up = standing(v)
         if up is not None:
@@ -349,7 +394,7 @@ def build(kept, games, maps, known, codex, locks, asks, hidden, private, units_o
     for v, k in kept.items():
         if k.get("no", 0) >= 2 or not k.get("pic"):              # taken down (said no twice), or no picture of it yet
             continue
-        sides, words = versus(k["desc"])
+        sides, words = versus(k["desc"], k.get("title", ""))
         mp = map_of(words, maps)
         lk = locks.get(v) or {}                                  # the game, only where the cast's own screen agreed with it (match_casts.py)
         g = next((g for g in games if g["gid"] == lk.get("gid") and g.get("replay")), None)
@@ -379,7 +424,11 @@ def build(kept, games, maps, known, codex, locks, asks, hidden, private, units_o
         n = k.get("len")
         ask = asks.get(v) if isinstance(asks.get(v), list) else k.get("ask")
         ask = [int(s) for s in ask or [] if isinstance(s, (int, float)) and 0 <= s <= (n or 10 ** 6)] or ([max(0, n - 8)] if n else [])
-        row = {"id": v, "title": k["title"], "date": k["date"], "len": n, "p": [{"name": a, "race": r} for a, r in sides], "map": mp, "gid": gid,
+        row = {"id": v, "title": k["title"], "date": k["date"], "len": n,
+               "creator": k.get("creator") or "aureil",
+               "channel_name": k.get("channel_name") or "AureilCasts",
+               "channel_url": k.get("channel_url") or URL,
+               "p": [{"name": a, "race": r} for a, r in sides], "map": mp, "gid": gid,
                "unit": next(iter(tu or units), None), "units": units[:12], "heroes": heroes[:8], "ask": ask,
                "lock": {"points": lk["points"], "stops": lk.get("stops", [])} if gid and lk and lk.get("gid") == gid and len(lk.get("points") or []) > 1 else None}
         if private(json.dumps(row, ensure_ascii=False)):         # one such word would hold up the whole site
@@ -398,16 +447,18 @@ def main():
         sys.exit("cache/casts.json cannot be read: left alone")
     st = st or {"feed_at": 0, "casts": {}}
     before = json.dumps(st, sort_keys=True)
-    if "--offline" not in sys.argv and ("--auto" not in sys.argv or now - st["feed_at"] > FEED_EVERY):
+    has_multi = any(v.get("creator") and v.get("creator") != "aureil" for v in st["casts"].values())
+    if "--offline" not in sys.argv and ("--auto" not in sys.argv or not has_multi or now - st["feed_at"] > FEED_EVERY):
         st["feed_at"] = now
         refresh(st["casts"], now)
     try:                                                        # match again what was read before: no video is fetched here
         subprocess.run([sys.executable, "-P", "-E", "-X", "utf8", str(HERE / "match_casts.py"), "--offline"], capture_output=True, timeout=120, cwd=HERE)
     except (OSError, subprocess.TimeoutExpired) as e:
         print("match_casts:", type(e).__name__)
-    lst = load(SITE / "public/games.json", {"games": [], "maps": []})
+    games_path = SITE / "public/games.json"
+    lst = load(games_path, {"games": [], "maps": []})
     games = [g for g in lst["games"] if not g.get("len", 0) < 60]
-    if not games:
+    if games_path.exists() and not games:
         sys.exit("no games list: left alone")
     players = load(PUB / "d/players.json", {}).get("players", [])
     known = list(dict.fromkeys([n for g in games for n in (g["p1"], g["p2"])] + [p["name"] for p in players]))

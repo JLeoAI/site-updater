@@ -505,8 +505,10 @@ def build_all(
     for plist in games_by_pair.values():
         plist.sort(key=lambda x: str(x.get("played") or ""), reverse=True)
 
-    # Load baseline_1_12.json (cloud-native self-contained baseline) when weeklies.json is absent
-    baseline_path = dropin_dir / "baseline_1_12.json"
+    # Load _baseline.json (falling back to legacy baseline_1_12.json) when weeklies.json is absent
+    baseline_path = dropin_dir / "_baseline.json"
+    if not baseline_path.exists():
+        baseline_path = dropin_dir / "baseline_1_12.json"
     baseline_doc = json.loads(baseline_path.read_text(encoding="utf-8")) if baseline_path.exists() else {}
     wdata = json.loads(WEEKLIES_JSON.read_text(encoding="utf-8")) if WEEKLIES_JSON.exists() else {}
     raw_weeklies = [ev for ev in (wdata.get("weeklies") or []) if ev.get("matches")]
