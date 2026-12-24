@@ -125,7 +125,8 @@ jobs:
             site/next/public/d/h2h.json
             site/next/public/d/tournaments.json
             site/next/tournaments
-            site/next/_private/tournament_sync_state.json
+            site/next/public/d/adoption.json
+            site/next/public/d/unit_combat.json
             site/next/public/d/mercs.json
             site/next/public/d/replay_facets.json
             site/next/public/d/trends.json
@@ -300,7 +301,8 @@ jobs:
             site/next/public/d/h2h.json
             site/next/public/d/tournaments.json
             site/next/tournaments
-            site/next/_private/tournament_sync_state.json
+            site/next/public/d/adoption.json
+            site/next/public/d/unit_combat.json
             site/next/public/d/mercs.json
             site/next/public/d/replay_facets.json
             site/next/public/d/trends.json
@@ -368,7 +370,7 @@ jobs:
                    site/next/public/d/maps.json site/next/public/d/units.json site/next/public/d/patch.json \
                    site/next/public/d/players.json site/next/public/d/movers.json site/next/public/d/economy.json \
                    site/next/public/d/objects.json site/next/public/d/profiles.json site/next/public/d/h2h.json \
-                   site/next/public/d/tournaments.json site/next/tournaments site/next/public/d/mercs.json site/next/public/d/replay_facets.json \
+                   site/next/public/d/tournaments.json site/next/tournaments site/next/public/d/adoption.json site/next/public/d/unit_combat.json site/next/public/d/mercs.json site/next/public/d/replay_facets.json \
                    site/next/public/d/trends.json site/next/public/d/updates.json site/next/public/d/coop.json \
                    site/next/public/d/coop_boards.json site/next/public/d/coop_boards_s0.json \
                    site/next/public/d/galactic_map.json site/next/public/d/twovtwo.json site/next/public/d/mode_boards.json \
