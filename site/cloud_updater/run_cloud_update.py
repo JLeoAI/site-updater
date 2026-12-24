@@ -152,6 +152,8 @@ MISSING = (
 
 HOURLY = (
     "build_data.py",
+    "build_unit_combat.py",
+    "build_adoption.py",
     "build_profiles.py",
     "build_tournaments.py",
     "build_h2h.py",
