@@ -153,7 +153,6 @@ MISSING = (
 HOURLY = (
     "build_data.py",
     "build_unit_combat.py",
-    "build_adoption.py",
     "build_profiles.py",
     "build_tournaments.py",
     "build_h2h.py",
@@ -742,7 +741,7 @@ def assemble(front: bool) -> tuple[int, dict[str, Any]]:
         for p in NEXT.rglob("*"):
             if p.is_file() and ".bak" not in p.name and not p.name.endswith((".tmp", ".part")):
                 rel = p.relative_to(NEXT).as_posix()
-                if rel == "d/clashes.json":
+                if rel in ("d/clashes.json", "d/adoption.json", "d/heroes.json"):
                     continue
                 want[rel] = p
     for rel, p in want.items():
